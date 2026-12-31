@@ -48,3 +48,29 @@ def predict_proba(weights: ArrayLike, x: ArrayLike) -> float | np.ndarray:
     """Chance of a solve for one feature row, or an array of chances for many."""
     p = _sigmoid(np.asarray(x, dtype=float) @ np.asarray(weights, dtype=float))
     return float(p) if np.ndim(p) == 0 else p
+
+
+def solved_distribution(ps: ArrayLike) -> np.ndarray:
+    """Exact chance of solving 0, 1, 2... words, from each word's own chance.
+
+    Words run along the last axis, so many puzzles can be worked out at once.
+    """
+    ps = np.asarray(ps, dtype=float)
+    counts = np.zeros((*ps.shape[:-1], ps.shape[-1] + 1))
+    counts[..., 0] = 1.0
+    for word in range(ps.shape[-1]):
+        p = ps[..., word, None]
+        solved_one_more = counts[..., :-1] * p
+        counts = counts * (1 - p)
+        counts[..., 1:] += solved_one_more
+    return counts
+
+
+def band_probability(ps: ArrayLike) -> float | np.ndarray:
+    """Chance of landing on the target: exactly 5 or 6 words solved."""
+    chance = solved_distribution(ps)[..., 5:7].sum(axis=-1)
+    return float(chance) if np.ndim(chance) == 0 else chance
+
+
+def expected_solved(ps: ArrayLike) -> float:
+    return float(np.sum(ps))
