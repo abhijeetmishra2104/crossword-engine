@@ -1,0 +1,33 @@
+[project]
+name = "xword"
+version = "0.1.0"
+description = "A news crossword engine that learns from how its puzzles are played"
+readme = "README.md"
+authors = [
+    { name = "abhijeetmishra2104", email = "mishrabhijeet2104@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "httpx>=0.29.0",
+    "numpy>=2.6.0",
+    "pydantic>=2",
+    "trafilatura>=2.4.0",
+]
+
+[project.scripts]
+xword = "xword.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not live' --import-mode=importlib"
+markers = ["live: needs the network or the GPU; skipped unless asked for with -m live"]
+
+[dependency-groups]
+dev = [
+    "modal>=1.7.1",
+    "pytest>=9.2.0",
+]
