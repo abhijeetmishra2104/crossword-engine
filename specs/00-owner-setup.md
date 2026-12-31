@@ -5,14 +5,18 @@ Five minutes now, ten minutes at the end.
 ## Now, before any agent starts
 
 1. **Cap Modal spend at the $30 credit.** Open modal.com, Settings, Usage and billing.
-   - On 31 December Modal reported **$26.46 of December's $30 already used** by earlier apps, so
-     about $3.50 is left until the credit renews on 1 January. The plan spends about $2.50 of it
-     today and about $10 in January.
-   - If a card is on file: set the workspace budget to $30 so nothing beyond the credit can be
-     charged, or remove the card. If no card is on file, Modal simply stops at $30.
-   - The code has its own stop at $28.50 for the month. `make budget` shows where you are at any
-     time; `modal billing summary` is Modal's own number.
-   - Do not start other Modal apps of yours until this is submitted; they draw on the same credit.
+   - Done on 31 December: the workspace `mishrabhijeet2104` has $30.00 of credit, $0 used, usage
+     limit $29.50 and spend limit $0. Leave those two limits exactly as they are.
+   - **Still to do, once:** this Mac's `modal` command is signed in to your older workspace
+     `abhijeetmishra2104`, which has only about $3.50 of credit left. Point it at the new one:
+     ```
+     modal token new --profile mishrabhijeet2104     # opens the browser; be signed in to mishrabhijeet2104
+     modal profile activate mishrabhijeet2104
+     modal profile current                           # must print mishrabhijeet2104
+     ```
+   - The code has its own stop at $28.50 for the whole project. `make budget` shows where you are;
+     `modal billing summary` is Modal's own number. Expected total is about $12.
+   - Do not run anything else on that workspace until this is submitted; it draws on the same $30.
 2. **Nothing else to install.** Already checked on this Mac: `git` identity is
    `abhijeetmishra2104 <mishrabhijeet2104@gmail.com>`, `gh` is logged in, `uv`, `modal` and `claude`
    are installed, Modal is logged in as `abhijeetmishra2104`.

@@ -102,7 +102,8 @@ The last file sits outside every worktree so all agents share one model endpoint
 | `XWORD_CONCURRENCY` | parallel model requests | `8` |
 | `XWORD_TRAIN_DATES` | 5 comma-separated days | `2026-12-24,...,2026-12-28` |
 | `XWORD_VALID_DATES` | 3 comma-separated days | `2026-12-21,2026-12-22,2026-12-23` |
-| `XWORD_STOP_USD` | month-to-date Modal cost at which live calls are refused | `28.50` (never raise it) |
+| `XWORD_STOP_USD` | total Modal cost of this project at which live calls are refused | `28.50` (never raise it) |
+| `MODAL_PROFILE` | the Modal workspace every `modal` command uses | `mishrabhijeet2104` |
 | `XWORD_GPU_USD_PER_HOUR` | all-in hourly cost of the running container | `1.10` (spec 02 writes the measured figure) |
 
 ## 5. Data types (`src/xword/types.py`, implemented by spec 01 exactly as written)
@@ -263,8 +264,8 @@ class FakeLLM:                       # tests: handler(messages, json_schema) -> 
 
 # xword.budget (01)
 class BudgetExceeded(RuntimeError): ...
-def spent_this_month() -> float          # Modal's own figure plus a local estimate of what it has not reported yet
-def remaining() -> float                 # XWORD_STOP_USD - spent_this_month()
+def spent() -> float                     # project total: Modal's own figure plus a local estimate of what it has not reported yet
+def remaining() -> float                 # XWORD_STOP_USD - spent()
 def check() -> None                      # raises BudgetExceeded at or past the stop line; no-op when LLM_BASE_URL is not a modal.run host
 def record(start: float, end: float) -> None   # called by the model client around every live request
 
@@ -353,33 +354,40 @@ def final(state: CreatorState, dates: list[str], out_dir) -> list[Puzzle]
 
 ## 10. Spending cap
 
-Modal gives $30 of free credit per calendar month, shared by everything on the account. On
-2026-12-31 `modal billing summary` showed **$26.46 already used in December**, so about $3.50 is left
-until the credit renews on 1 January (Modal's month, most likely UTC: 05:30 IST).
+The owner's rule: **this project may use $30 of Modal credit in total and not a cent more.**
 
-- **Ceiling:** $30 metered in a month. **Stop line in code:** $28.50. **Plan for this project:**
-  about $2.50 on 31 December and about $10 in January.
-- `xword.budget.spent_this_month()` = the "Metered Cost" from `modal billing summary` (read through
-  the `modal` command, cached for 10 minutes) **plus** a local estimate of GPU time since that
-  reading. The local estimate comes from a ledger of live requests at
-  `$XWORD_CACHE_DIR/gpu_ledger.jsonl`, shared by all worktrees: merge the request intervals, add
-  180 s of idle tail and 120 s of cold start to each stretch, multiply by `XWORD_GPU_USD_PER_HOUR`.
-  If Modal's figure cannot be read, the local estimate for the whole month is used alone.
+- The credit is on the Modal workspace **`mishrabhijeet2104`**: Starter plan, $30.00 of credit,
+  $0.00 used when the build began, no apps. The owner has set Modal's own usage limit to $29.50 and
+  the spend limit to $0, so Modal stops every workload before anything can be charged.
+- This Mac's `modal` command also knows an older workspace, `abhijeetmishra2104`, which has almost
+  no credit left. **Never deploy or run anything there.** Every `modal` command is run with
+  `MODAL_PROFILE=mishrabhijeet2104`; before deploying, `modal profile current` must print that name.
+- **Ceiling:** $30. **Modal's own stop:** $29.50. **Stop line in code:** $28.50.
+  **Expected spend:** about $12. The rest is reserve for reruns.
+- `xword.budget.spent()` = the sum of "Metered Cost" from `modal billing summary --for <month>` for
+  every month from 2026-12 to the current one (the workspace is used for nothing else, so this is
+  the project total; a new month's fresh credit does **not** raise the cap), cached for 10 minutes,
+  **plus** a local estimate of GPU time since that reading. The local estimate comes from a ledger
+  of live requests at `$XWORD_CACHE_DIR/gpu_ledger.jsonl`, shared by all worktrees: merge the
+  request intervals, add 180 s of idle tail and 120 s of cold start to each stretch, multiply by
+  `XWORD_GPU_USD_PER_HOUR`. If Modal's figure cannot be read, the local estimate since the start of
+  the project is used alone.
 - The model client calls `budget.check()` before every live request and `budget.record()` after.
   Cached answers cost nothing and are never blocked.
 - When `check()` raises, stop live work. Do not retry, do not change the stop line, do not switch
-  GPU. Finish what can be done offline, write in the handoff what is still to run, and say that it
-  can resume after the credit renews.
+  GPU or workspace. Finish what can be done offline and write in the handoff what is still to run.
+  The owner decides what happens next.
 
 **Live allowance per spec** (dollars of GPU time, measured with `xword budget` before and after):
 
-| Spec | On 31 December | From 1 January |
-|---|---|---|
-| 02 model server | 0.50 | 1.00 |
-| 05 player | 0.60 | 1.00 |
-| 07 content | 0.80 | 2.00 |
-| 08 loop | 0.50 | 2.00 |
-| 09 evaluation and final | none (waits for January) | 4.00 |
+| Spec | Allowance |
+|---|---|
+| 02 model server | 1.50 |
+| 05 player | 1.50 |
+| 07 content | 2.50 |
+| 08 loop | 2.50 |
+| 09 evaluation and final | 4.00 |
+| reserve, released only by the owner | 16.50 |
 
 An allowance is a limit, not a target. If your live step would pass it, stop and report.
 Ways to stay inside it: develop against `FakeLLM`; rely on the cache (a repeated request is free);

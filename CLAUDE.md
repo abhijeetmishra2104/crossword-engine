@@ -13,10 +13,11 @@ and opens a pull request. The owner merges with `./specs/run.sh merge NN`.
 ## Rules that are never broken
 
 1. **Zero cost, and a hard cap.** No paid API, subscription or trial. Do not sign up for anything.
-   The only compute that costs anything is the Modal GPU that serves the open model, paid from
-   Modal's free credit of $30 per calendar month. That $30 is the absolute ceiling: the workspace's
-   metered cost for a month must never reach it, and the code stops itself at $28.50
-   (`xword.budget`, section 10 of the contracts). Before any step that calls the live model run
+   The only compute that costs anything is the Modal GPU that serves the open model, paid from the
+   $30 of free credit on the Modal workspace `mishrabhijeet2104`. That $30 is the absolute ceiling
+   for the whole project, start to finish: the code stops itself at $28.50 (`xword.budget`,
+   section 10 of the contracts) and Modal itself is set to stop at $29.50 with a $0 spend limit.
+   Every `modal` command runs against that workspace and no other. Before any step that calls the live model run
    `uv run xword budget` and obey it. Never set `min_containers` above 0, never use a GPU other than
    L4 or A10G, never raise `max_containers` above 1, never raise or bypass the stop line.
 2. **Commits are the owner's.** The global git identity is already correct. Never add

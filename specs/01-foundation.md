@@ -37,15 +37,17 @@ referee,personas,cli}.py`, `fixtures/`, `tests/conftest.py`, `tests/foundation/`
    `get_llm` raises a clear error naming the three variables if they are unset. `FakeLLM` calls its
    handler and JSON-encodes dict results; it also counts calls (`.calls`).
 4b. **`budget.py`** (section 10 of the contracts; this is the hard $30 cap, treat it as safety code).
-   - `modal_month_to_date() -> float | None`: runs `modal billing summary` as a subprocess with a
-     20 s timeout and reads the number after "Metered Cost:". Result cached with its timestamp in
-     `$XWORD_CACHE_DIR/modal_spend.json` for 10 minutes. Any failure returns `None`.
+   - `modal_spend() -> float | None`: for each month from 2026-12 to the current UTC month, runs
+     `modal billing summary --for YYYY-MM` as a subprocess (environment `MODAL_PROFILE` from
+     settings, 20 s timeout), reads the number after "Metered Cost:" and sums them. Result cached
+     with its timestamp in `$XWORD_CACHE_DIR/modal_spend.json` for 10 minutes. Any failure returns
+     `None`.
    - `record(start, end)`: appends one JSON line to `$XWORD_CACHE_DIR/gpu_ledger.jsonl` (open in
      append mode; one `write` call per line so parallel worktrees do not interleave).
    - `local_estimate(since: float) -> float`: intervals after `since`, merged when less than 180 s
      apart, each stretch extended by 180 s tail and 120 s cold start, hours times
      `XWORD_GPU_USD_PER_HOUR`.
-   - `spent_this_month()`, `remaining()`, `check()` as in the contracts. Months are UTC.
+   - `spent()`, `remaining()`, `check()` as in the contracts. Months are UTC.
      `check()` prints a one-line warning to stderr when less than $1 remains.
    - `HttpLLM` calls `check()` before each live request and `record()` after it (cache hits skip
      both). `map_json` checks once per batch and stops submitting new requests once `check()` raises.
@@ -108,9 +110,11 @@ referee,personas,cli}.py`, `fixtures/`, `tests/conftest.py`, `tests/foundation/`
   and returns `None` for the failed item; `FakeLLM` round-trips a dict.
 - `test_budget.py` (the `modal` subprocess and the clock are faked): "Metered Cost: 26.46" parses
   to 26.46; two requests 60 s apart make one stretch and two requests an hour apart make two; one
-  10-minute stretch at $1.10 an hour costs (600 + 180 + 120) / 3600 x 1.10; `spent_this_month` adds
-  the local estimate since the Modal reading; `check()` raises at 28.50 and passes at 28.49; a
-  ledger line from last month is ignored; with Modal unreadable the local estimate alone is used;
+  10-minute stretch at $1.10 an hour costs (600 + 180 + 120) / 3600 x 1.10; December's 9.00 and
+  January's 4.00 sum to 13.00 (a new month does not reset the total); `spent` adds the local
+  estimate since the Modal reading and ignores ledger lines older than it; `check()` raises at 28.50
+  and passes at 28.49; the subprocess is started with `MODAL_PROFILE=mishrabhijeet2104`; with Modal
+  unreadable the local estimate alone is used;
   `check()` does nothing for `http://localhost:11434/v1`; `HttpLLM` makes no HTTP call when
   `check()` raises, but still serves a cached answer.
 - `test_cli.py`: `xword check fixtures/puzzle_valid.json` exits 0; a broken copy exits 1.

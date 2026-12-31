@@ -10,11 +10,16 @@ credit, that shuts itself off when idle. Creator and player both call it.
 
 ## Facts about this machine and account
 
-- `modal` 1.7.1 is installed and logged in as `abhijeetmishra2104`. Free credit is $30 per calendar
-  month and **$26.46 of December's was already used** before this project (checked 2026-12-31 with
-  `modal billing summary`). About $3.50 is left until it renews on 1 January. Read section 10 of the
-  contracts now. **Your allowance: $0.50 on 31 December.** Run `modal billing summary` before you
-  deploy and again when you finish, and put both numbers in the handoff.
+- `modal` 1.7.1 is installed. The project's workspace is **`mishrabhijeet2104`** (fresh, $30 of
+  credit, usage limit $29.50, spend limit $0). The command line also has an older profile,
+  `abhijeetmishra2104`, with almost no credit: never use it. Read section 10 of the contracts now.
+- **Before anything else:** `modal profile list` must show a profile for the workspace
+  `mishrabhijeet2104`. If it does not, stop and ask the owner to run
+  `modal token new --profile mishrabhijeet2104` (it opens the browser; they must be signed in to
+  that workspace) and then `modal profile activate mishrabhijeet2104`. Do not continue on the old
+  profile. Export `MODAL_PROFILE=mishrabhijeet2104` for every command you run.
+- **Your allowance: $1.50.** Run `modal billing summary` before you deploy and again when you
+  finish, and put both numbers in the handoff.
 - Prices from `modal billing rates` on 2026-12-31: L4 $0.74/hour, A10G $0.99/hour, CPU $0.047 per
   core-hour, memory $0.008 per GiB-hour.
 - There is no Hugging Face token, so the model must not be gated.
@@ -28,7 +33,7 @@ credit, that shuts itself off when idle. Creator and player both call it.
 | Server | vLLM (`vllm serve`), OpenAI-compatible, started inside `@modal.web_server` | Ollama on Modal (slower batching), TGI |
 | Model | `Qwen/Qwen2.5-14B-Instruct-AWQ`, revision pinned to a commit hash | gated models (Llama, Gemma) need a token; 70B-class models blow the budget; under-8B models write weak clues |
 | Allowed swap | If the docs or the Hub show a clearly better **non-gated, Apache/MIT, 12B to 32B** instruct model that fits the GPU below (for example a newer Qwen 14B), you may use it. Reasoning ("thinking") output must be switched off. Record the reason in the handoff. Spend at most 20 minutes on this. | open-ended model shopping |
-| GPU | `L4` (24 GB, $0.74/hour). Only if the model does not fit or throughput is under 100 output tokens/second at 8 parallel requests: `A10G` ($0.99/hour). Nothing else, ever. If neither works, use a smaller model (`Qwen/Qwen2.5-7B-Instruct-AWQ`) on the L4 | L40S and above (at $2 to $4 an hour the remaining credit is gone in an afternoon) |
+| GPU | `L4` (24 GB, $0.74/hour). Only if the model does not fit or throughput is under 100 output tokens/second at 8 parallel requests: `A10G` ($0.99/hour). Nothing else, ever. If neither works, use a smaller model (`Qwen/Qwen2.5-7B-Instruct-AWQ`) on the L4 | L40S and above (at $2 to $4 an hour the $30 is gone in a day of reruns) |
 | CPU and memory | request `cpu=4`, `memory=16384`; these are billed too, about $0.32/hour | the defaults of a bigger machine |
 | Downloading weights | a separate CPU-only function `download()` fills the volume first (`modal run infra/modal_llm.py::download`), so no GPU minute is spent downloading 10 GB | downloading during the first GPU start |
 | Scaling | `min_containers=0`, `max_containers=1`, `scaledown_window=180` seconds, function `timeout=3600` | keeping a container warm |
@@ -45,6 +50,9 @@ credit, that shuts itself off when idle. Creator and player both call it.
 1. Create the secret once:
    `modal secret create crossword-llm VLLM_API_KEY=$(openssl rand -hex 24)` (skip if it exists; if you
    need the value again, recreate with `--force`).
+   The Makefile targets `llm-up` and `llm-down` are owned by spec 01; they read `MODAL_PROFILE`
+   from the shared env file through `uv run`, so also `export MODAL_PROFILE=mishrabhijeet2104` in
+   your shell and say in `infra/README.md` that a reviewer uses their own workspace instead.
 2. Write `infra/modal_llm.py`: image from `debian_slim` with a pinned `vllm` and `hf_transfer`; the
    volume; the function with the settings above; `subprocess.Popen` of `vllm serve <model>
    --revision <hash> --served-model-name crossword-llm --host 0.0.0.0 --port 8000
@@ -58,6 +66,7 @@ credit, that shuts itself off when idle. Creator and player both call it.
    LLM_API_KEY=<the secret value>
    LLM_MODEL=crossword-llm
    XWORD_GPU_USD_PER_HOUR=<GPU rate + 4 x CPU rate + 16 x memory rate, rounded up to the cent>
+   MODAL_PROFILE=mishrabhijeet2104
    ```
 5. Write `scripts/llm_smoke.py` (standard library plus `httpx`, does not import `xword` so it works
    before spec 01 merges). It reads that env file and:
@@ -76,7 +85,7 @@ credit, that shuts itself off when idle. Creator and player both call it.
    (`ollama pull qwen2.5:7b`, set `LLM_BASE_URL=http://localhost:11434/v1`, `LLM_MODEL=qwen2.5:7b`),
    and the pinned model revision.
 7. Run the smoke script **once**. If throughput or memory fails, apply the GPU row of the decisions
-   table and redeploy. Stop at two deployments today; a third waits for January.
+   table and redeploy. Stop at three deployments; after that report to the owner.
 8. Leave the app deployed (it costs nothing while idle) and confirm in the Modal app list that it
    has 0 running containers three minutes after the smoke test.
 
