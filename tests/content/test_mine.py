@@ -45,7 +45,7 @@ def test_evidence_may_differ_in_spacing_and_quote_marks(news_day):
     assert answers(news_day, {CHESS: [proposal("MANGO", '"It\'s a mango kind of day," she said.')]})
 
 
-def test_the_evidence_or_the_headline_must_name_the_answer(news_day):
+def test_the_evidence_must_name_the_answer(news_day):
     line = sentence(news_day, "library", "Wexlani")
     assert answers(news_day, {CHESS: [proposal("MANGO", line)]}) == []
     assert answers(news_day, {CHESS: [proposal("WEXLANI", line)]}) == ["WEXLANI"]
@@ -95,6 +95,14 @@ def test_an_article_gives_its_two_best(news_day):
     ]}) == ["QUEEN", "BISHOP"]
 
 
+def test_an_article_gives_a_name_and_an_ordinary_word_first(news_day):
+    line = sentence(news_day, "Pellam", "Wexlani")
+    assert answers(news_day, {CHESS: [
+        proposal("GORAV", line, 5, "proper"), proposal("PELLAM", line, 4, "proper"),
+        proposal("POINTS", line, 1), proposal("CHAMPION", line, 2),
+    ]}) == ["GORAV", "CHAMPION"]
+
+
 def test_order_is_stable_and_by_salience(news_day, full_llm):
     first, second = mine_candidates(news_day, full_llm), mine_candidates(news_day, full_llm)
     assert first == second
@@ -122,6 +130,22 @@ def test_a_big_day_is_cut_to_a_balanced_pool():
     assert len(pool) == POOL_MAX
     assert counts == {"sports": 16, "entertainment": 16, "current_affairs": 10, "other": 6}
     assert min(counts[topic] for topic in MAIN_TOPICS) >= 8
+
+
+def test_body_answers_are_not_crowded_out_by_headline_answers():
+    letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    stories, mined = [], {}
+    for i, code in enumerate(letters + letters.lower()):
+        words = [f"{code.upper()}{'Q' if i < 26 else 'Z'}{end}" for end in ("XX", "YY")]
+        line = f"Here the two words {words[0]} and {words[1]} stand."
+        title = f"Story {i} {words[0]}"
+        stories.append(Article(
+            id=title, url="http://x", title=title, published_date="2099-01-01", topic="sports",
+            section="sports", source="x", text=line,
+        ))
+        mined[title] = [proposal(words[0], line, 5), proposal(words[1], line, 2)]
+    pool = mine_candidates(NewsDay(date="2099-01-01", articles=stories), ContentLLM(mined))
+    assert Counter(c.in_headline for c in pool) == {True: 24, False: 24}
 
 
 def test_drops_are_counted(news_day):

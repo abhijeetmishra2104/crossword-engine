@@ -40,6 +40,8 @@ def write(cand, day, clue, playbook=()):
     ("ALBUM", "What did the band release at midnight?"),
     ("ALBUM", "The band released an ____ at midnight"),
     ("ALBUM", "What this word means to a band"),
+    ("ALBUM", "The title of the new release"),
+    ("KESTWICK", "The individual who hit four sixes"),
     ("ALBUM", "It was on Friday, 1 January 2099"),
 ])
 def test_bad_clues_are_refused(answer, clue):

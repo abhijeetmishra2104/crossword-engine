@@ -45,48 +45,76 @@ return no answers.
 Each answer:
 - is ONE word of 3 to 9 letters, A to Z only, that appears in the article exactly in that form. \
 Never join two words, never use digits, avoid abbreviations.
-- is the word a reader would remember from this story: a surname, a team, a film, a place, or the \
-thing at the centre of the event (WICKET, TRAILER, MERGER, TROPHY).
-- is not a generic word that fits any story (REPORT, PEOPLE, YEAR, MATCH, FILM, MINISTER).
-Include at least one answer from the headline and at least one that is only in the body, when good \
-ones exist. Mix names and ordinary words.
+- is a word a reader would remember from this story and enjoy writing into a grid.
+- for a person, is the surname. Use a first name only if the public knows the person by it alone \
+(SACHIN, KAREENA).
+- for a film, show or company with a longer name, is not one word cut out of that name.
+- is not a generic word that fits any story (REPORT, PEOPLE, YEAR, MATCH, FILM, ACTOR, MINISTER).
+- is never a community, religion, caste or nationality, and never a person accused of a crime.
+
+Give two names and two ordinary words whenever the article allows. The ordinary words are the concrete, colourful \
+things of the story (KAFTAN, LENTILS, TROPHY, SMASH, CYCLONE, VISA), not abstract ones. Aim for two \
+answers from the headline and two that are only in the body.
 
 For each answer give:
 - "kind": "proper" for a name of a person, place, team, film or company, "common" for an ordinary \
 word.
-- "evidence": ONE full sentence copied from the body, letter for letter, not from the headline. It \
-must contain the answer, or be plainly about it, and hold a concrete and interesting detail that the \
-headline does not give. Do not shorten or reword it.
-- "salience": 5 when the story is about this answer, 3 when it plays a real part, 1 when it is a \
-passing mention."""
+- "evidence": one or two neighbouring sentences copied from the body, letter for letter, not from \
+the headline. They must contain the answer itself, show who or what it is, and hold concrete and \
+interesting details that the headline does not give. Take two sentences when one holds a single \
+fact. Do not shorten, join or reword them.
+- "salience": 5 for the one answer the story is about, 4 or 3 when it plays a real part, 2 or 1 \
+when it is a passing mention. At most one answer gets 5.
+
+Reply with compact JSON on one line. For a sensitive article: {{"sensitive": true, "answers": []}}"""
 
 CLUES_SYSTEM = """You write clues for a daily news crossword in India. The solvers have read the \
-news. You get one answer, the headline of its story and one sentence of evidence from the article. \
+news. You get one answer, the headline of its story and a sentence or two of evidence from the article. \
 Write three clues for the same answer, from easy to hard.
 
 "level1", easy: someone who has seen only the headline can answer it. Say what kind of thing the \
 answer is (a film, a batter, a city, a dish) and tie it to what the headline says.
 "level2", fair: built on a concrete detail from the evidence that the headline does not give. Only \
 someone who read the article would be sure.
-"level3", tough: also built on a detail from the evidence, but indirect. Describe the answer by its \
-role, by what it did or by what followed, and leave out the famous names that would give it away. It \
-must still point to one answer: no riddles, no wordplay, no vague lines.
+"level3", tough: another detail from the evidence than level2 uses, told indirectly. Point at the answer through \
+what it did, what it was used for or what followed. Leave out every name and every main word of the \
+headline. It must still have a concrete hook and point to one answer: no riddles, no wordplay.
 
 Every clue:
-- is 4 to 14 words on one line, a phrase and not a full lesson, with no full stop and no question mark.
-- matches the answer in kind and number: a clue for a person describes a person, a clue for a plural \
-describes several things.
-- uses only facts stated in the headline or the evidence. Never add a title, a job, a place or a \
-result that is not there.
+- is 4 to 14 words on one line, a crisp phrase, with no full stop and no question mark.
+- can be swapped for the answer in a sentence: a person is described as a person, a plural as \
+several things.
+- uses only facts stated in the headline or the evidence. Read them carefully for who did what. \
+Never add a title, a job, a place or a result that is not there.
 - never contains the answer, part of it, or another form of it.
-- never says "this person", "this word", "the headline" or "the article", and has no blanks to fill.
+- never opens with an empty label: no "The individual who", "The person who", "The official who", \
+"The title of", "The term for", "The surname of". Name the real role (batter, singer, port) or start \
+with the action. Avoid the pale nouns "subject", "entity", "figure" and "performer" too.
+- says he or she only if the evidence does.
+- keeps to the one person or thing the answer names. When the evidence mentions several people, be \
+sure the detail belongs to the answer and not to another of them.
+- never mentions the headline, the article or the puzzle, and has no blanks to fill.
 - does not lean on a date alone.
-- differs from the other two in the fact it uses or in the way it points.
 
 Good clues:
 - WICKET: It fell on the last ball to seal a one-run win
 - ALBUM: Surprise midnight release with 11 new songs
-- MERGER: Deal turning two rival airlines into one"""
+- MERGER: Deal turning two rival airlines into one
+
+Two full examples:
+Headline: Veteran spinner Rao retires after home Test
+Evidence: Rao, who drove a milk van until he was 24, finished with 312 wickets.
+Answer: RAO
+level1: Veteran spinner who has played his last Test
+level2: Retiring bowler who finished with 312 wickets
+level3: He drove a milk van before he troubled batters
+
+Headline: City zoo's new panda draws record crowd
+Evidence: The panda, which slept through its own welcome party, gets through 14 kilos of bamboo a day.
+Answer: BAMBOO
+level1: Favourite food of the zoo's new panda
+level2: Zoo newcomer eats 14 kilos of it a day
+level3: Daily order for a guest who slept through the welcome party"""
 
 VERIFY_SYSTEM = """You check clues for a news crossword before it is printed. You get a news \
 article, a clue and its answer.

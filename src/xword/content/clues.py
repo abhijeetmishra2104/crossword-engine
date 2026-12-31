@@ -19,6 +19,9 @@ MAX_TOKENS = 250
 BANNED = re.compile(
     r"\b(this (person|word|answer|name)|the (answer|headline|article|evidence))\b", re.I
 )
+EMPTY_LABEL = re.compile(
+    r"^(the |an? )?(individual|person|official|(title|name|surname|term|word) (of|for|used)\b)", re.I
+)
 
 
 def tidy(clue: str) -> str:
@@ -45,6 +48,8 @@ def clue_problem(answer: str, clue: str, level: int, headline: str) -> str | Non
         return "it has a question mark or a blank"
     if BANNED.search(clue):
         return "it talks about the puzzle or the article instead of the story"
+    if EMPTY_LABEL.search(clue):
+        return "it opens with an empty label; name the real role or start with the action"
     if is_only_a_date(clue):
         return "a date is its only hook"
     words = content_words(clue)

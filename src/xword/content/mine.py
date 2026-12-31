@@ -15,7 +15,7 @@ POOL_MAX = 48
 MAX_PER_ARTICLE = 2
 MAX_OTHER = 6                        # nobody reads topic "other" in full, so a few are plenty
 MIN_EVIDENCE_WORDS = 5
-MAX_TOKENS = 700
+MAX_TOKENS = 1200
 MAIN_TOPICS = tuple(persona.topic for persona in PERSONAS.values())
 FAILED = "model request failed"
 
@@ -42,8 +42,8 @@ def _problem(answer: str, evidence: str, article: Article) -> str | None:
         return "answer not in the article"
     if len(evidence.split()) < MIN_EVIDENCE_WORDS or flat(evidence) not in flat(article.text):
         return "evidence not in the article"
-    if not has_word(f"{article.title}\n{evidence}", answer):
-        return "neither headline nor evidence names the answer"
+    if not has_word(evidence, answer):
+        return "evidence does not name the answer"
     return None
 
 
@@ -74,10 +74,19 @@ def _rank(cand: Candidate) -> tuple[int, str, str]:
 
 
 def _distinct(found: Sequence[Candidate], tally: Counter[str]) -> list[Candidate]:
-    """Best first, without repeats, forms of one word (WIN, WINNER) or a third from one article."""
+    """Best first, without repeats, forms of one word (WIN, WINNER) or a third from one article.
+
+    An article gives its best name and its best ordinary word before two of either, because a
+    grid of surnames is no fun.
+    """
     kept: list[Candidate] = []
     per_article: Counter[str] = Counter()
+    kinds: Counter[tuple[str, str]] = Counter()
+    order = []
     for cand in sorted(found, key=_rank):
+        order.append((kinds[cand.article_id, cand.kind], _rank(cand), cand))
+        kinds[cand.article_id, cand.kind] += 1
+    for _, _, cand in sorted(order, key=lambda entry: entry[:2]):
         if any(cand.answer.startswith(k.answer) or k.answer.startswith(cand.answer) for k in kept):
             tally["repeat or form of a better answer"] += 1
         elif per_article[cand.article_id] >= MAX_PER_ARTICLE:
@@ -85,12 +94,24 @@ def _distinct(found: Sequence[Candidate], tally: Counter[str]) -> list[Candidate
         else:
             per_article[cand.article_id] += 1
             kept.append(cand)
-    return kept
+    return sorted(kept, key=_rank)
+
+
+def _alternate(ranked: Sequence[Candidate]) -> list[Candidate]:
+    """One seen in a headline, one only in a body, and so on: every persona reads all headlines, so
+    a pool without body answers would leave the planner nothing to tell the personas apart with."""
+    seen = [c for c in ranked if c.in_headline]
+    hidden = [c for c in ranked if not c.in_headline]
+    pairs = [c for pair in zip(seen, hidden, strict=False) for c in pair]
+    shorter = min(len(seen), len(hidden))
+    return pairs + seen[shorter:] + hidden[shorter:]
 
 
 def _balance(ranked: Sequence[Candidate], tally: Counter[str]) -> list[Candidate]:
     """At most POOL_MAX, dealt one main topic at a time so that none crowds out another."""
-    queues = {topic: [c for c in ranked if c.topic == topic] for topic in MAIN_TOPICS}
+    queues = {
+        topic: _alternate([c for c in ranked if c.topic == topic]) for topic in MAIN_TOPICS
+    }
     other = [c for c in ranked if c.topic not in MAIN_TOPICS]
     room = POOL_MAX - min(MAX_OTHER, len(other))
     pool: list[Candidate] = []
