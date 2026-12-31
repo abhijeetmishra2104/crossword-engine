@@ -42,6 +42,13 @@ Spec 10 is optional. Start it only if wave 2 has a free terminal; nothing waits 
 | 1 Jan, morning | 09: evaluation, final run on 29, 30, 31 December, checker passes |
 | 1 Jan, afternoon | read the one page, play the three puzzles yourself, make the repo public, send the email |
 
+**Modal credit shapes the clock.** Only about $3.50 of December's credit is left, enough for
+roughly two hours of GPU today: the model smoke test, the player's live tuning, the clue quality
+pass and one training run, each done in one sitting. Everything else today is built against the
+fake model. The evaluation, the submitted run and any reruns happen on 1 January on the renewed
+$30. If the guard stops a live step today, merge the agent anyway when its offline tests pass and
+rerun the live step in the morning.
+
 If one agent falls behind, the cuts in order are: spec 10, the second news source in 03, the
 playbook reflection in 08 (the model alone still learns), extra seeds in 09.
 

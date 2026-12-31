@@ -7,7 +7,7 @@ offline tests, the command entry point and the Makefile.
 **Needs:** nothing. **Runs beside:** 02. **Blocks:** everything else, so finish this first and fast.
 
 **Owns:** `pyproject.toml`, `uv.lock`, `.python-version`, `Makefile`, `.env.example`, `README.md`
-(a 10-line placeholder; spec 09 writes the real one), `src/xword/{__init__,types,config,llm,validate,
+(a 10-line placeholder; spec 09 writes the real one), `src/xword/{__init__,types,config,llm,budget,validate,
 referee,personas,cli}.py`, `fixtures/`, `tests/conftest.py`, `tests/foundation/`.
 
 ## Decisions already made
@@ -36,6 +36,21 @@ referee,personas,cli}.py`, `fixtures/`, `tests/conftest.py`, `tests/foundation/`
 4. **`llm.py`.** `HttpLLM` (implements the protocol), `FakeLLM`, `LLMError`, `get_llm(role)`.
    `get_llm` raises a clear error naming the three variables if they are unset. `FakeLLM` calls its
    handler and JSON-encodes dict results; it also counts calls (`.calls`).
+4b. **`budget.py`** (section 10 of the contracts; this is the hard $30 cap, treat it as safety code).
+   - `modal_month_to_date() -> float | None`: runs `modal billing summary` as a subprocess with a
+     20 s timeout and reads the number after "Metered Cost:". Result cached with its timestamp in
+     `$XWORD_CACHE_DIR/modal_spend.json` for 10 minutes. Any failure returns `None`.
+   - `record(start, end)`: appends one JSON line to `$XWORD_CACHE_DIR/gpu_ledger.jsonl` (open in
+     append mode; one `write` call per line so parallel worktrees do not interleave).
+   - `local_estimate(since: float) -> float`: intervals after `since`, merged when less than 180 s
+     apart, each stretch extended by 180 s tail and 120 s cold start, hours times
+     `XWORD_GPU_USD_PER_HOUR`.
+   - `spent_this_month()`, `remaining()`, `check()` as in the contracts. Months are UTC.
+     `check()` prints a one-line warning to stderr when less than $1 remains.
+   - `HttpLLM` calls `check()` before each live request and `record()` after it (cache hits skip
+     both). `map_json` checks once per batch and stops submitting new requests once `check()` raises.
+   - CLI: `xword budget` prints Modal's figure, the local estimate, the total, the stop line and
+     what remains. Makefile target `budget`.
 5. **`validate.py`.**
    - `clue_leaks(answer, clue)`: exactly `answer.lower() in re.sub(r"[^a-z]", "", clue.lower())`.
    - `derive_slots(grid)`: same scan as the checker; returns `Placement`s in id order.
@@ -60,6 +75,7 @@ referee,personas,cli}.py`, `fixtures/`, `tests/conftest.py`, `tests/foundation/`
    demo:     uv run xword demo
    llm-up:   uv run modal deploy infra/modal_llm.py
    llm-down: uv run modal app stop crossword-llm
+   budget:   uv run xword budget
    fetch:    uv run xword fetch
    train:    uv run xword train
    final:    uv run xword final
@@ -90,6 +106,13 @@ referee,personas,cli}.py`, `fixtures/`, `tests/conftest.py`, `tests/foundation/`
 - `test_llm.py`: with `httpx.MockTransport`: second identical call is served from cache (one HTTP
   call); a 500 then 200 succeeds; invalid JSON is retried once then raises; `map_json` keeps order
   and returns `None` for the failed item; `FakeLLM` round-trips a dict.
+- `test_budget.py` (the `modal` subprocess and the clock are faked): "Metered Cost: 26.46" parses
+  to 26.46; two requests 60 s apart make one stretch and two requests an hour apart make two; one
+  10-minute stretch at $1.10 an hour costs (600 + 180 + 120) / 3600 x 1.10; `spent_this_month` adds
+  the local estimate since the Modal reading; `check()` raises at 28.50 and passes at 28.49; a
+  ledger line from last month is ignored; with Modal unreadable the local estimate alone is used;
+  `check()` does nothing for `http://localhost:11434/v1`; `HttpLLM` makes no HTTP call when
+  `check()` raises, but still serves a cached answer.
 - `test_cli.py`: `xword check fixtures/puzzle_valid.json` exits 0; a broken copy exits 1.
 
 ## Acceptance
@@ -107,6 +130,7 @@ uv run python -c "import xword.player" ; echo $?   # 1 is fine: the package does
 3. "Add the checker wrapper and crossword numbering with tests"
 4. "Add the referee and persona reading with tests"
 5. "Add the model client with cache, retries and a fake"
+5b. "Add the spending guard that stops live calls before the Modal credit runs out"
 6. "Add made-up news fixtures and the command entry point"
 7. "Hand off agent 01"
 

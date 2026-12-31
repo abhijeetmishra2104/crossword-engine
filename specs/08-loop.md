@@ -108,8 +108,9 @@ the changes. The numbers in this file come from the code and are never edited by
 2. `reflect.py` and its prompt; `log.py` (entry building and Markdown rendering).
 3. `train.py`, `final.py`, `cli.py`, resume logic.
 4. `demo.py` with the scripted fakes.
-5. **Live run.** `make fetch && make train`. Expect about 5 to 10 minutes and under $1 with a warm
-   cache. Read all 5 puzzles and the log. If a round crashes, fix the code and rerun with `--fresh`:
+5. **Live run.** `make budget`, then `make fetch && make train`. Expect about 5 to 10 minutes of GPU
+   with a warm cache; your allowance is in section 10 of the contracts. If `BudgetExceeded` stops
+   the run, it resumes where it stopped (rounds already saved are skipped) once the credit renews. Read all 5 puzzles and the log. If a round crashes, fix the code and rerun with `--fresh`:
    that is fixing a bug, not tuning between rounds. Do not hand-edit state, prompts or outputs to
    make numbers look better. If the creator does not improve, report that plainly in the handoff
    with your reading of why; spec 09 and the owner decide what to do.

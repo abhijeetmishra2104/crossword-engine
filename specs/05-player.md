@@ -77,7 +77,8 @@ Schema: `{"candidates": [{"answer": string, "confidence": number}]}` with at mos
    plays, prints each step and the final `Play`. It needs `xword.news`; import it inside the command
    function and fall back to `--news-file` (a `NewsDay` JSON such as a fixture) so the player package
    itself never imports news.
-6. Live tuning (time-box 40 minutes, under $1): write 8 clues by hand for the fixture day
+6. Live tuning (one sitting, time-box 30 minutes, allowance in section 10 of the contracts; run
+   `uv run xword budget` before and after): write 8 clues by hand for the fixture day
    (`fixtures/news/2099-01-01.json`) as a full puzzle saved at `tests/player/fixture_puzzle.json`,
    each with a known answer, mixing headline and body facts, and check that each persona
    solves the ones it should and misses the ones it should. Fix prompt wording, not thresholds, first.

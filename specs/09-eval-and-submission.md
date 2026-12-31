@@ -17,7 +17,7 @@ and assemble everything that gets emailed: README with run steps, the improvemen
 | Repeats | 3 seeds per day per version: 2 versions x 3 days x 3 seeds = 18 puzzles, 54 persona games | one puzzle each |
 | Metrics | share of persona games landing on 5 or 6; mean band distance per puzzle; mean solved per persona; Brier score of the creator's own pre-play predictions | a single headline number |
 | Honesty | if v5 is not better, the report and the one page say so and say why | tuning until it looks good |
-| Learning curve | also evaluate v1 to v4 on one seed per day if budget allows (12 more puzzles); skip if Modal spend so far is above $9 | always running it |
+| Learning curve | also evaluate v1 to v4 on one seed per day (12 more puzzles) only if `uv run xword budget` shows more than $15 remaining after the main evaluation | always running it |
 | Final dates | the three complete IST days before the day of submission; the owner confirms the date before you run | guessing |
 | One page | Markdown, 450 to 550 words, written from the real numbers, plain first-person voice, no hype | a long report |
 
@@ -33,7 +33,9 @@ under `outputs/eval*`.
    words. Add a bootstrap over puzzles (1,000 resamples, seeded) for the difference in band distance
    and print the 90% interval; say clearly when it includes zero.
 3. `evals/cli.py`: `xword eval [--curve] [--seeds 3]`; `xword pack` (step 6).
-4. **Fresh full run.** Ask the owner one question: "Which day are you submitting?" Then
+4. **Fresh full run.** This spec's live work happens in January, on the renewed credit: check with
+   `make budget` that this month's spend is under $10 before starting, and stop if it is not.
+   Ask the owner one question: "Which day are you submitting?" Then
    `make llm-up`, fetch the final days, and run `uv run xword train --fresh && uv run xword final
    --dates D1 D2 D3 && uv run xword eval`. This is the run that is submitted. Check every file:
    `uv run python assignment/check_puzzle.py outputs/final/*.json outputs/rounds/*.json`.

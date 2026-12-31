@@ -12,10 +12,13 @@ and opens a pull request. The owner merges with `./specs/run.sh merge NN`.
 
 ## Rules that are never broken
 
-1. **Zero cost.** No paid API, subscription or trial. The only compute that costs anything is the
-   Modal GPU that serves the open model, and it is paid from Modal's free monthly credit. Never set
-   `min_containers` above 0, never use a GPU bigger than an L40S, always leave the app able to scale
-   to zero. Do not sign up for anything.
+1. **Zero cost, and a hard cap.** No paid API, subscription or trial. Do not sign up for anything.
+   The only compute that costs anything is the Modal GPU that serves the open model, paid from
+   Modal's free credit of $30 per calendar month. That $30 is the absolute ceiling: the workspace's
+   metered cost for a month must never reach it, and the code stops itself at $28.50
+   (`xword.budget`, section 10 of the contracts). Before any step that calls the live model run
+   `uv run xword budget` and obey it. Never set `min_containers` above 0, never use a GPU other than
+   L4 or A10G, never raise `max_containers` above 1, never raise or bypass the stop line.
 2. **Commits are the owner's.** The global git identity is already correct. Never add
    `Co-Authored-By`, "Generated with" or any AI credit to a commit, pull request or file.
 3. **Commit in batches.** Several commits per spec, each one a finished slice with its tests
@@ -47,6 +50,7 @@ make setup      # install Python 3.12 and dependencies with uv
 make test       # offline tests, no network, no GPU
 make demo       # whole loop on made-up news with a fake model, a few seconds
 make llm-up     # deploy the model on Modal        make llm-down   # stop it
+make budget     # Modal dollars used this month and what is left before the stop line
 make fetch      # download and cache the news days
 make train      # the 5 rounds, one command
 make final      # 3 final puzzles from the frozen creator

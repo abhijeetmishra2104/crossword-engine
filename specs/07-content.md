@@ -59,7 +59,8 @@ the exact submission format. This is where "would we enjoy playing it" is won or
    `$XWORD_CACHE_DIR/content/` so a rerun costs nothing.
 7. `cli.py`: `xword content --date D [--show 15]` prints the pool: answer, topic, kind,
    in_headline, salience and the three clues.
-8. **Quality pass on real news (time-box 60 minutes, under $2).** Run the command on 2026-12-21 and
+8. **Quality pass on real news (one sitting, time-box 45 minutes, allowance in section 10 of the
+   contracts; run `uv run xword budget` before and after).** Run the command on 2026-12-21 and
    2026-12-24. Read every clue. Fix the prompts until, by your own count over 40 clues: at least 90%
    are factually supported, no clue leaks, level 3 is noticeably harder than level 1, and at least
    half make you want to solve them. Paste 10 examples (good and bad) in the handoff.

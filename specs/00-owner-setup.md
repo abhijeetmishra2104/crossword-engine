@@ -4,11 +4,15 @@ Five minutes now, ten minutes at the end.
 
 ## Now, before any agent starts
 
-1. **Cap Modal spend.** Open modal.com, Settings, Usage and billing.
-   - Confirm the plan is Starter and the free credit shows $30.
-   - If a card is on file, set the workspace spend limit so nothing beyond the free credit can be
-     charged. If no card is on file, nothing can be charged and there is nothing to do.
-   - The whole build is budgeted at about $12 of that credit. Agent 02 reports real spend.
+1. **Cap Modal spend at the $30 credit.** Open modal.com, Settings, Usage and billing.
+   - On 31 December Modal reported **$26.46 of December's $30 already used** by earlier apps, so
+     about $3.50 is left until the credit renews on 1 January. The plan spends about $2.50 of it
+     today and about $10 in January.
+   - If a card is on file: set the workspace budget to $30 so nothing beyond the credit can be
+     charged, or remove the card. If no card is on file, Modal simply stops at $30.
+   - The code has its own stop at $28.50 for the month. `make budget` shows where you are at any
+     time; `modal billing summary` is Modal's own number.
+   - Do not start other Modal apps of yours until this is submitted; they draw on the same credit.
 2. **Nothing else to install.** Already checked on this Mac: `git` identity is
    `abhijeetmishra2104 <mishrabhijeet2104@gmail.com>`, `gh` is logged in, `uv`, `modal` and `claude`
    are installed, Modal is logged in as `abhijeetmishra2104`.
