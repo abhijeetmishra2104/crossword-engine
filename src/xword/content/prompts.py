@@ -88,12 +88,12 @@ Good clues:
 - ALBUM: Surprise midnight release with 11 new songs
 - MERGER: Deal turning two rival airlines into one"""
 
-VERIFY_SYSTEM = """You check clues for a news crossword before it is printed. You get a headline, a \
-sentence from the article, a clue and its answer.
+VERIFY_SYSTEM = """You check clues for a news crossword before it is printed. You get a news \
+article, a clue and its answer.
 
-"supported": true if the headline and the sentence together show that the clue is a true \
+"supported": true if the article shows that the clue is a true \
 description of the answer. A general fact everyone knows (Mumbai is a city) is fine. False if the \
-clue states something they do not show, or describes something other than the answer.
+clue states something the article does not show, or describes something other than the answer.
 "unique": true if a person who knows this story would settle on this answer. False only if you can \
 name another word of the same length that fits the clue and the story just as well.
 "problem": one short sentence naming what is wrong, or an empty string when both are true."""
@@ -134,9 +134,9 @@ def clue_messages(
     return _chat(system, user)
 
 
-def verify_messages(headline: str, evidence: str, clue: str, answer: str) -> list[dict]:
+def verify_messages(article: Article, clue: str, answer: str) -> list[dict]:
     return _chat(
         VERIFY_SYSTEM,
-        f"Headline: {headline}\nSentence: {evidence}\nClue: {clue}\n"
-        f"Answer: {answer} ({len(answer)} letters)",
+        f"Headline: {article.title}\n\nBody:\n{article.text}\n\n"
+        f"Clue: {clue}\nAnswer: {answer} ({len(answer)} letters)",
     )
