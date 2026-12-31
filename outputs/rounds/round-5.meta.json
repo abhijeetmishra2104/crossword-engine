@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "creator_version": 4,
+  "plan": {
+    "layout": {
+      "grid": [
+        "AKRAM###B",
+        "####A###A",
+        "##RAHUL#C",
+        "####A###H",
+        "#MAGNETIC",
+        "##W#A#A#H",
+        "##H#D#T#A",
+        "#HASINA#N",
+        "##D######"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "AKRAM",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "MAHANADI",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "BACHCHAN",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "4A",
+          "answer": "RAHUL",
+          "direction": "across",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "5A",
+          "answer": "MAGNETIC",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "AWHAD",
+          "direction": "down",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "7D",
+          "answer": "TATA",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "8A",
+          "answer": "HASINA",
+          "direction": "across",
+          "row": 8,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "AKRAM": 1,
+        "MAHANADI": 4,
+        "BACHCHAN": 1,
+        "RAHUL": 1,
+        "MAGNETIC": 4,
+        "AWHAD": 2,
+        "TATA": 2,
+        "HASINA": 3
+      },
+      "score": 1.45
+    },
+    "levels": {
+      "AKRAM": 1,
+      "MAHANADI": 1,
+      "BACHCHAN": 1,
+      "RAHUL": 1,
+      "MAGNETIC": 3,
+      "AWHAD": 3,
+      "TATA": 1,
+      "HASINA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "AKRAM",
+        "article_id": "d2f938903bd5",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "MAHANADI",
+        "article_id": "67843c6f0e31",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "BACHCHAN",
+        "article_id": "93be37d9645f",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.125
+      },
+      {
+        "word_id": "4A",
+        "answer": "RAHUL",
+        "article_id": "bd1c1e292bc5",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "5A",
+        "answer": "MAGNETIC",
+        "article_id": "cdbeceae2793",
+        "topic": "other",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "AWHAD",
+        "article_id": "159e3a960078",
+        "topic": "other",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7D",
+        "answer": "TATA",
+        "article_id": "52f886d71c0f",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "HASINA",
+        "article_id": "a7d5e6baa2fe",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.397688346822829,
+      "entertainment_fan": 5.760876517973274,
+      "current_affairs_fan": 5.49500576535372
+    },
+    "band_prob": {
+      "sports_fan": 0.723113274242748,
+      "entertainment_fan": 0.7227850389784973,
+      "current_affairs_fan": 0.7745990634049612
+    },
+    "objective": -0.761380616851806,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

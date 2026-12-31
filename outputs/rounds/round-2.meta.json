@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "creator_version": 1,
+  "plan": {
+    "layout": {
+      "grid": [
+        "######A##",
+        "CUMMINS##",
+        "H#####H##",
+        "I##A##E##",
+        "TRUMP#S##",
+        "K##B###G#",
+        "UJJAIN#O#",
+        "L##N###L#",
+        "#GAIKWAD#"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "ASHES",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "2A",
+          "answer": "CUMMINS",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "CHITKUL",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3D",
+          "answer": "AMBANI",
+          "direction": "down",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "4A",
+          "answer": "TRUMP",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "GOLD",
+          "direction": "down",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "id": "6A",
+          "answer": "UJJAIN",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "GAIKWAD",
+          "direction": "across",
+          "row": 9,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "ASHES": 1,
+        "CUMMINS": 2,
+        "CHITKUL": 3,
+        "AMBANI": 3,
+        "TRUMP": 2,
+        "GOLD": 1,
+        "UJJAIN": 2,
+        "GAIKWAD": 2
+      },
+      "score": 1.354701
+    },
+    "levels": {
+      "ASHES": 3,
+      "CUMMINS": 2,
+      "CHITKUL": 1,
+      "AMBANI": 1,
+      "TRUMP": 2,
+      "GOLD": 3,
+      "UJJAIN": 2,
+      "GAIKWAD": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "ASHES",
+        "article_id": "be35ac844eed",
+        "topic": "sports",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2A",
+        "answer": "CUMMINS",
+        "article_id": "be35ac844eed",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "2D",
+        "answer": "CHITKUL",
+        "article_id": "23eb2a84acf5",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "3D",
+        "answer": "AMBANI",
+        "article_id": "4712160fe5fa",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4A",
+        "answer": "TRUMP",
+        "article_id": "af20e3018944",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5D",
+        "answer": "GOLD",
+        "article_id": "36fa16ce138f",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6A",
+        "answer": "UJJAIN",
+        "article_id": "8629791a0201",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7A",
+        "answer": "GAIKWAD",
+        "article_id": "756204f3df68",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.539453325847705,
+      "entertainment_fan": 5.834841334579353,
+      "current_affairs_fan": 5.685898870984422
+    },
+    "band_prob": {
+      "sports_fan": 0.7910779315611479,
+      "entertainment_fan": 0.7565435005024032,
+      "current_affairs_fan": 0.8857154662459912
+    },
+    "objective": -0.5120820476840593,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

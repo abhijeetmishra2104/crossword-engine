@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##C#####K",
+    "##L##G##I",
+    "##I##O##S",
+    "##C##V##H",
+    "##KOLI##A",
+    "TDB##NOON",
+    "A#A##D###",
+    "JAISWAL##",
+    "##T######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CLICKBAIT",
+      "clue": "Misleading headlines or thumbnails targeted by the proposed framework",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why India’s plan for your social media feed could worry Big Tech",
+        "url": "https://indianexpress.com/article/business/india-online-safety-consultation-opt-out-social-media-algorithms-vpn-clickbait-11019893/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "KISHAN",
+      "clue": "He was replaced by Prabhsimran Singh behind the stumps",
+      "topic": "sports",
+      "source": {
+        "title": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings",
+        "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-injury-back-spasms-india-sri-lanka-cuttack-11020102/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "GOVINDA",
+      "clue": "Actor joining the cast of Alliance Season 2",
+      "topic": "entertainment",
+      "source": {
+        "title": "Not Sunita Ahuja, Govinda to enter Alliance 2 with Roopa co-star Komal Rani, to stay for 2 weeks",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/not-sunita-ahuja-govinda-to-enter-alliance-2-with-roopa-co-star-komal-rani-to-stay-for-2-weeks-11019409/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "KOLI",
+      "clue": "Only Indian individual to tour the upcoming Harry Potter sets",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prajakta Koli on representing India at Grand Palais and Harry Potter series sets: ‘Still pinching myself’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/prajakta-koli-on-representing-india-at-grand-palais-and-harry-potter-series-sets-11019408/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TDB",
+      "clue": "Entity responsible for choosing the latest batch of companies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fresh batch of 23 companies selected for funding through RDI Fund",
+        "url": "https://indianexpress.com/article/india/rdi-fund-23-companies-funding-11020039/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "TAJ",
+      "clue": "Delhi hotel hosting a festive installation with rare diamonds",
+      "topic": "other",
+      "source": {
+        "title": "From Rs 125 crore diamonds to gold: 5 of the world’s most extravagant Christmas trees",
+        "url": "https://indianexpress.com/article/lifestyle/life-style/delhi-taj-palace-abu-dhabi-emirates-palace-expensive-christmas-trees-11016025/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "NOON",
+      "clue": "Beverage served in three cups on a wooden tray",
+      "topic": "entertainment",
+      "source": {
+        "title": "Medha Shankar parties with Samay Raina amid dating rumours; Tanmay Bhat calls her ‘queen of quips’",
+        "url": "https://indianexpress.com/article/entertainment/web-series/medha-shankar-parties-with-samay-raina-amid-dating-rumours-tanmay-bhat-calls-her-queen-of-quips-11019565/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "JAISWAL",
+      "clue": "Batter who scored a century in the Vijay Hazare Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "Yashasvi Jaiswal hits third straight Vijay Hazare ton a day after ODI omission",
+        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-third-straight-vijay-hazare-ton-odi-omission-wrap-11019992/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "4A",
+          "guess": "KOLI"
+        },
+        {
+          "word": "5A",
+          "guess": "RDI"
+        },
+        {
+          "word": "7A",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "1D",
+          "guess": "CLICKBAIT"
+        },
+        {
+          "word": "5D",
+          "guess": "TAJ"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "KOLI"
+        },
+        {
+          "word": "5A",
+          "guess": "RDI"
+        },
+        {
+          "word": "5D",
+          "guess": "TAJ"
+        },
+        {
+          "word": "6A",
+          "guess": "NOON"
+        },
+        {
+          "word": "3D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "7A",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "1D",
+          "guess": "CLICKBAIT"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CLICKBAIT"
+        },
+        {
+          "word": "3D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "4A",
+          "guess": "KOLI"
+        },
+        {
+          "word": "5A",
+          "guess": "TDB"
+        },
+        {
+          "word": "7A",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "5D",
+          "guess": "TAJ"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
