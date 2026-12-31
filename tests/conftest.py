@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 from xword import config
-from xword.types import Puzzle
+from xword.types import NewsDay, Puzzle
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -27,3 +27,9 @@ def isolated_settings(request, monkeypatch, tmp_path):
 def sample_puzzle() -> Puzzle:
     """The official sample puzzle, plays included."""
     return Puzzle.model_validate_json((ROOT / "fixtures/puzzle_valid.json").read_text())
+
+
+@pytest.fixture
+def news_day() -> NewsDay:
+    """A made-up day of news, 2099-01-01. A second one, 2099-01-02, sits beside it."""
+    return NewsDay.model_validate_json((ROOT / "fixtures/news/2099-01-01.json").read_text())
