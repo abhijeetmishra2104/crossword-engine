@@ -69,3 +69,36 @@ def test_the_page_loads_nothing_from_the_network():
 def test_banned_words_are_absent(word):
     # The whole file is searched, because the script also writes visible text.
     assert not re.search(rf"\b{word}\b", PAGE, re.I)
+
+
+def test_replay_of_the_sports_fan_ends_with_five_solved_and_a_streak_of_three():
+    play = "sample.plays[0]"
+    end = run_logic(f"replayStep(sample, {play}, {play}.attempts.length)")
+    assert len(end["solved"]) == 5
+    assert (end["streak"], end["limit"], end["gaveUp"]) == (3, 3, True)
+    start = run_logic(f"replayStep(sample, {play}, 0)")
+    assert (start["letters"], start["solved"], start["last"]) == ({}, [], None)
+
+
+def test_replay_agrees_with_every_recorded_play():
+    ends = run_logic("sample.plays.map((p) => replayStep(sample, p, p.attempts.length))")
+    for play, end in zip(SAMPLE["plays"], ends, strict=True):
+        assert (len(end["solved"]), end["gaveUp"]) == (play["words_solved"], play["gave_up"])
+
+
+def test_a_wrong_guess_shows_until_the_next_try_and_a_right_one_clears_the_streak():
+    play = {"persona": "sports_fan", "attempts": [
+        {"word": "3A", "guess": "SONGS"}, {"word": "3A", "guess": "ALBUM"}, {"word": "1D", "guess": ""},
+    ]}
+    wrong, right, blank = run_logic(f"[1, 2, 3].map((n) => replayStep(sample, {json.dumps(play)}, n))")
+    row = lambda state: "".join(state["letters"].get(f"2,{col}", "_") for col in range(5))  # noqa: E731
+    assert (row(wrong), wrong["streak"], wrong["last"]["right"]) == ("SONGS", 1, False)
+    assert (row(right), right["streak"], right["last"]["right"]) == ("ALBUM", 0, True)
+    assert (row(blank), blank["streak"], blank["solved"]) == ("ALBUM", 1, ["3A"])
+
+
+def test_a_file_with_unreadable_plays_is_refused_but_an_unplayed_one_is_fine():
+    assert run_logic("problemWith({...sample, plays: []})") == ""
+    assert run_logic("problemWith({...sample, plays: [{persona: 'cat', attempts: []}]})") == (
+        "its plays cannot be read"
+    )
