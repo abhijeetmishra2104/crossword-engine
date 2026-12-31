@@ -1,6 +1,7 @@
 """The part of the creator that learns: predict solves, plan a puzzle, refit from play."""
 
 from xword.brain.features import make_meta
+from xword.brain.learn import update
 from xword.brain.planner import Plan, plan
 from xword.brain.state import (
     CreatorState,
@@ -23,4 +24,5 @@ __all__ = [
     "plan",
     "predict",
     "save_state",
+    "update",
 ]
