@@ -5,6 +5,7 @@ from pathlib import Path
 import pytest
 
 from xword import config
+from xword.types import Puzzle
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -20,3 +21,9 @@ def isolated_settings(request, monkeypatch, tmp_path):
         monkeypatch.setenv("XWORD_CACHE_DIR", str(tmp_path / "cache"))
     yield
     config.get_settings.cache_clear()
+
+
+@pytest.fixture
+def sample_puzzle() -> Puzzle:
+    """The official sample puzzle, plays included."""
+    return Puzzle.model_validate_json((ROOT / "fixtures/puzzle_valid.json").read_text())
