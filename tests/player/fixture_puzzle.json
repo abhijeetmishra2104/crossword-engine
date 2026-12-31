@@ -1,0 +1,130 @@
+{
+ "puzzle_id": "player-fixture",
+ "news_date": "2099-01-01",
+ "grid": [
+  "######M##",
+  "######A##",
+  "LANTERN##",
+  "I#####G##",
+  "BRICK#O#P",
+  "R####W##I",
+  "ARKALE##L",
+  "R####L##O",
+  "Y##BUDGET"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "MANGO",
+   "clue": "Ice cream flavour the 12-year-old champion wanted after her win",
+   "topic": "sports",
+   "source": {
+    "title": "Schoolgirl Tara Wexlani becomes youngest chess champion",
+    "url": "https://example.com/sports/chess/schoolgirl-tara-wexlani-becomes-youngest-chess-champion",
+    "published_date": "2099-01-01"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "LANTERN",
+   "clue": "Space drama with a record opening day: ___ of Mars",
+   "topic": "entertainment",
+   "source": {
+    "title": "Space drama Lantern of Mars breaks opening day record",
+    "url": "https://example.com/entertainment/film/space-drama-lantern-of-mars-breaks-opening-day-record",
+    "published_date": "2099-01-01"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "answer": "LIBRARY",
+   "clue": "Where the 12-year-old champion learned chess, as her mother cleaned",
+   "topic": "sports",
+   "source": {
+    "title": "Schoolgirl Tara Wexlani becomes youngest chess champion",
+    "url": "https://example.com/sports/chess/schoolgirl-tara-wexlani-becomes-youngest-chess-champion",
+    "published_date": "2099-01-01"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "BRICK",
+   "clue": "Its powder became red desert dust for a film crew",
+   "topic": "entertainment",
+   "source": {
+    "title": "Space drama Lantern of Mars breaks opening day record",
+    "url": "https://example.com/entertainment/film/space-drama-lantern-of-mars-breaks-opening-day-record",
+    "published_date": "2099-01-01"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "PILOT",
+   "clue": "Danika Ostrell promised that not one of these would lose a job",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rival airlines Skylark and Bluefin agree merger",
+    "url": "https://example.com/business/rival-airlines-skylark-and-bluefin-agree-merger",
+    "published_date": "2099-01-01"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "answer": "WELD",
+   "clue": "What Vihaan Strome spent four months learning to do",
+   "topic": "entertainment",
+   "source": {
+    "title": "Space drama Lantern of Mars breaks opening day record",
+    "url": "https://example.com/entertainment/film/space-drama-lantern-of-mars-breaks-opening-day-record",
+    "published_date": "2099-01-01"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "ARKALE",
+   "clue": "Teen striker with a hat-trick on league debut",
+   "topic": "sports",
+   "source": {
+    "title": "Teen striker Zubin Arkale scores hat-trick on league debut",
+    "url": "https://example.com/sports/football/teen-striker-zubin-arkale-scores-hat-trick-on-league-debut",
+    "published_date": "2099-01-01"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "BUDGET",
+   "clue": "Velmora plan that doubles school funding",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Velmora budget doubles school funding and scraps bridge toll",
+    "url": "https://example.com/politics/velmora-budget-doubles-school-funding-and-scraps-bridge-toll",
+    "published_date": "2099-01-01"
+   }
+  }
+ ],
+ "plays": []
+}
