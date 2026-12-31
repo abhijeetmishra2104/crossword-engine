@@ -53,6 +53,14 @@ def test_nothing_the_player_imports_leads_to_the_creator():
     assert {path.name: bad for path, names in graph.items() if (bad := forbidden(names))} == {}
 
 
+def test_only_the_command_may_load_news_and_only_inside_a_function():
+    """`xword play` stands outside the game: it reads the day, then hands `play` the Doc list."""
+    tree = ast.parse((PLAYER / "cli.py").read_text())
+    assert {name.split(".")[1] for name in forbidden(set(imports(tree)))} <= {"news"}
+    top_level = ast.Module([n for n in tree.body if not isinstance(n, ast.FunctionDef)], [])
+    assert forbidden(set(imports(top_level))) == set()
+
+
 def test_loading_the_player_loads_none_of_them():
     code = "import sys, xword.player; print(*(m for m in sys.modules if m.startswith('xword.')))"
     loaded = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True)
