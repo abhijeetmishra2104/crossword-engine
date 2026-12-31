@@ -21,6 +21,12 @@ def has_word(text: str, answer: str) -> bool:
     return re.search(rf"(?<![a-z0-9]){re.escape(fold(answer))}(?![a-z0-9])", fold(text)) is not None
 
 
+def is_initials(text: str, answer: str) -> bool:
+    """True if the text only ever writes the answer in capitals, as it does NMC."""
+    seen = re.findall(rf"(?<![A-Za-z0-9]){re.escape(answer)}(?![A-Za-z0-9])", text, re.I)
+    return bool(seen) and all(word == answer for word in seen)
+
+
 def flat(text: str) -> str:
     """Text for comparing quotations: spacing, quote marks and kinds of dash do not count."""
     return " ".join(_QUOTES.sub("", fold(text).translate(_DASHES)).split())

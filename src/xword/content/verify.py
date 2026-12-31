@@ -1,4 +1,5 @@
-"""A last check of the 8 chosen clues: is each one true, and does it point to one answer?"""
+"""A last check of the 8 chosen clues: is each one true, does it point to one answer, and is
+it fit to play with?"""
 
 from xword.content.mine import ask_all
 from xword.content.prompts import VERIFY_SCHEMA, verify_messages
@@ -37,4 +38,6 @@ def verify_clues(puzzle: Puzzle, day: NewsDay, llm: LLM) -> dict[str, str]:
             problems[word.id] = reply["problem"] or "the article does not support the clue"
         elif not reply["unique"]:
             problems[word.id] = reply["problem"] or "another answer fits as well"
+        elif not reply["tasteful"]:
+            problems[word.id] = reply["problem"] or "it makes a game of someone's misfortune"
     return problems

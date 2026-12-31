@@ -51,6 +51,15 @@ def test_the_evidence_must_name_the_answer(news_day):
     assert answers(news_day, {CHESS: [proposal("WEXLANI", line)]}) == ["WEXLANI"]
 
 
+def test_initials_need_a_headline(news_day):
+    line = "The NMC wrote to every college about its empty posts."
+    article(news_day, "Wexlani").text += f" {line}"
+    mined = {CHESS: [proposal("NMC", line, kind="proper")]}
+    assert answers(news_day, mined) == []
+    news_day.articles[-1].title = "NMC raises the retirement age"
+    assert answers(news_day, mined) == ["NMC"]
+
+
 def test_a_sensitive_article_gives_nothing(news_day):
     good = proposal("MANGO", sentence(news_day, "mango", "Wexlani"))
     assert answers(news_day, {CHESS: ("sensitive", [good])}) == []
@@ -118,7 +127,7 @@ def test_a_big_day_is_cut_to_a_balanced_pool():
     ):
         for i in range(count):
             words = [f"{letters[t]}{letters[i]}{end}QZ" for end in "XY"]
-            line = f"Here the words {words[0]} and {words[1]} stand."
+            line = f"Here the words {words[0].title()} and {words[1].title()} stand."
             title = f"Story {topic} {i}"
             stories.append(Article(
                 id=title, url="http://x", title=title, published_date="2099-01-01", topic=topic,
@@ -137,7 +146,7 @@ def test_body_answers_are_not_crowded_out_by_headline_answers():
     stories, mined = [], {}
     for i, code in enumerate(letters + letters.lower()):
         words = [f"{code.upper()}{'Q' if i < 26 else 'Z'}{end}" for end in ("XX", "YY")]
-        line = f"Here the two words {words[0]} and {words[1]} stand."
+        line = f"Here the two words {words[0].title()} and {words[1].title()} stand."
         title = f"Story {i} {words[0]}"
         stories.append(Article(
             id=title, url="http://x", title=title, published_date="2099-01-01", topic="sports",

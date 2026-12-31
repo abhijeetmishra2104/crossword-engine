@@ -93,7 +93,7 @@ def scripted_answer(messages: list[dict], json_schema: dict | None) -> dict:
     if json_schema == CLUES_SCHEMA:
         return _clues(messages)
     if json_schema == VERIFY_SCHEMA:
-        return {"supported": True, "unique": True, "problem": ""}
+        return {"supported": True, "unique": True, "tasteful": True, "problem": ""}
     if json_schema == REFLECT_SCHEMA:
         return _reflect(messages)
     raise ValueError("the demo model has no script for this request")

@@ -78,4 +78,4 @@ def full_llm(news_day) -> ContentLLM:
                 for n, word in ((1, "Plain"), (2, "Odd"), (3, "Rare"))}
 
     return ContentLLM(_proposals(news_day), clue,
-                      lambda _: {"supported": True, "unique": True, "problem": ""})
+                      lambda _: {"supported": True, "unique": True, "tasteful": True, "problem": ""})

@@ -33,7 +33,7 @@ MINE_SCHEMA = _object(
     },
 )
 CLUES_SCHEMA = _object(level1=_TEXT, level2=_TEXT, level3=_TEXT)
-VERIFY_SCHEMA = _object(supported=_YES_NO, unique=_YES_NO, problem=_TEXT)
+VERIFY_SCHEMA = _object(supported=_YES_NO, unique=_YES_NO, tasteful=_YES_NO, problem=_TEXT)
 
 MINE_SYSTEM = f"""You choose answers for a daily news crossword in India. You are given one news \
 article. Pick up to {MAX_ANSWERS} words from it that would make good crossword answers.
@@ -124,7 +124,10 @@ description of the answer. A general fact everyone knows (Mumbai is a city) is f
 clue states something the article does not show, or describes something other than the answer.
 "unique": true if a person who knows this story would settle on this answer. False only if you can \
 name another word of the same length that fits the clue and the story just as well.
-"problem": one short sentence naming what is wrong, or an empty string when both are true."""
+"tasteful": false if the clue or its answer makes a game of a real person's illness, death, grief \
+or suffering, or if the answer names somebody accused or suspected of a crime, or a victim of one. \
+Ordinary politics, disputes, criticism, defeats and gossip are fine, and so is everything else.
+"problem": one short sentence naming what is wrong, or an empty string when all three are true."""
 
 
 def _chat(system: str, user: str) -> list[dict]:
