@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# fetched article text and model caches never go into git
+data/
+.cache/
+*.sqlite
+# scratch runs; only outputs/ and submission/ are kept
+runs/
