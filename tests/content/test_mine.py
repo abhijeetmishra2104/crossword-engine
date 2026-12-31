@@ -60,6 +60,13 @@ def test_initials_need_a_headline(news_day):
     assert answers(news_day, mined) == ["NMC"]
 
 
+def test_an_illness_is_never_an_answer(news_day):
+    """The clue check let "Neurological condition affecting ..." a named person through."""
+    line = "His family says he also has dementia and needs constant care."
+    article(news_day, "Wexlani").text += f" {line}"
+    assert answers(news_day, {CHESS: [proposal("DEMENTIA", line)]}) == []
+
+
 def test_a_sensitive_article_gives_nothing(news_day):
     good = proposal("MANGO", sentence(news_day, "mango", "Wexlani"))
     assert answers(news_day, {CHESS: ("sensitive", [good])}) == []

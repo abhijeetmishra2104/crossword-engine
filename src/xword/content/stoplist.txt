@@ -27,3 +27,7 @@ place plan plans point points post posts press public question read report repor
 role row senior share shared show shows side source sources speaking spoke state statement states story
 team time times told top update updates use used user users video videos view viral watch way woman women
 work working world young
+# illness and suffering
+alzheimer autism cancer coma dementia depressed diabetes disabled disease dengue epilepsy funeral
+hiv illness injury injuries leukaemia leukemia miscarriage mourning obituary paralysed paralysis
+parkinson suicide surgery tumour tumor

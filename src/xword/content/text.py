@@ -49,8 +49,13 @@ def _sections() -> dict[str, frozenset[str]]:
 
 
 def stop_words() -> frozenset[str]:
-    """Words that never make an answer."""
-    return frozenset().union(*_sections().values())
+    """Words too common to make an answer."""
+    return frozenset().union(*_sections().values()) - illness_words()
+
+
+def illness_words() -> frozenset[str]:
+    """Illness and suffering: in the news these are always somebody's, so never an answer."""
+    return _sections()["illness and suffering"]
 
 
 def content_words(text: str) -> list[str]:
