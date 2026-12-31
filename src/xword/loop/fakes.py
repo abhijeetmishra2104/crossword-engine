@@ -16,7 +16,14 @@ from xword.loop.tools import PlayFn, Tools
 from xword.types import Candidate, NewsDay, PlayTrace, WordMeta
 
 NEWS = Path(__file__).resolve().parents[3] / "fixtures/news"
+ROUNDS = 5
 MAX_LAYOUTS = 40
+
+
+def demo_dates() -> list[str]:
+    """The fixture days, repeated until there are enough."""
+    days = sorted(path.stem for path in NEWS.glob("*.json"))
+    return [days[i % len(days)] for i in range(ROUNDS)]
 
 
 def _field(messages: list[dict], name: str) -> str:
