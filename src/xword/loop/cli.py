@@ -1,4 +1,4 @@
-"""`xword train` and `xword final`."""
+"""`xword train`, `xword final` and `xword demo`."""
 
 import argparse
 import sys
@@ -8,6 +8,7 @@ from xword.brain import load_state
 from xword.budget import BudgetExceeded
 from xword.config import get_settings
 from xword.llm import LLMError
+from xword.loop.demo import show_demo
 from xword.loop.final import FINAL_PUZZLES, check_dates, default_dates, final
 from xword.loop.log import LogEntry
 from xword.loop.tools import live_tools
@@ -75,3 +76,6 @@ def register(subparsers) -> None:
     final_parser.add_argument("--dates", nargs=FINAL_PUZZLES, metavar="D",
                               help="by default the 3 complete days before today")
     final_parser.set_defaults(func=_final)
+
+    demo = subparsers.add_parser("demo", help="the whole loop offline, on made-up news")
+    demo.set_defaults(func=lambda args: show_demo())
