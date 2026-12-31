@@ -1,0 +1,71 @@
+"""The page is one file: its logic block runs in node, the rest is checked as text."""
+
+import json
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+PAGE = (ROOT / "web/index.html").read_text(encoding="utf-8")
+SAMPLE = json.loads((ROOT / "assignment/sample_puzzle.json").read_text())
+
+
+def run_logic(expression: str) -> object:
+    """The value of a JavaScript expression, with the page's logic and `sample` in scope."""
+    if shutil.which("node") is None:
+        pytest.skip("node is not installed, so the page's logic cannot be run")
+    logic = re.search(r'<script id="logic">(.*?)</script>', PAGE, re.S).group(1)
+    script = f"{logic}\nconst sample = {json.dumps(SAMPLE)};\nconsole.log(JSON.stringify({expression}));"
+    done = subprocess.run(["node", "-"], input=script, capture_output=True, text=True, timeout=30)
+    assert done.returncode == 0, done.stderr
+    return json.loads(done.stdout)
+
+
+def test_numbering_matches_the_sample():
+    keys = ("id", "direction", "row", "col", "answer")
+    slots = run_logic("numbering(sample.grid)")
+    by_id = lambda slot: slot["id"]  # noqa: E731
+    assert sorted(slots, key=by_id) == sorted(
+        ({key: word[key] for key in keys} for word in SAMPLE["words"]), key=by_id
+    )
+
+
+def test_check_word_needs_every_letter_right():
+    album = "sample.words.find((w) => w.id === '3A')"
+    right = {f"2,{col}": letter for col, letter in enumerate("ALBUM")}
+    for letters, expected in (
+        (right, True),
+        (right | {"2,4": "S"}, False),
+        ({k: v for k, v in right.items() if k != "2,4"}, False),
+        ({}, False),
+    ):
+        assert run_logic(f"checkWord({album}, {json.dumps(letters)})") is expected
+
+
+def test_arrows_pass_over_empty_cells_and_stop_at_the_edge():
+    assert run_logic("nextCell(sample.grid, '0,0', 0, 1)") == "0,6"
+    assert run_logic("nextCell(sample.grid, '0,6', 0, 1)") == "0,6"
+
+
+def test_dropped_files_are_checked():
+    assert run_logic("problemWith(sample)") == ""
+    assert run_logic("problemWith(null)") == "it is not a puzzle file"
+    assert run_logic("problemWith({...sample, words: sample.words.slice(1)})") == (
+        "the words do not match the grid"
+    )
+    assert run_logic("problemWith({...sample, grid: ['ABC']})") == "the grid is not 9 by 9"
+
+
+def test_the_page_loads_nothing_from_the_network():
+    assert not re.search(r"https?://", PAGE)
+    assert "@import" not in PAGE
+    assert not re.search(r"<link[^>]*stylesheet", PAGE)
+
+
+@pytest.mark.parametrize("word", ["quiet", "real"])
+def test_banned_words_are_absent(word):
+    # The whole file is searched, because the script also writes visible text.
+    assert not re.search(rf"\b{word}\b", PAGE, re.I)
