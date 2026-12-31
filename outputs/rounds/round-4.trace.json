@@ -1,0 +1,215 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "KASHMIR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "BOUNDARY",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "________",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "YATRA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "KOHLI",
+        "correct": false,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "AARTI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A_R__",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "BRAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_R_R",
+        "attempt_no": 1
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "B____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_H_N",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "KASHMIR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "YATRA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "KHAN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_H__",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "AARTI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__R__",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "BRAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_R__",
+        "attempt_no": 1
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___N_AR_",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___I_",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 15,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "KASHMIR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "YATRA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "HARIS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "AARTI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__R_I",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "BRAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_R__",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "SHAH",
+        "correct": false,
+        "confidence": 95.0,
+        "pattern": "_H__",
+        "attempt_no": 1
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____AR_",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

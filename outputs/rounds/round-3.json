@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "#########",
+    "######G##",
+    "##ARORA#G",
+    "##A###U#L",
+    "BJP###B#A",
+    "#O#ARBAAZ",
+    "#G######E",
+    "JINNAH##R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "GAUBA",
+      "clue": "Leader of the group proposing narrower patent opposition windows",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why proposed changes to India’s patent law could delay access to affordable medicines",
+        "url": "https://indianexpress.com/article/explained/explained-health/india-patent-law-changes-generic-drugs-affordable-medicines-11021744/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "ARORA",
+      "clue": "Actress who lost 14 kg in a year",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amrita Arora on losing 14 kg in a year, recalls husband’s words: ‘This is not the person I know’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/amrita-arora-on-losing-14-kg-in-a-year-recalls-husbands-words-11021688/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "AAP",
+      "clue": "Political party that dropped from 14 seats to just two",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From 14 seats to just 2: What went wrong for AAP in Chandigarh civic polls?",
+        "url": "https://indianexpress.com/article/political-pulse/aap-chandigarh-civic-poll-results-2026-evm-punjab-strategy-11021745/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "GLAZER",
+      "clue": "Majority shareholders facing a sea of green and gold",
+      "topic": "sports",
+      "source": {
+        "title": "Why Manchester United fans want to turn Old Trafford into sea of green and gold on Sunday",
+        "url": "https://indianexpress.com/article/sports/football/manchester-united-fan-protests-old-trafford-green-and-gold-glazers-premier-league-relegation-11021851/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BJP",
+      "clue": "Political force that retained its standing in Chandigarh's 2026 civic polls",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How BJP kept its edge in Chandigarh’s 2026 civic polls: Know the 5 reasons",
+        "url": "https://indianexpress.com/article/political-pulse/chandigarh-municipal-corporation-2026-bjp-five-factors-aap-congress-11021861/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "JOGI",
+      "clue": "Title track for the film Dhurandhar",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Ranveer Singh suggested Hanumankind for Dhurandhar,’ reveals Shashwat Sachdev",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-singh-suggested-hanumankind-for-dhurandhar-reveals-shashwat-sachdev-11021765/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "ARBAAZ",
+      "clue": "Actor who declined a role in Khiladi",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arbaaz Khan says he turned down Akshay Kumar’s role in Khiladi, signed Daraar ‘on the road’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/arbaaz-khan-turned-down-akshay-kumar-role-in-khiladi-signed-daraar-on-the-road-11021764/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "JINNAH",
+      "clue": "Founder of Pakistan celebrated on his 150th birth anniversary",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Jinnah at 150: Four questions about the man who founded Pakistan",
+        "url": "https://indianexpress.com/article/explained/explained-history/jinnah-150-birth-anniversary-pakistan-founder-facts-myths-11021863/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "2D",
+          "guess": "AAP"
+        },
+        {
+          "word": "3D",
+          "guess": "GLAZER"
+        },
+        {
+          "word": "4A",
+          "guess": "BJP"
+        },
+        {
+          "word": "6A",
+          "guess": "ARBAAZ"
+        },
+        {
+          "word": "7A",
+          "guess": "JINNAH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "2D",
+          "guess": "AAP"
+        },
+        {
+          "word": "4A",
+          "guess": "BJP"
+        },
+        {
+          "word": "5D",
+          "guess": "JOGI"
+        },
+        {
+          "word": "6A",
+          "guess": "ARBAAZ"
+        },
+        {
+          "word": "7A",
+          "guess": "JINNAH"
+        },
+        {
+          "word": "3D",
+          "guess": "GLAZER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GAUBA"
+        },
+        {
+          "word": "2A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "2D",
+          "guess": "AAP"
+        },
+        {
+          "word": "4A",
+          "guess": "BJP"
+        },
+        {
+          "word": "6A",
+          "guess": "ARBAAZ"
+        },
+        {
+          "word": "7A",
+          "guess": "JINNAH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

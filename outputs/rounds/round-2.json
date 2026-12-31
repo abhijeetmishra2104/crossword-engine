@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "######A##",
+    "CUMMINS##",
+    "H#####H##",
+    "I##A##E##",
+    "TRUMP#S##",
+    "K##B###G#",
+    "UJJAIN#O#",
+    "L##N###L#",
+    "#GAIKWAD#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ASHES",
+      "clue": "Competition faced during a period of physical struggle",
+      "topic": "sports",
+      "source": {
+        "title": "Pat Cummins hits back at Ricky Ponting’s criticism of Australia’s pay structure",
+        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-ricky-ponting-cricket-australia-pay-travis-head-injuries-11020783/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "CUMMINS",
+      "clue": "Leader of the Australian side who wishes for more white-ball appearances",
+      "topic": "sports",
+      "source": {
+        "title": "Pat Cummins hits back at Ricky Ponting’s criticism of Australia’s pay structure",
+        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-ricky-ponting-cricket-australia-pay-travis-head-injuries-11020783/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "CHITKUL",
+      "clue": "Picturesque village in the Baspa Valley for a winter escape",
+      "topic": "other",
+      "source": {
+        "title": "5 snow-covered villages in Kashmir and Himachal Pradesh for a quiet winter escape",
+        "url": "https://indianexpress.com/article/lifestyle/destination-of-the-week/5-snow-covered-villages-in-kashmir-and-himachal-pradesh-for-a-quiet-winter-escape-11015266/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "AMBANI",
+      "clue": "Family of the performer at the NMACC",
+      "topic": "other",
+      "source": {
+        "title": "‘No re-takes’: Nita Ambani’s hairstylist shares behind-the-scenes moments from her NMACC performance",
+        "url": "https://indianexpress.com/article/lifestyle/fashion/nita-ambani-hairstylist-bts-nmacc-dance-performance-11006405/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TRUMP",
+      "clue": "Leader who warned that the new measure could hurt chipmakers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
+        "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "GOLD",
+      "clue": "Items mortgaged and then sold to pay 8000 rupees",
+      "topic": "entertainment",
+      "source": {
+        "title": "Left homeless with two suitcases at 19, how Arjun Bijlani rebuilt family’s fortune",
+        "url": "https://indianexpress.com/article/entertainment/television/arjun-bijlani-rebuilt-family-fortune-homeless-two-suitcases-at-19-11020695/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "UJJAIN",
+      "clue": "Location where authorities must protect local blackbucks during airport works",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ahead of Kumbh, Ujjain airport upgrade set for green nod, with blackbuck safeguards",
+        "url": "https://indianexpress.com/article/india/ujjain-airport-upgrade-conditional-green-nod-blackbuck-kumbh-11020882/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "GAIKWAD",
+      "clue": "Squad member whose jittery form prompted comments from Mohit Sharma",
+      "topic": "sports",
+      "source": {
+        "title": "‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad",
+        "url": "https://indianexpress.com/article/sports/cricket/mohit-sharma-backs-ruturaj-gaikwad-selection-india-vs-zimbabwe-odi-squad-11020492/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "CUMMINS"
+        },
+        {
+          "word": "3D",
+          "guess": "AMBANI"
+        },
+        {
+          "word": "6A",
+          "guess": "UJJAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "GAIKWAD"
+        },
+        {
+          "word": "5D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AMBANI"
+        },
+        {
+          "word": "5D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "6A",
+          "guess": "UJJAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "GAIKWAD"
+        },
+        {
+          "word": "1D",
+          "guess": "FIGHT"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AMBANI"
+        },
+        {
+          "word": "4A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6A",
+          "guess": "DATANA"
+        },
+        {
+          "word": "1D",
+          "guess": "FIGHT"
+        },
+        {
+          "word": "5D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

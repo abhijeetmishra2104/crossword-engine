@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "creator_version": 3,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#K#BAFNA#",
+        "#A#O#####",
+        "#S#U#Y#H#",
+        "KHAN#A#A#",
+        "#M#D#T#R#",
+        "#I#AARTI#",
+        "BRAR#A#S#",
+        "###Y#####",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "KASHMIR",
+          "direction": "down",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2A",
+          "answer": "BAFNA",
+          "direction": "across",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "BOUNDARY",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "YATRA",
+          "direction": "down",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "4D",
+          "answer": "HARIS",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "5A",
+          "answer": "KHAN",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "6A",
+          "answer": "AARTI",
+          "direction": "across",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "id": "7A",
+          "answer": "BRAR",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "KASHMIR": 2,
+        "BAFNA": 1,
+        "BOUNDARY": 4,
+        "YATRA": 1,
+        "HARIS": 1,
+        "KHAN": 2,
+        "AARTI": 3,
+        "BRAR": 2
+      },
+      "score": 1.352205
+    },
+    "levels": {
+      "KASHMIR": 1,
+      "BAFNA": 3,
+      "BOUNDARY": 3,
+      "YATRA": 1,
+      "HARIS": 3,
+      "KHAN": 1,
+      "AARTI": 1,
+      "BRAR": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "KASHMIR",
+        "article_id": "ce464aa79f00",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "2A",
+        "answer": "BAFNA",
+        "article_id": "a5a5b7bc6ea0",
+        "topic": "other",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "BOUNDARY",
+        "article_id": "28fda6edce70",
+        "topic": "sports",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "YATRA",
+        "article_id": "a3f7e9d25b89",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4D",
+        "answer": "HARIS",
+        "article_id": "b5c5bad8444a",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "5A",
+        "answer": "KHAN",
+        "article_id": "c7dc5a726799",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "AARTI",
+        "article_id": "ad778f022f61",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "7A",
+        "answer": "BRAR",
+        "article_id": "4e0f9fb65f8e",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.5331559189155515,
+      "entertainment_fan": 5.295049305711638,
+      "current_affairs_fan": 5.314971203583029
+    },
+    "band_prob": {
+      "sports_fan": 0.7190941272103397,
+      "entertainment_fan": 0.7084901776710351,
+      "current_affairs_fan": 0.6871912749917266
+    },
+    "objective": -0.9299246910969798,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

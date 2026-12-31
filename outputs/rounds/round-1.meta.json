@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##C#####K",
+        "##L##G##I",
+        "##I##O##S",
+        "##C##V##H",
+        "##KOLI##A",
+        "TDB##NOON",
+        "A#A##D###",
+        "JAISWAL##",
+        "##T######"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "CLICKBAIT",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "KISHAN",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "3D",
+          "answer": "GOVINDA",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "KOLI",
+          "direction": "across",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "5A",
+          "answer": "TDB",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "TAJ",
+          "direction": "down",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "6A",
+          "answer": "NOON",
+          "direction": "across",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "id": "7A",
+          "answer": "JAISWAL",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "CLICKBAIT": 3,
+        "KISHAN": 1,
+        "GOVINDA": 3,
+        "KOLI": 2,
+        "TDB": 2,
+        "TAJ": 2,
+        "NOON": 2,
+        "JAISWAL": 3
+      },
+      "score": 1.529412
+    },
+    "levels": {
+      "CLICKBAIT": 2,
+      "KISHAN": 3,
+      "GOVINDA": 1,
+      "KOLI": 2,
+      "TDB": 3,
+      "TAJ": 1,
+      "NOON": 2,
+      "JAISWAL": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "CLICKBAIT",
+        "article_id": "546eadfb9231",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2D",
+        "answer": "KISHAN",
+        "article_id": "94d68710567e",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "3D",
+        "answer": "GOVINDA",
+        "article_id": "f83595884fff",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "4A",
+        "answer": "KOLI",
+        "article_id": "68ff54d2ec4f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "TDB",
+        "article_id": "09234f4d1f61",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "5D",
+        "answer": "TAJ",
+        "article_id": "9fb0d068d605",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "6A",
+        "answer": "NOON",
+        "article_id": "7c94fba819ec",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "JAISWAL",
+        "article_id": "a424e65d31e3",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2005727940655353,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}
