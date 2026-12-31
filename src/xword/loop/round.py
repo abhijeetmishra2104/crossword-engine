@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from xword.brain import CreatorState, Plan, plan, update
 from xword.content import assemble, verify_clues
 from xword.grid import generate_layouts
+from xword.loop.reflect import Reflection, reflect
 from xword.loop.tools import PlayFn, Tools, live_tools
 from xword.personas import PERSONAS, readable
 from xword.referee import Referee, public_view
@@ -39,6 +40,7 @@ class RoundResult:
     before: CreatorState
     state: CreatorState              # `before` itself when the round did not learn
     model_changes: list[str] = field(default_factory=list)
+    reflection: Reflection | None = None
 
 
 def _priorities(cands: Sequence[Candidate]) -> list[dict[str, float] | None]:
@@ -124,13 +126,15 @@ def play_round(
     if errors := check_full(puzzle):
         raise RuntimeError(f"{puzzle_id} fails the official checker: {'; '.join(errors)}")
 
-    after, model_changes = state, []
+    after, model_changes, reflection = state, [], None
     if learn:
         after, model_changes = update(state, round_no, metas, puzzle.plays)
+        reflection = reflect(after, puzzle, metas, tools.creator)
+        after = reflection.state
     return RoundResult(
         puzzle=puzzle, plan=draft.plan, problems=draft.problems, excluded=draft.excluded,
         traces=traces, player_fingerprint=fingerprint, before=state, state=after,
-        model_changes=model_changes,
+        model_changes=model_changes, reflection=reflection,
     )
 
 

@@ -11,6 +11,7 @@ from xword.content.clues import has_stem
 from xword.content.prompts import CLUES_SCHEMA, MINE_SCHEMA, VERIFY_SCHEMA
 from xword.content.text import stop_words
 from xword.llm import LLM, FakeLLM
+from xword.loop.prompts import REFLECT_SCHEMA
 from xword.loop.tools import PlayFn, Tools
 from xword.types import Candidate, NewsDay, PlayTrace, WordMeta
 
@@ -61,6 +62,24 @@ def _clues(messages: list[dict]) -> dict:
     }
 
 
+def _reflect(messages: list[dict]) -> dict:
+    """One rule about the word fewest readers solved; a second round rewrites it."""
+    text = messages[1]["content"]
+    blocks = re.findall(r"^(\d+[AD]) \w+ \| level (\d)(.*?)(?=^\d+[AD] |\nPlaybook)", text,
+                        re.M | re.S)
+    word_id, level, _ = min(blocks, key=lambda block: block[2].count(": solved"))
+    known = re.findall(r"^(r\d+): ", text, re.M)
+    return {
+        "diagnosis": f"Scripted demo answer: {word_id}, at level {level}, beat the most readers.",
+        "edits": [{
+            "op": "replace" if known else "add",
+            "rule_id": known[0] if known else None,
+            "text": f"Give a level-{level} clue one concrete hook that names what the answer did.",
+            "evidence": [word_id],
+        }],
+    }
+
+
 def scripted_answer(messages: list[dict], json_schema: dict | None) -> dict:
     if json_schema == MINE_SCHEMA:
         return _mine(messages)
@@ -68,6 +87,8 @@ def scripted_answer(messages: list[dict], json_schema: dict | None) -> dict:
         return _clues(messages)
     if json_schema == VERIFY_SCHEMA:
         return {"supported": True, "unique": True, "problem": ""}
+    if json_schema == REFLECT_SCHEMA:
+        return _reflect(messages)
     raise ValueError("the demo model has no script for this request")
 
 
