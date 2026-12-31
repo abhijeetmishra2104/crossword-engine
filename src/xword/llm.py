@@ -12,6 +12,7 @@ from typing import Literal, Protocol
 
 import httpx
 
+from xword import budget
 from xword.config import Settings, get_settings
 
 RETRY_WAITS_S = (2, 8, 30)
@@ -88,7 +89,7 @@ class _JsonCalls:
             try:
                 return self.chat_json(messages, json_schema=json_schema, max_tokens=max_tokens,
                                       temperature=temperature, seed=seed)
-            except LLMSetupError:
+            except (LLMSetupError, budget.BudgetExceeded):
                 stopped.set()
                 raise
             except LLMError:
@@ -173,7 +174,13 @@ class HttpLLM(_JsonCalls):
         raise LLMError(f"gave up after {len(RETRY_WAITS_S) + 1} tries: {problem}")
 
     def _post(self, body: dict) -> httpx.Response:
-        return self._http.post(self._url, json=body)
+        budget.check()
+        start = time.time()
+        try:
+            return self._http.post(self._url, json=body)
+        finally:
+            if budget.on_modal():
+                budget.record(start, time.time())
 
     @staticmethod
     def _content(response: httpx.Response) -> str:
