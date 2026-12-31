@@ -8,7 +8,7 @@ nothing while asleep. The creator and the player both call it.
 | Model | `cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit` (Google Gemma 4 26B-A4B, 4-bit, Apache 2.0, not gated) |
 | Revision | `5c5db8a7aeabb70b27923ef56536aa5343ecbb5b` |
 | Server | vLLM 0.35.0, context 8192 tokens, reasoning output off |
-| GPU | L4, 24 GB |
+| GPU | A10G, 24 GB (the cheaper L4 had no free capacity on 2026-12-31) |
 | Served name | `crossword-llm` |
 
 ## Deploy
@@ -32,13 +32,13 @@ Put the printed URL and the key in `~/.config/crossword-engine/env` (mode 600, n
 LLM_BASE_URL=https://<printed-host>/v1
 LLM_API_KEY=<the secret value>
 LLM_MODEL=crossword-llm
-XWORD_GPU_USD_PER_HOUR=1.06
+XWORD_GPU_USD_PER_HOUR=1.31
 MODAL_PROFILE=<your profile>
 ```
 
 Then check it: `uv run python scripts/llm_smoke.py`.
 
-If Modal has no free L4, requests queue. Queueing is free. Add `--wait-minutes 90` to wait longer.
+If Modal has no free GPU, requests queue. Queueing is free. Add `--wait-minutes 90` to wait longer.
 Any HTTP client must follow redirects: Modal answers a request that takes over 150 seconds, such as
 one that waits for a cold start, with a 303 to a URL that holds the answer.
 
@@ -53,7 +53,7 @@ request.
 
 ## Spend
 
-About **$1.06 an hour while awake**, nothing while asleep: L4 $0.74, 4 CPU cores $0.19, 16 GiB of
+About **$1.31 an hour while awake**, nothing while asleep: A10G $0.99, 4 CPU cores $0.19, 16 GiB of
 memory $0.13 (`modal billing rates`, 2026-12-31).
 
 - `modal billing summary`: dollars used this month

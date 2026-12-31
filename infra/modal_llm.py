@@ -19,8 +19,9 @@ MODEL = "cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit"
 REVISION = "5c5db8a7aeabb70b27923ef56536aa5343ecbb5b"
 SERVED_NAME = "crossword-llm"
 
-# The cheapest GPU with 24 GB. The only other one allowed in this project is "A10G".
-GPU = "L4"
+# The first choice was the cheaper "L4", but on 2026-12-31 Modal had none free for over an hour, so
+# the owner approved this one. Both have 24 GB. No other GPU is allowed in this project.
+GPU = "A10G"
 
 PORT = 8000
 MINUTES = 60
