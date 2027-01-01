@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v2-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "creator_version": 2,
+  "plan": {
+    "layout": {
+      "grid": [
+        "ALGORITHM",
+        "##O######",
+        "##V##BURJ",
+        "NVIDIA###",
+        "##N##LOKI",
+        "##D##L##Y",
+        "#SAJEEB#E",
+        "#####T##R",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "ALGORITHM",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "GOVINDA",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "3A",
+          "answer": "BURJ",
+          "direction": "across",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "3D",
+          "answer": "BALLET",
+          "direction": "down",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "NVIDIA",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "5A",
+          "answer": "LOKI",
+          "direction": "across",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "id": "6D",
+          "answer": "IYER",
+          "direction": "down",
+          "row": 5,
+          "col": 9
+        },
+        {
+          "id": "7A",
+          "answer": "SAJEEB",
+          "direction": "across",
+          "row": 7,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "ALGORITHM": 1,
+        "GOVINDA": 3,
+        "BURJ": 1,
+        "BALLET": 4,
+        "NVIDIA": 2,
+        "LOKI": 2,
+        "IYER": 1,
+        "SAJEEB": 2
+      },
+      "score": 1.240497
+    },
+    "levels": {
+      "ALGORITHM": 1,
+      "GOVINDA": 1,
+      "BURJ": 2,
+      "BALLET": 2,
+      "NVIDIA": 1,
+      "LOKI": 2,
+      "IYER": 1,
+      "SAJEEB": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "ALGORITHM",
+        "article_id": "01c402473bf0",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.1111111111111111
+      },
+      {
+        "word_id": "2D",
+        "answer": "GOVINDA",
+        "article_id": "35d4371c4af0",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "3A",
+        "answer": "BURJ",
+        "article_id": "7d480cbf33f2",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3D",
+        "answer": "BALLET",
+        "article_id": "5fc9698b62de",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "4A",
+        "answer": "NVIDIA",
+        "article_id": "dc45ffbb13cb",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5A",
+        "answer": "LOKI",
+        "article_id": "7f3d4405651f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "IYER",
+        "article_id": "d0e1cea2d1c6",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "SAJEEB",
+        "article_id": "d00d48be55fa",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.493767794421073,
+      "entertainment_fan": 5.199544913135908,
+      "current_affairs_fan": 5.585661123239763
+    },
+    "band_prob": {
+      "sports_fan": 0.6746240913033666,
+      "entertainment_fan": 0.6698970350068507,
+      "current_affairs_fan": 0.6791421712852963
+    },
+    "objective": -1.07792521909399,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

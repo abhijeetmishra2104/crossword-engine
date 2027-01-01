@@ -2,28 +2,28 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-25",
   "grid": [
-    "######A##",
-    "CUMMINS##",
-    "H#####H##",
-    "I##A##E##",
-    "TRUMP#S##",
-    "K##B###G#",
-    "UJJAIN#O#",
-    "L##N###L#",
-    "#GAIKWAD#"
+    "########I",
+    "###KHAN#Y",
+    "DHAR####E",
+    "###OPENER",
+    "###G#####",
+    "##MEHMOOD",
+    "###R#O###",
+    "####GOLD#",
+    "#####N###"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "ASHES",
-      "clue": "Competition faced during a period of physical struggle",
+      "col": 9,
+      "answer": "IYER",
+      "clue": "Cricketer described as having had a turbulent year",
       "topic": "sports",
       "source": {
-        "title": "Pat Cummins hits back at Ricky Ponting’s criticism of Australia’s pay structure",
-        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-ricky-ponting-cricket-australia-pay-travis-head-injuries-11020783/",
+        "title": "‘It has been a turbulent year’: Aakash Chopra on Shreyas Iyer",
+        "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-shreyas-iyer-turbulent-2026-zimbabwe-odi-captaincy-11020698/",
         "published_date": "2026-12-25"
       }
     },
@@ -31,13 +31,13 @@
       "id": "2A",
       "direction": "across",
       "row": 2,
-      "col": 1,
-      "answer": "CUMMINS",
-      "clue": "Leader of the Australian side who wishes for more white-ball appearances",
-      "topic": "sports",
+      "col": 4,
+      "answer": "KHAN",
+      "clue": "Actor starring in the film King",
+      "topic": "entertainment",
       "source": {
-        "title": "Pat Cummins hits back at Ricky Ponting’s criticism of Australia’s pay structure",
-        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-ricky-ponting-cricket-australia-pay-travis-head-injuries-11020783/",
+        "title": "Shah Rukh Khan’s King to be shortened by 15-17 minutes, VFX shots to be improved",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-edited-shortened-by-15-17-minutes-vfx-shots-improved-11020493/",
         "published_date": "2026-12-25"
       }
     },
@@ -45,83 +45,83 @@
       "id": "2D",
       "direction": "down",
       "row": 2,
-      "col": 1,
-      "answer": "CHITKUL",
-      "clue": "Picturesque village in the Baspa Valley for a winter escape",
-      "topic": "other",
+      "col": 4,
+      "answer": "KROGER",
+      "clue": "Retailer planning to eliminate 3,000 corporate positions over three years",
+      "topic": "current_affairs",
       "source": {
-        "title": "5 snow-covered villages in Kashmir and Himachal Pradesh for a quiet winter escape",
-        "url": "https://indianexpress.com/article/lifestyle/destination-of-the-week/5-snow-covered-villages-in-kashmir-and-himachal-pradesh-for-a-quiet-winter-escape-11015266/",
+        "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
+        "url": "https://indianexpress.com/article/world/us-news/donald-trump-us-offshoring-review-india-gccs-it-sector-11020741/",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 4,
-      "col": 4,
-      "answer": "AMBANI",
-      "clue": "Family of the performer at the NMACC",
-      "topic": "other",
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DHAR",
+      "clue": "Filmmaker who turns unknowns into stars",
+      "topic": "entertainment",
       "source": {
-        "title": "‘No re-takes’: Nita Ambani’s hairstylist shares behind-the-scenes moments from her NMACC performance",
-        "url": "https://indianexpress.com/article/lifestyle/fashion/nita-ambani-hairstylist-bts-nmacc-dance-performance-11006405/",
+        "title": "‘Aditya Dhar turns unknowns into stars’: Ram Gopal Varma’s veiled dig a day after King’s release",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/aditya-dhar-turns-unknowns-into-stars-ram-gopal-varmas-veiled-dig-a-day-after-kings-release-11020691/",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "4A",
       "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "TRUMP",
-      "clue": "Leader who warned that the new measure could hurt chipmakers",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 4,
+      "answer": "OPENER",
+      "clue": "Position held by the batter during two games in New Zealand",
+      "topic": "sports",
       "source": {
-        "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
-        "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+        "title": "‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad",
+        "url": "https://indianexpress.com/article/sports/cricket/mohit-sharma-backs-ruturaj-gaikwad-selection-india-vs-zimbabwe-odi-squad-11020492/",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
+      "id": "5A",
+      "direction": "across",
       "row": 6,
-      "col": 8,
-      "answer": "GOLD",
-      "clue": "Items mortgaged and then sold to pay 8000 rupees",
+      "col": 3,
+      "answer": "MEHMOOD",
+      "clue": "Comedic actor who slapped Rajesh Khanna",
       "topic": "entertainment",
       "source": {
-        "title": "Left homeless with two suitcases at 19, how Arjun Bijlani rebuilt family’s fortune",
-        "url": "https://indianexpress.com/article/entertainment/television/arjun-bijlani-rebuilt-family-fortune-homeless-two-suitcases-at-19-11020695/",
+        "title": "Angered by Rajesh Khanna’s tantrums, Mehmood slapped him: ‘Hoga star apne ghar pe’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/when-mehmood-slapped-rajesh-khanna-for-tardiness-11020853/",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "UJJAIN",
-      "clue": "Location where authorities must protect local blackbucks during airport works",
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "MOON",
+      "clue": "Job seeker who cleared three interview rounds",
       "topic": "current_affairs",
       "source": {
-        "title": "Ahead of Kumbh, Ujjain airport upgrade set for green nod, with blackbuck safeguards",
-        "url": "https://indianexpress.com/article/india/ujjain-airport-upgrade-conditional-green-nod-blackbuck-kumbh-11020882/",
+        "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+        "url": "https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 2,
-      "answer": "GAIKWAD",
-      "clue": "Squad member whose jittery form prompted comments from Mohit Sharma",
-      "topic": "sports",
+      "row": 8,
+      "col": 5,
+      "answer": "GOLD",
+      "clue": "Mother's jewellery sold to kickstart a career",
+      "topic": "entertainment",
       "source": {
-        "title": "‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad",
-        "url": "https://indianexpress.com/article/sports/cricket/mohit-sharma-backs-ruturaj-gaikwad-selection-india-vs-zimbabwe-odi-squad-11020492/",
+        "title": "Left homeless with two suitcases at 19, how Arjun Bijlani rebuilt family’s fortune",
+        "url": "https://indianexpress.com/article/entertainment/television/arjun-bijlani-rebuilt-family-fortune-homeless-two-suitcases-at-19-11020695/",
         "published_date": "2026-12-25"
       }
     }
@@ -131,63 +131,59 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "CUMMINS"
-        },
-        {
-          "word": "3D",
-          "guess": "AMBANI"
-        },
-        {
-          "word": "6A",
-          "guess": "UJJAIN"
-        },
-        {
-          "word": "7A",
-          "guess": "GAIKWAD"
-        },
-        {
-          "word": "5D",
-          "guess": "GOLD"
-        },
-        {
           "word": "1D",
-          "guess": ""
+          "guess": "IYER"
         },
         {
-          "word": "2D",
-          "guess": ""
+          "word": "2A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "DHAR"
         },
         {
           "word": "4A",
+          "guess": "OPENER"
+        },
+        {
+          "word": "5A",
+          "guess": "MEHMOOD"
+        },
+        {
+          "word": "2D",
+          "guess": "KROGER"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "AMBANI"
+          "word": "1D",
+          "guess": "IYER"
         },
         {
-          "word": "5D",
-          "guess": "GOLD"
+          "word": "3A",
+          "guess": "DHAR"
         },
         {
-          "word": "6A",
-          "guess": "UJJAIN"
+          "word": "5A",
+          "guess": "MEHMOOD"
         },
         {
           "word": "7A",
-          "guess": "GAIKWAD"
-        },
-        {
-          "word": "1D",
-          "guess": "FIGHT"
+          "guess": "GOLD"
         },
         {
           "word": "2A",
@@ -199,6 +195,10 @@
         },
         {
           "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "AMBANI"
-        },
-        {
-          "word": "4A",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "6A",
-          "guess": "DATANA"
-        },
-        {
           "word": "1D",
-          "guess": "FIGHT"
-        },
-        {
-          "word": "5D",
-          "guess": "GOLD"
+          "guess": "IYER"
         },
         {
           "word": "2A",
-          "guess": ""
+          "guess": "KHAN"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "KROGER"
+        },
+        {
+          "word": "3A",
+          "guess": "DHAR"
+        },
+        {
+          "word": "5A",
+          "guess": "MEHMOOD"
+        },
+        {
+          "word": "6D",
+          "guess": "MOON"
+        },
+        {
+          "word": "4A",
+          "guess": "OPENER"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "GOLD"
         }
       ],
       "gave_up": false,
-      "words_solved": 3
+      "words_solved": 8
     }
   ]
 }

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-23-s2",
+  "news_date": "2026-12-23",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "BUILDINGS",
+        "L###R##A#",
+        "I##WAZED#",
+        "T###V##K#",
+        "Z#NVIDIA#",
+        "####D##R#",
+        "#####DHIR",
+        "#####S###",
+        "#####A###"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "BUILDINGS",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "1D",
+          "answer": "BLITZ",
+          "direction": "down",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "DRAVID",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "GADKARI",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "4A",
+          "answer": "WAZED",
+          "direction": "across",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "5A",
+          "answer": "NVIDIA",
+          "direction": "across",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "6A",
+          "answer": "DHIR",
+          "direction": "across",
+          "row": 7,
+          "col": 6
+        },
+        {
+          "id": "6D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 7,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "BUILDINGS": 3,
+        "BLITZ": 1,
+        "DRAVID": 3,
+        "GADKARI": 4,
+        "WAZED": 2,
+        "NVIDIA": 2,
+        "DHIR": 2,
+        "DSA": 1
+      },
+      "score": 1.5
+    },
+    "levels": {
+      "BUILDINGS": 2,
+      "BLITZ": 2,
+      "DRAVID": 2,
+      "GADKARI": 1,
+      "WAZED": 1,
+      "NVIDIA": 3,
+      "DHIR": 3,
+      "DSA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "BUILDINGS",
+        "article_id": "8f6d70da65bb",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "1D",
+        "answer": "BLITZ",
+        "article_id": "816b28617791",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "DRAVID",
+        "article_id": "acd792c5a04c",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "GADKARI",
+        "article_id": "459329a14eef",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.5714285714285714
+      },
+      {
+        "word_id": "4A",
+        "answer": "WAZED",
+        "article_id": "94d2716a8e3b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "NVIDIA",
+        "article_id": "dc45ffbb13cb",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "6A",
+        "answer": "DHIR",
+        "article_id": "e5b5122af2ef",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "DSA",
+        "article_id": "b8a6b383736e",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2024477940655354,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

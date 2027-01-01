@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v1-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "creator_version": 1,
+  "plan": {
+    "layout": {
+      "grid": [
+        "######A##",
+        "#C###BURJ",
+        "DHIR##C#O",
+        "#H##H#T#H",
+        "GADKARI#A",
+        "#B##S#O#R",
+        "#R##I#N##",
+        "VARANASI#",
+        "####A####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "AUCTIONS",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "2D",
+          "answer": "CHHABRA",
+          "direction": "down",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "3A",
+          "answer": "BURJ",
+          "direction": "across",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4D",
+          "answer": "JOHAR",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "5A",
+          "answer": "DHIR",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "HASINA",
+          "direction": "down",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "GADKARI",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "VARANASI",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "AUCTIONS": 3,
+        "CHHABRA": 3,
+        "BURJ": 2,
+        "JOHAR": 1,
+        "DHIR": 1,
+        "HASINA": 2,
+        "GADKARI": 3,
+        "VARANASI": 3
+      },
+      "score": 1.45
+    },
+    "levels": {
+      "AUCTIONS": 2,
+      "CHHABRA": 2,
+      "BURJ": 1,
+      "JOHAR": 1,
+      "DHIR": 1,
+      "HASINA": 1,
+      "GADKARI": 1,
+      "VARANASI": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "AUCTIONS",
+        "article_id": "c98438b9261f",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "2D",
+        "answer": "CHHABRA",
+        "article_id": "1c263d5ebe4a",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "3A",
+        "answer": "BURJ",
+        "article_id": "7d480cbf33f2",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4D",
+        "answer": "JOHAR",
+        "article_id": "f1294ee4d523",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "5A",
+        "answer": "DHIR",
+        "article_id": "e5b5122af2ef",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6D",
+        "answer": "HASINA",
+        "article_id": "3cdb016f781b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7A",
+        "answer": "GADKARI",
+        "article_id": "459329a14eef",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "8A",
+        "answer": "VARANASI",
+        "article_id": "ff8d4c274140",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.70872149045832,
+      "entertainment_fan": 5.552194014719677,
+      "current_affairs_fan": 5.500728087275346
+    },
+    "band_prob": {
+      "sports_fan": 0.6758602040040441,
+      "entertainment_fan": 0.7508252373550885,
+      "current_affairs_fan": 0.7534977554896036
+    },
+    "objective": -0.8276647648428666,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

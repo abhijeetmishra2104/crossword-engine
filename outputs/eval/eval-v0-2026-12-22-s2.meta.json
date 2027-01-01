@@ -1,0 +1,206 @@
+{
+  "puzzle_id": "eval-v0-2026-12-22-s2",
+  "news_date": "2026-12-22",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#R##V####",
+        "PARMAR###",
+        "#N##R##B#",
+        "#K##AXAR#",
+        "#A##N##O#",
+        "###KAPOOR",
+        "#D##S##K#",
+        "#SEBI####",
+        "#A#######"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "RANKA",
+          "direction": "down",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2D",
+          "answer": "VARANASI",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "3A",
+          "answer": "PARMAR",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "BROOK",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "5A",
+          "answer": "AXAR",
+          "direction": "across",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "6A",
+          "answer": "KAPOOR",
+          "direction": "across",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "id": "7D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "8A",
+          "answer": "SEBI",
+          "direction": "across",
+          "row": 8,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "RANKA": 1,
+        "VARANASI": 4,
+        "PARMAR": 2,
+        "BROOK": 2,
+        "AXAR": 2,
+        "KAPOOR": 2,
+        "DSA": 1,
+        "SEBI": 2
+      },
+      "score": 1.484848
+    },
+    "levels": {
+      "RANKA": 2,
+      "VARANASI": 2,
+      "PARMAR": 2,
+      "BROOK": 1,
+      "AXAR": 1,
+      "KAPOOR": 3,
+      "DSA": 3,
+      "SEBI": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "RANKA",
+        "article_id": "b840012886aa",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "VARANASI",
+        "article_id": "a71559e57f4f",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "PARMAR",
+        "article_id": "b840012886aa",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4D",
+        "answer": "BROOK",
+        "article_id": "0635011efa62",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "AXAR",
+        "article_id": "e411e19ba6bc",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "KAPOOR",
+        "article_id": "12ebccc35ea5",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7D",
+        "answer": "DSA",
+        "article_id": "a25c4a0d4eb2",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "8A",
+        "answer": "SEBI",
+        "article_id": "2ec0fb20b280",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2021550646381676,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "IYER": "The article states Sooryavanshi is making his home debut, not Iyer.",
+    "RATNA": "The clue describes the actor's wife, not the person he shared news with (his father)."
+  },
+  "clue_problems": {}
+}

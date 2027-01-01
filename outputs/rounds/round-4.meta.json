@@ -5,197 +5,197 @@
   "plan": {
     "layout": {
       "grid": [
-        "#K#BAFNA#",
-        "#A#O#####",
-        "#S#U#Y#H#",
-        "KHAN#A#A#",
-        "#M#D#T#R#",
-        "#I#AARTI#",
-        "BRAR#A#S#",
-        "###Y#####",
-        "#########"
+        "B########",
+        "U##KING##",
+        "I#####U##",
+        "L##M##K##",
+        "D#BONNETS",
+        "I##D##S#H",
+        "NIKIN#H#A",
+        "G#######M",
+        "#####NANI"
       ],
       "placements": [
         {
           "id": "1D",
-          "answer": "KASHMIR",
+          "answer": "BUILDING",
           "direction": "down",
           "row": 1,
-          "col": 2
+          "col": 1
         },
         {
           "id": "2A",
-          "answer": "BAFNA",
+          "answer": "KING",
           "direction": "across",
-          "row": 1,
-          "col": 4
-        },
-        {
-          "id": "2D",
-          "answer": "BOUNDARY",
-          "direction": "down",
-          "row": 1,
+          "row": 2,
           "col": 4
         },
         {
           "id": "3D",
-          "answer": "YATRA",
+          "answer": "GUKESH",
           "direction": "down",
-          "row": 3,
-          "col": 6
+          "row": 2,
+          "col": 7
         },
         {
           "id": "4D",
-          "answer": "HARIS",
+          "answer": "MODI",
           "direction": "down",
-          "row": 3,
-          "col": 8
-        },
-        {
-          "id": "5A",
-          "answer": "KHAN",
-          "direction": "across",
           "row": 4,
-          "col": 1
-        },
-        {
-          "id": "6A",
-          "answer": "AARTI",
-          "direction": "across",
-          "row": 6,
           "col": 4
         },
         {
+          "id": "5A",
+          "answer": "BONNETS",
+          "direction": "across",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "6D",
+          "answer": "SHAMI",
+          "direction": "down",
+          "row": 5,
+          "col": 9
+        },
+        {
           "id": "7A",
-          "answer": "BRAR",
+          "answer": "NIKIN",
           "direction": "across",
           "row": 7,
           "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "NANI",
+          "direction": "across",
+          "row": 9,
+          "col": 6
         }
       ],
       "crossed": {
-        "KASHMIR": 2,
-        "BAFNA": 1,
-        "BOUNDARY": 4,
-        "YATRA": 1,
-        "HARIS": 1,
-        "KHAN": 2,
-        "AARTI": 3,
-        "BRAR": 2
+        "BUILDING": 1,
+        "KING": 1,
+        "GUKESH": 2,
+        "MODI": 2,
+        "BONNETS": 3,
+        "SHAMI": 2,
+        "NIKIN": 2,
+        "NANI": 1
       },
-      "score": 1.352205
+      "score": 1.388889
     },
     "levels": {
-      "KASHMIR": 1,
-      "BAFNA": 3,
-      "BOUNDARY": 3,
-      "YATRA": 1,
-      "HARIS": 3,
-      "KHAN": 1,
-      "AARTI": 1,
-      "BRAR": 1
+      "BUILDING": 3,
+      "KING": 1,
+      "GUKESH": 1,
+      "MODI": 1,
+      "BONNETS": 3,
+      "SHAMI": 1,
+      "NIKIN": 1,
+      "NANI": 1
     },
     "metas": [
       {
         "word_id": "1D",
-        "answer": "KASHMIR",
-        "article_id": "ce464aa79f00",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.2857142857142857
-      },
-      {
-        "word_id": "2A",
-        "answer": "BAFNA",
-        "article_id": "a5a5b7bc6ea0",
-        "topic": "other",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 5,
-        "checked_ratio": 0.2
-      },
-      {
-        "word_id": "2D",
-        "answer": "BOUNDARY",
-        "article_id": "28fda6edce70",
-        "topic": "sports",
+        "answer": "BUILDING",
+        "article_id": "d59bae61b8a0",
+        "topic": "entertainment",
         "level": 3,
         "kind": "common",
         "in_headline": false,
         "length": 8,
-        "checked_ratio": 0.5
+        "checked_ratio": 0.125
       },
       {
-        "word_id": "3D",
-        "answer": "YATRA",
-        "article_id": "a3f7e9d25b89",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "common",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.2
-      },
-      {
-        "word_id": "4D",
-        "answer": "HARIS",
-        "article_id": "b5c5bad8444a",
-        "topic": "current_affairs",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 5,
-        "checked_ratio": 0.2
-      },
-      {
-        "word_id": "5A",
-        "answer": "KHAN",
-        "article_id": "c7dc5a726799",
+        "word_id": "2A",
+        "answer": "KING",
+        "article_id": "491c7f124228",
         "topic": "entertainment",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
         "length": 4,
-        "checked_ratio": 0.5
+        "checked_ratio": 0.25
       },
       {
-        "word_id": "6A",
-        "answer": "AARTI",
-        "article_id": "ad778f022f61",
-        "topic": "other",
+        "word_id": "3D",
+        "answer": "GUKESH",
+        "article_id": "4891d172a111",
+        "topic": "sports",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.6
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
       },
       {
-        "word_id": "7A",
-        "answer": "BRAR",
-        "article_id": "4e0f9fb65f8e",
-        "topic": "sports",
+        "word_id": "4D",
+        "answer": "MODI",
+        "article_id": "862dad2147c0",
+        "topic": "current_affairs",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
         "length": 4,
         "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "BONNETS",
+        "article_id": "0a349419c454",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "6D",
+        "answer": "SHAMI",
+        "article_id": "25b379070188",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "NIKIN",
+        "article_id": "d3617d7a89ab",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "8A",
+        "answer": "NANI",
+        "article_id": "2356ad22821b",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
       }
     ],
     "expected_solved": {
-      "sports_fan": 5.5331559189155515,
-      "entertainment_fan": 5.295049305711638,
-      "current_affairs_fan": 5.314971203583029
+      "sports_fan": 5.403676739426984,
+      "entertainment_fan": 5.052613675360481,
+      "current_affairs_fan": 5.432095016887396
     },
     "band_prob": {
-      "sports_fan": 0.7190941272103397,
-      "entertainment_fan": 0.7084901776710351,
-      "current_affairs_fan": 0.6871912749917266
+      "sports_fan": 0.7929432074830127,
+      "entertainment_fan": 0.5442139778808165,
+      "current_affairs_fan": 0.7929320510418266
     },
-    "objective": -0.9299246910969798,
+    "objective": -0.9480798269901912,
     "mode": "model"
   },
   "dropped_answers": {},

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v2-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "ALGORITHM",
+    "##O######",
+    "##V##BURJ",
+    "NVIDIA###",
+    "##N##LOKI",
+    "##D##L##Y",
+    "#SAJEEB#E",
+    "#####T##R",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ALGORITHM",
+      "clue": "Mathematical formula used to decide every beat point in filmmaking",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Algorithms decide everything’: Mohammed Zeeshan Ayyub on Bollywood’s ‘excel sheet filmmaking’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mohammed-zeeshan-ayyub-on-bollywoods-excel-sheet-filmmaking-algorithms-decide-everything-11017786/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GOVINDA",
+      "clue": "Bollywood star confirmed as the first contestant on the show",
+      "topic": "entertainment",
+      "source": {
+        "title": "Govinda confirmed as Alliance 2’s first contestant, wife Sunita Ahuja or co-star Komal Rani may join him",
+        "url": "https://indianexpress.com/article/entertainment/web-series/govinda-confirmed-as-alliance-2s-first-contestant-wife-sunita-ahuja-or-co-star-komal-rani-may-join-him-11017915/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "BURJ",
+      "clue": "Tallest structure where a film trailer was showcased",
+      "topic": "entertainment",
+      "source": {
+        "title": "King again shows Shah Rukh Khan doesn’t just release films, he creates occasions",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/king-shah-rukh-khan-doesnt-just-release-films-he-creates-occasions-11018207/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "BALLET",
+      "clue": "Dance impression made while Harry Brook was on three",
+      "topic": "sports",
+      "source": {
+        "title": "Culprits with butter fingers: India have shelled 66 catches in last 39 T20Is",
+        "url": "https://indianexpress.com/article/sports/cricket/india-dropped-catches-66-t20is-fielding-standards-2026-11018633/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "NVIDIA",
+      "clue": "Technology giant with high software engineer salaries",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia H-1B filings reveal software engineer salaries of up to Rs 3.9 crore: Report",
+        "url": "https://indianexpress.com/article/world/us-news/nvidia-h1b-filings-software-engineer-salaries-11018441/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "LOKI",
+      "clue": "The one from whom the World Heart was taken",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Secret Wars: These 4 fan theories reveal fate of Iron Man, Doom and Steve Rogers",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-secret-wars-fan-theories-about-iron-man-doom-captain-america-11017718/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "IYER",
+      "clue": "Vice-captain chosen over Kishan for the leadership role",
+      "topic": "sports",
+      "source": {
+        "title": "Selectors considered Ishan Kishan for captaincy before picking Shreyas Iyer",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-captaincy-return-india-odi-squad-meaning-zimbabwe-series-11017495/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "SAJEEB",
+      "clue": "Man who accused the Tarique Rahman government of obstruction",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Bangladesh PM Sheikh Hasina to return home on Saturday after two years in exile: Report",
+        "url": "https://indianexpress.com/article/world/bangladesh-prime-minister-sheikh-hasina-to-return-dhaka-two-years-in-exile-11018709/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "3D",
+          "guess": "BALLET"
+        },
+        {
+          "word": "4A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6D",
+          "guess": "IYER"
+        },
+        {
+          "word": "3A",
+          "guess": "BURJ"
+        },
+        {
+          "word": "1A",
+          "guess": "ALGORITHM"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "3A",
+          "guess": "BURJ"
+        },
+        {
+          "word": "4A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "5A",
+          "guess": "LOKI"
+        },
+        {
+          "word": "7A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "1A",
+          "guess": "ALGORITHM"
+        },
+        {
+          "word": "3D",
+          "guess": "BALLET"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "4A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "1A",
+          "guess": "ALGORITHM"
+        },
+        {
+          "word": "3A",
+          "guess": "BURJ"
+        },
+        {
+          "word": "5A",
+          "guess": "EROS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##LONAR##",
+        "##Y#####O",
+        "##O##GILL",
+        "PANT#R##Y",
+        "#R###A##M",
+        "#J###P##P",
+        "#U###E##I",
+        "#NAGESH#C",
+        "########S"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "LONAR",
+          "direction": "across",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "1D",
+          "answer": "LYON",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "OLYMPICS",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "3A",
+          "answer": "GILL",
+          "direction": "across",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "3D",
+          "answer": "GRAPES",
+          "direction": "down",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "PANT",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "ARJUN",
+          "direction": "down",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "6A",
+          "answer": "NAGESH",
+          "direction": "across",
+          "row": 8,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "LONAR": 1,
+        "LYON": 2,
+        "OLYMPICS": 1,
+        "GILL": 2,
+        "GRAPES": 2,
+        "PANT": 2,
+        "ARJUN": 2,
+        "NAGESH": 2
+      },
+      "score": 1.4
+    },
+    "levels": {
+      "LONAR": 2,
+      "LYON": 1,
+      "OLYMPICS": 2,
+      "GILL": 1,
+      "GRAPES": 1,
+      "PANT": 1,
+      "ARJUN": 2,
+      "NAGESH": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "LONAR",
+        "article_id": "d8bf9f6d172c",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "1D",
+        "answer": "LYON",
+        "article_id": "abbe81738038",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "OLYMPICS",
+        "article_id": "7bfbe1b27e9e",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.125
+      },
+      {
+        "word_id": "3A",
+        "answer": "GILL",
+        "article_id": "0b7552e0c85a",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "GRAPES",
+        "article_id": "2877f3987d22",
+        "topic": "other",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4A",
+        "answer": "PANT",
+        "article_id": "e902709862fe",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "ARJUN",
+        "article_id": "35cf56d6cb10",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "NAGESH",
+        "article_id": "cc14f29e48c9",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.628962795821527,
+      "entertainment_fan": 4.930908842210731,
+      "current_affairs_fan": 5.094618843541959
+    },
+    "band_prob": {
+      "sports_fan": 0.650600631881402,
+      "entertainment_fan": 0.5541635091908259,
+      "current_affairs_fan": 0.6201105349705907
+    },
+    "objective": -1.3588073583602263,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "eval-v3-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "######N##",
+    "####J#V#T",
+    "#S#MODI#H",
+    "FOG#H#DSA",
+    "#O##A#I#R",
+    "#DHIR#A#U",
+    "########N",
+    "#########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "NVIDIA",
+      "clue": "Technology giant with high software engineer salaries",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia H-1B filings reveal software engineer salaries of up to Rs 3.9 crore: Report",
+        "url": "https://indianexpress.com/article/world/us-news/nvidia-h1b-filings-software-engineer-salaries-11018441/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "JOHAR",
+      "clue": "Director-producer involved in a defamation suit against a YouTuber",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "THARUN",
+      "clue": "He is working on a second project with the actor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mohanlal says ‘professional hazards’ led him to take legal route to protect personality rights",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/mohanlal-professional-hazards-legal-route-protect-personality-rights-11018447/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "SOOD",
+      "clue": "He introduced legislation for mandatory cameras in crowded establishments",
+      "topic": "other",
+      "source": {
+        "title": "CCTV for crowded places, smart prisons, tourism push: Delhi Assembly clears five Bills",
+        "url": "https://indianexpress.com/article/cities/delhi/cctv-for-crowded-places-smart-prisons-tourism-push-delhi-assembly-clears-five-bills-11018689/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "MODI",
+      "clue": "Prime Minister launching the NDA campaign in western Uttar Pradesh",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Farmers will benefit from trade deals’: PM Modi kicks off west UP campaign",
+        "url": "https://indianexpress.com/article/political-pulse/pm-narendra-modi-launches-nda-campaign-western-up-hapur-charan-singh-statue-kisan-rally-farmers-11018568/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "FOG",
+      "clue": "Weather condition causing delays for 100 flights at Delhi airport",
+      "topic": "other",
+      "source": {
+        "title": "100 flights delayed, Delhi airport issues fresh advisory amid dense fog",
+        "url": "https://indianexpress.com/article/cities/delhi/delhi-airport-flight-delays-fog-advisory-indigo-air-india-cat-3-11018626/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "answer": "DSA",
+      "clue": "Rapper who won Bigg Boss 20",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yung DSA answers if he won Bigg Boss 20, defeated Qazi Touqeer due to political influence",
+        "url": "https://indianexpress.com/article/entertainment/television/yung-dsa-answers-if-he-won-bigg-boss-20-defeated-qazi-touqeer-due-to-political-influence-11017696/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "DHIR",
+      "clue": "Indian player fined 15% of his match fee",
+      "topic": "sports",
+      "source": {
+        "title": "Why was Naman Dhir fined 15% of match fee after India vs Sri Lanka Rajkot T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/naman-dhir-fined-15-percent-match-fee-india-sri-lanka-rajkot-11018473/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "FOG"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "FOG"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "FOG"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

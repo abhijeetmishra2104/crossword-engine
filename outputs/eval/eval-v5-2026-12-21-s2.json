@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v5-2026-12-21-s2",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##KING###",
+    "#D#S#####",
+    "#S#R#C#G#",
+    "#ARORA#O#",
+    "#####P#Y#",
+    "#####S#A#",
+    "####GULLU",
+    "#####L###",
+    "##ARSENAL"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "KING",
+      "clue": "Siddharth Anand's upcoming production with strong ticket sales",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film earns Rs 28 cr, but still trails Jawan and Pathaan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-earns-rs-28-cr-but-still-trails-jawan-and-pathaan-11015197/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ISRO",
+      "clue": "Agency that successfully tested Gaganyaan's splashdown systems",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "DSA",
+      "clue": "Contestant whose victory led netizens to claim it was Qazi's season",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 records 1,225 crore votes, but questions over voting transparency remain",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-records-1225-crore-votes-but-questions-over-voting-transparency-remain-11014763/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "CAPSULE",
+      "clue": "Where flight control operations are performed during the mission",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "GOYAL",
+      "clue": "Union Minister discussing trade deals in the Rajya Sabha",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trade deals open access to $1 trillion market in labour-intensive sectors: Piyush Goyal in RS",
+        "url": "https://indianexpress.com/article/india/piyush-goyal-rajya-sabha-statement-us-eu-canada-trade-deals-open-1-trillion-markets-jaishankar-lok-sabha-11015410/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ARORA",
+      "clue": "Stand-up comic caught on viral video in Bengaluru",
+      "topic": "entertainment",
+      "source": {
+        "title": "Comedian Pravit Arora apologises for disrupting Bharatanatyam performance in Bengaluru",
+        "url": "https://indianexpress.com/article/entertainment/entertainment-others/pravit-arora-apologises-for-disrupting-bharatanatyam-performance-in-bengaluru-11015194/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "GULLU",
+      "clue": "Kushal Tanwar, who entered the show with three previous wins",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gullu on finishing fourth in Bigg Boss 20: ‘Feeling bad, expected to win’",
+        "url": "https://indianexpress.com/article/entertainment/television/gullu-on-finishing-fourth-in-bigg-boss-20-feeling-bad-expected-to-win-11014649/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ARSENAL",
+      "clue": "Team that handed United a 3-2 loss",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United bottom at Christmas: the numbers that decide if they survive",
+        "url": "https://indianexpress.com/article/sports/football/manchester-united-bottom-epl-table-numbers-survival-relegation-11015304/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "5D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "3D",
+          "guess": "DSA"
+        },
+        {
+          "word": "5D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "7A",
+          "guess": "GULLU"
+        },
+        {
+          "word": "8A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "5D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "4D",
+          "guess": "CAPSULE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

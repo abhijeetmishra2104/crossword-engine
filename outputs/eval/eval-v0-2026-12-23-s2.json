@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "eval-v0-2026-12-23-s2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "BUILDINGS",
+    "L###R##A#",
+    "I##WAZED#",
+    "T###V##K#",
+    "Z#NVIDIA#",
+    "####D##R#",
+    "#####DHIR",
+    "#####S###",
+    "#####A###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BUILDINGS",
+      "clue": "Construction projects expected to house up to 300 flats each",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Some unauthorised Delhi buildings now get protection till 2030 as Lok Sabha clears Bill",
+        "url": "https://indianexpress.com/article/india/delhi-unauthorised-structure-encroachment-protection-lok-sabha-bill-nct-delhi-laws-special-provisions-second-amendment-bill-11018688/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BLITZ",
+      "clue": "Format used to determine the ultimate World Champion alongside rapid and classic",
+      "topic": "sports",
+      "source": {
+        "title": "Chennai to host one Total Chess World Championship Tour event for next 3 years",
+        "url": "https://indianexpress.com/article/sports/chess/chennai-total-chess-world-championship-tour-3-year-deal-11017767/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DRAVID",
+      "clue": "Actor's former co-star who worked with Shah Rukh Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Rahul Dravid held his own kit bag, Virat Kohli comes with massive entourage’: Anuja Chauhan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/rahul-dravid-held-his-kit-bag-virat-kohli-surrounded-by-entourage-anuja-chauhan-11018478/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "GADKARI",
+      "clue": "Union Minister who spoke about motorists masking their number plates",
+      "topic": "current_affairs",
+      "source": {
+        "title": "People smear ‘cow dung’ on number plate to avoid toll in barrier-less system: Gadkari",
+        "url": "https://indianexpress.com/article/india/nitin-gadkari-flags-gobar-masked-number-plates-at-barrier-less-mlff-toll-plazas-in-rajya-sabha-11018542/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "WAZED",
+      "clue": "Ousted prime minister's son who claims his mother is being blocked",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina’s return: Son accuses Tarique Rahman government of blocking her homecoming",
+        "url": "https://indianexpress.com/article/world/sajeeb-wazed-accuses-tarique-rahman-govt-blocking-sheikh-hasina-return-11018645/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "NVIDIA",
+      "clue": "Employer offering annual base pay of several crores",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia H-1B filings reveal software engineer salaries of up to Rs 3.9 crore: Report",
+        "url": "https://indianexpress.com/article/world/us-news/nvidia-h1b-filings-software-engineer-salaries-11018441/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "DHIR",
+      "clue": "He breached the code of conduct during the Rajkot T20I",
+      "topic": "sports",
+      "source": {
+        "title": "Why was Naman Dhir fined 15% of match fee after India vs Sri Lanka Rajkot T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/naman-dhir-fined-15-percent-match-fee-india-sri-lanka-rajkot-11018473/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "DSA",
+      "clue": "Rapper who won the Bigg Boss 20 trophy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yung DSA answers if he won Bigg Boss 20, defeated Qazi Touqeer due to political influence",
+        "url": "https://indianexpress.com/article/entertainment/television/yung-dsa-answers-if-he-won-bigg-boss-20-defeated-qazi-touqeer-due-to-political-influence-11017696/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "3D",
+          "guess": "GADKARI"
+        },
+        {
+          "word": "6A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "DSA"
+        },
+        {
+          "word": "1A",
+          "guess": "BUILDINGS"
+        },
+        {
+          "word": "2D",
+          "guess": "DIMPLE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "2D",
+          "guess": "ANUJAA"
+        },
+        {
+          "word": "3D",
+          "guess": "GADKARI"
+        },
+        {
+          "word": "6A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "DSA"
+        },
+        {
+          "word": "1A",
+          "guess": "BUILDINGS"
+        },
+        {
+          "word": "2D",
+          "guess": "DRAVID"
+        },
+        {
+          "word": "5A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "3D",
+          "guess": "GADKARI"
+        },
+        {
+          "word": "1A",
+          "guess": "BUILDINGS"
+        },
+        {
+          "word": "4A",
+          "guess": "WAZED"
+        },
+        {
+          "word": "5A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "DSA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v2-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "creator_version": 2,
+  "plan": {
+    "layout": {
+      "grid": [
+        "S#KOHLI##",
+        "T###E###M",
+        "OUTAGE##A",
+        "M###D###N",
+        "A##SEBI#D",
+        "C####O##H",
+        "H####U##A",
+        "###MITHUN",
+        "########A"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "STOMACH",
+          "direction": "down",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2A",
+          "answer": "KOHLI",
+          "direction": "across",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "3D",
+          "answer": "HEGDE",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "4D",
+          "answer": "MANDHANA",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "5A",
+          "answer": "OUTAGE",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "6A",
+          "answer": "SEBI",
+          "direction": "across",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "7D",
+          "answer": "BOUT",
+          "direction": "down",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "id": "8A",
+          "answer": "MITHUN",
+          "direction": "across",
+          "row": 8,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "STOMACH": 1,
+        "KOHLI": 1,
+        "HEGDE": 3,
+        "MANDHANA": 1,
+        "OUTAGE": 2,
+        "SEBI": 2,
+        "BOUT": 2,
+        "MITHUN": 2
+      },
+      "score": 1.368421
+    },
+    "levels": {
+      "STOMACH": 2,
+      "KOHLI": 1,
+      "HEGDE": 2,
+      "MANDHANA": 1,
+      "OUTAGE": 2,
+      "SEBI": 1,
+      "BOUT": 2,
+      "MITHUN": 3
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "STOMACH",
+        "article_id": "31bd5cda36ed",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      },
+      {
+        "word_id": "2A",
+        "answer": "KOHLI",
+        "article_id": "4b12d839c03f",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "3D",
+        "answer": "HEGDE",
+        "article_id": "a048b2e6ee4b",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "4D",
+        "answer": "MANDHANA",
+        "article_id": "6b5c304e43c5",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.125
+      },
+      {
+        "word_id": "5A",
+        "answer": "OUTAGE",
+        "article_id": "3f502448682b",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "6A",
+        "answer": "SEBI",
+        "article_id": "2ec0fb20b280",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7D",
+        "answer": "BOUT",
+        "article_id": "6be05709c58d",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "MITHUN",
+        "article_id": "458421ccc435",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.580137280348459,
+      "entertainment_fan": 5.353187033562462,
+      "current_affairs_fan": 5.694961109866672
+    },
+    "band_prob": {
+      "sports_fan": 0.6481893491918247,
+      "entertainment_fan": 0.7079622183632319,
+      "current_affairs_fan": 0.6615042377956342
+    },
+    "objective": -1.0775001740277426,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

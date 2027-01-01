@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v0-2026-12-23-s3",
+  "news_date": "2026-12-23",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#B#WAZED#",
+        "#U##L##S#",
+        "ORANGUTAN",
+        "#J##O####",
+        "###DRAVID",
+        "####I##Y#",
+        "####T##E#",
+        "##CHHABRA",
+        "####M####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "BURJ",
+          "direction": "down",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2A",
+          "answer": "WAZED",
+          "direction": "across",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "ALGORITHM",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "4D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "5A",
+          "answer": "ORANGUTAN",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "6A",
+          "answer": "DRAVID",
+          "direction": "across",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "7D",
+          "answer": "IYER",
+          "direction": "down",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "id": "8A",
+          "answer": "CHHABRA",
+          "direction": "across",
+          "row": 8,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "BURJ": 1,
+        "WAZED": 2,
+        "ALGORITHM": 4,
+        "DSA": 2,
+        "ORANGUTAN": 3,
+        "DRAVID": 2,
+        "IYER": 2,
+        "CHHABRA": 2
+      },
+      "score": 1.473684
+    },
+    "levels": {
+      "BURJ": 1,
+      "WAZED": 2,
+      "ALGORITHM": 3,
+      "DSA": 1,
+      "ORANGUTAN": 1,
+      "DRAVID": 3,
+      "IYER": 2,
+      "CHHABRA": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "BURJ",
+        "article_id": "7d480cbf33f2",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2A",
+        "answer": "WAZED",
+        "article_id": "94d2716a8e3b",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "3D",
+        "answer": "ALGORITHM",
+        "article_id": "01c402473bf0",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.4444444444444444
+      },
+      {
+        "word_id": "4D",
+        "answer": "DSA",
+        "article_id": "b8a6b383736e",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "5A",
+        "answer": "ORANGUTAN",
+        "article_id": "b6c75c395013",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "6A",
+        "answer": "DRAVID",
+        "article_id": "acd792c5a04c",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7D",
+        "answer": "IYER",
+        "article_id": "d0e1cea2d1c6",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "CHHABRA",
+        "article_id": "1c263d5ebe4a",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.208969993879664,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "ABDULLAH": "The article identifies Farooq Abdullah as the NC president, not the speaker of the Srinagar assembly, and the clue describes the party's action rather than the person's role."
+  },
+  "clue_problems": {}
+}

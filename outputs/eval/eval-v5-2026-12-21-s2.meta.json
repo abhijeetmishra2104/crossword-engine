@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-21-s2",
+  "news_date": "2026-12-21",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##KING###",
+        "#D#S#####",
+        "#S#R#C#G#",
+        "#ARORA#O#",
+        "#####P#Y#",
+        "#####S#A#",
+        "####GULLU",
+        "#####L###",
+        "##ARSENAL"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "KING",
+          "direction": "across",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "ISRO",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "4D",
+          "answer": "CAPSULE",
+          "direction": "down",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "5D",
+          "answer": "GOYAL",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "6A",
+          "answer": "ARORA",
+          "direction": "across",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "7A",
+          "answer": "GULLU",
+          "direction": "across",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "id": "8A",
+          "answer": "ARSENAL",
+          "direction": "across",
+          "row": 9,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "KING": 1,
+        "ISRO": 2,
+        "DSA": 1,
+        "CAPSULE": 3,
+        "GOYAL": 1,
+        "ARORA": 3,
+        "GULLU": 2,
+        "ARSENAL": 1
+      },
+      "score": 1.368687
+    },
+    "levels": {
+      "KING": 2,
+      "ISRO": 1,
+      "DSA": 2,
+      "CAPSULE": 3,
+      "GOYAL": 1,
+      "ARORA": 2,
+      "GULLU": 2,
+      "ARSENAL": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "KING",
+        "article_id": "11b0ce4f2ecc",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "ISRO",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "DSA",
+        "article_id": "badc50eea4b7",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4D",
+        "answer": "CAPSULE",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "5D",
+        "answer": "GOYAL",
+        "article_id": "4d57def6fbbe",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "6A",
+        "answer": "ARORA",
+        "article_id": "f40979c5ceb0",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "7A",
+        "answer": "GULLU",
+        "article_id": "859babb05ca9",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "8A",
+        "answer": "ARSENAL",
+        "article_id": "0b3945cf5487",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.1626476484124115,
+      "entertainment_fan": 5.1154403917626405,
+      "current_affairs_fan": 5.6018506676222675
+    },
+    "band_prob": {
+      "sports_fan": 0.6016718665534937,
+      "entertainment_fan": 0.758173583630384,
+      "current_affairs_fan": 0.6425759511173119
+    },
+    "objective": -1.0981694496434207,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

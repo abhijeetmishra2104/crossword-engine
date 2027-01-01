@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-23-s3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "####D####",
+    "#CARSE###",
+    "##B#A####",
+    "MODI#####",
+    "##U######",
+    "B#L#D####",
+    "U#L#H####",
+    "R#A#IYER#",
+    "JOHAR####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DSA",
+      "clue": "Pune native who defeated Qazi Touqeer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yung DSA answers if he won Bigg Boss 20, defeated Qazi Touqeer due to political influence",
+        "url": "https://indianexpress.com/article/entertainment/television/yung-dsa-answers-if-he-won-bigg-boss-20-defeated-qazi-touqeer-due-to-political-influence-11017696/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "CARSE",
+      "clue": "Bowler reprimanded for a nightclub incident in Derby",
+      "topic": "sports",
+      "source": {
+        "title": "How did being dropped from England’s Test squad save Brydon Carse from a suspension?",
+        "url": "https://indianexpress.com/article/sports/cricket/brydon-carse-reprimanded-avoids-ban-fine-derby-nightclub-incident-11018581/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ABDULLAH",
+      "clue": "Leader who will approach the High Court on Thursday",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘LG has no powers’: NC plans legal challenge to nomination of 5 J&K legislators",
+        "url": "https://indianexpress.com/article/india/nc-farooq-abdullah-legal-challenge-lg-manoj-sinha-5-jk-mla-nominations-11018538/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Prime Minister who launched the west UP campaign",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Farmers will benefit from trade deals’: PM Modi kicks off west UP campaign",
+        "url": "https://indianexpress.com/article/political-pulse/pm-narendra-modi-launches-nda-campaign-western-up-hapur-charan-singh-statue-kisan-rally-farmers-11018568/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "BURJ",
+      "clue": "Canvas for a grand promotion of a new film",
+      "topic": "entertainment",
+      "source": {
+        "title": "King again shows Shah Rukh Khan doesn’t just release films, he creates occasions",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/king-shah-rukh-khan-doesnt-just-release-films-he-creates-occasions-11018207/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "DHIR",
+      "clue": "Indian player fined 15% of his match fee in Rajkot",
+      "topic": "sports",
+      "source": {
+        "title": "Why was Naman Dhir fined 15% of match fee after India vs Sri Lanka Rajkot T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/naman-dhir-fined-15-percent-match-fee-india-sri-lanka-rajkot-11018473/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "Leader picked after being recently appointed as vice-captain",
+      "topic": "sports",
+      "source": {
+        "title": "Selectors considered Ishan Kishan for captaincy before picking Shreyas Iyer",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-captaincy-return-india-odi-squad-meaning-zimbabwe-series-11017495/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "JOHAR",
+      "clue": "Renowned filmmaker who took Ajey Nagar to court",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DSA"
+        },
+        {
+          "word": "2A",
+          "guess": "CARSE"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6D",
+          "guess": "DHIR"
+        },
+        {
+          "word": "7A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DSA"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6D",
+          "guess": "DHIR"
+        },
+        {
+          "word": "7A",
+          "guess": "IYER"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DSA"
+        },
+        {
+          "word": "3D",
+          "guess": "ABDULLAH"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6D",
+          "guess": "DHIR"
+        },
+        {
+          "word": "7A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

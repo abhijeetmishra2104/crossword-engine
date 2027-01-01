@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v4-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "###F#M###",
+    "##JOHAR##",
+    "###G#N#C#",
+    "#####D#A#",
+    "####DHIR#",
+    "###M#A#S#",
+    "###O#N#E#",
+    "###DSA###",
+    "LOKI#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "FOG",
+      "clue": "Weather condition causing delays for 100 flights at Delhi airport",
+      "topic": "other",
+      "source": {
+        "title": "100 flights delayed, Delhi airport issues fresh advisory amid dense fog",
+        "url": "https://indianexpress.com/article/cities/delhi/delhi-airport-flight-delays-fog-advisory-indigo-air-india-cat-3-11018626/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "MANDHANA",
+      "clue": "Indian batter whose batting has sharpened under captaincy",
+      "topic": "sports",
+      "source": {
+        "title": "How captaincy has sharpened Mandhana’s batting rather than burdened it",
+        "url": "https://indianexpress.com/article/sports/cricket/smriti-mandhana-captaincy-sharpened-batting-odi-hundreds-record-11018557/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "JOHAR",
+      "clue": "Renowned filmmaker who took Ajey Nagar to court",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "CARSE",
+      "clue": "England fast bowler who avoided a suspension",
+      "topic": "sports",
+      "source": {
+        "title": "How did being dropped from England’s Test squad save Brydon Carse from a suspension?",
+        "url": "https://indianexpress.com/article/sports/cricket/brydon-carse-reprimanded-avoids-ban-fine-derby-nightclub-incident-11018581/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "DHIR",
+      "clue": "Indian player fined 15% of his match fee",
+      "topic": "sports",
+      "source": {
+        "title": "Why was Naman Dhir fined 15% of match fee after India vs Sri Lanka Rajkot T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/naman-dhir-fined-15-percent-match-fee-india-sri-lanka-rajkot-11018473/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "MODI",
+      "clue": "Leader launching the NDA campaign in western Uttar Pradesh",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Farmers will benefit from trade deals’: PM Modi kicks off west UP campaign",
+        "url": "https://indianexpress.com/article/political-pulse/pm-narendra-modi-launches-nda-campaign-western-up-hapur-charan-singh-statue-kisan-rally-farmers-11018568/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "DSA",
+      "clue": "Pune native who defeated Qazi Touqeer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yung DSA answers if he won Bigg Boss 20, defeated Qazi Touqeer due to political influence",
+        "url": "https://indianexpress.com/article/entertainment/television/yung-dsa-answers-if-he-won-bigg-boss-20-defeated-qazi-touqeer-due-to-political-influence-11017696/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "LOKI",
+      "clue": "Original owner of the source sustaining this world",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Secret Wars: These 4 fan theories reveal fate of Iron Man, Doom and Steve Rogers",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-secret-wars-fan-theories-about-iron-man-doom-captain-america-11017718/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FOG"
+        },
+        {
+          "word": "2D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "3A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "4D",
+          "guess": "CARSE"
+        },
+        {
+          "word": "5A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FOG"
+        },
+        {
+          "word": "2D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "3A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "4D",
+          "guess": "CARSE"
+        },
+        {
+          "word": "5A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": "LOKI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FOG"
+        },
+        {
+          "word": "2D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "3A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "4D",
+          "guess": "CARSE"
+        },
+        {
+          "word": "5A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

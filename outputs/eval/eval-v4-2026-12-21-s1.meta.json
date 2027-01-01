@@ -1,0 +1,206 @@
+{
+  "puzzle_id": "eval-v4-2026-12-21-s1",
+  "news_date": "2026-12-21",
+  "creator_version": 4,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#KING####",
+        "S#S######",
+        "T#R#C####",
+        "ARORA####",
+        "N###P##K#",
+        "T##DSA#O#",
+        "O###U##H#",
+        "N###L##L#",
+        "##PREETI#"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "KING",
+          "direction": "across",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2D",
+          "answer": "ISRO",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "3D",
+          "answer": "STANTON",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "CAPSULE",
+          "direction": "down",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "5A",
+          "answer": "ARORA",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "KOHLI",
+          "direction": "down",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "id": "7A",
+          "answer": "DSA",
+          "direction": "across",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "id": "8A",
+          "answer": "PREETI",
+          "direction": "across",
+          "row": 9,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "KING": 1,
+        "ISRO": 2,
+        "STANTON": 1,
+        "CAPSULE": 3,
+        "ARORA": 3,
+        "KOHLI": 1,
+        "DSA": 1,
+        "PREETI": 2
+      },
+      "score": 1.356209
+    },
+    "levels": {
+      "KING": 1,
+      "ISRO": 1,
+      "STANTON": 2,
+      "CAPSULE": 2,
+      "ARORA": 2,
+      "KOHLI": 1,
+      "DSA": 1,
+      "PREETI": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "KING",
+        "article_id": "11b0ce4f2ecc",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "ISRO",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "STANTON",
+        "article_id": "5cf6628f7eb8",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      },
+      {
+        "word_id": "4D",
+        "answer": "CAPSULE",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "5A",
+        "answer": "ARORA",
+        "article_id": "f40979c5ceb0",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "6D",
+        "answer": "KOHLI",
+        "article_id": "9a7bc4aefe9f",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "7A",
+        "answer": "DSA",
+        "article_id": "badc50eea4b7",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "8A",
+        "answer": "PREETI",
+        "article_id": "d141877006b6",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.906652787924247,
+      "entertainment_fan": 4.809282548986035,
+      "current_affairs_fan": 5.307967221036699
+    },
+    "band_prob": {
+      "sports_fan": 0.6070856850734784,
+      "entertainment_fan": 0.5642346442795667,
+      "current_affairs_fan": 0.6267416211577929
+    },
+    "objective": -1.4124214199414733,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "BRIJ": "The answer names a person accused of a crime.",
+    "ASIM": "The clue incorrectly identifies Asim Riaz as an Instagram user, whereas he is a person who used Instagram to post a note."
+  },
+  "clue_problems": {}
+}

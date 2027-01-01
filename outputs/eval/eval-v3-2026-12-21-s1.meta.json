@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v3-2026-12-21-s1",
+  "news_date": "2026-12-21",
+  "creator_version": 3,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###ASIM##",
+        "###P#####",
+        "ISRO#####",
+        "Y##L#G###",
+        "E##L#U###",
+        "R#KOHLI##",
+        "##I##L###",
+        "SANDHU###",
+        "##G######"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "ASIM",
+          "direction": "across",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "1D",
+          "answer": "APOLLO",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2A",
+          "answer": "ISRO",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "IYER",
+          "direction": "down",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "3D",
+          "answer": "GULLU",
+          "direction": "down",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "KOHLI",
+          "direction": "across",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "4D",
+          "answer": "KING",
+          "direction": "down",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "5A",
+          "answer": "SANDHU",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "ASIM": 1,
+        "APOLLO": 3,
+        "ISRO": 2,
+        "IYER": 1,
+        "GULLU": 2,
+        "KOHLI": 3,
+        "KING": 2,
+        "SANDHU": 2
+      },
+      "score": 1.422222
+    },
+    "levels": {
+      "ASIM": 1,
+      "APOLLO": 3,
+      "ISRO": 1,
+      "IYER": 1,
+      "GULLU": 1,
+      "KOHLI": 1,
+      "KING": 2,
+      "SANDHU": 3
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "ASIM",
+        "article_id": "3e530e87ffe7",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "1D",
+        "answer": "APOLLO",
+        "article_id": "cfacd45a63d5",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2A",
+        "answer": "ISRO",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "IYER",
+        "article_id": "0f1b3a68a236",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3D",
+        "answer": "GULLU",
+        "article_id": "859babb05ca9",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "KOHLI",
+        "article_id": "9a7bc4aefe9f",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "4D",
+        "answer": "KING",
+        "article_id": "11b0ce4f2ecc",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "SANDHU",
+        "article_id": "921666490904",
+        "topic": "other",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.372156810079495,
+      "entertainment_fan": 5.132427256555076,
+      "current_affairs_fan": 5.347847200770175
+    },
+    "band_prob": {
+      "sports_fan": 0.7726569114702095,
+      "entertainment_fan": 0.6227033314877338,
+      "current_affairs_fan": 0.7549369631829752
+    },
+    "objective": -0.876064215563745,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "BRIJ": "The answer names a person accused of a crime."
+  },
+  "clue_problems": {}
+}

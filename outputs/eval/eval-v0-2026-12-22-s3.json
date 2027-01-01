@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-22-s3",
+  "news_date": "2026-12-22",
+  "grid": [
+    "######D##",
+    "R#####S##",
+    "A###AXAR#",
+    "NISHU####",
+    "K###C##S#",
+    "A#BUTTLER",
+    "####I##B#",
+    "###KOHLI#",
+    "####N####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "DSA",
+      "clue": "Winner of Bigg Boss 20",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Qazi Touqeer, Scout Op earned more than winner Yung DSA; here’s each finalist’s fee",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-scout-op-bigger-fee-than-yung-dsa-each-finalist-fee-11016219/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "RANKA",
+      "clue": "Co-convenor present during the joining of 39 sarpanches",
+      "topic": "current_affairs",
+      "source": {
+        "title": "As CJP eyes Rajasthan expansion, 39 sarpanches offer a shot in the arm",
+        "url": "https://indianexpress.com/article/india/udaipur-adivasi-leader-praveen-parmar-and-39-newly-elected-sarpanches-join-cockroach-janta-party-cjp-11016817/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "AXAR",
+      "clue": "Survivor who mirrors the resilience shown by Jadeja",
+      "topic": "sports",
+      "source": {
+        "title": "The quiet survivor: How Axar Patel keeps coming back from setbacks",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-quiet-survivor-comeback-set-backs-india-sri-lanka-11017104/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "AUCTION",
+      "clue": "Event involving players choosing teams for the IPL mini",
+      "topic": "sports",
+      "source": {
+        "title": "‘It’s almost like the LIV Golf situation…’: Buttler’s take on PSL-IPL tussle",
+        "url": "https://indianexpress.com/article/sports/cricket/jos-buttler-psl-ipl-tussle-stuart-broad-liv-golf-situation-11016773/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "NISHU",
+      "clue": "Wrestler who won the 53kg class at the National Championships",
+      "topic": "sports",
+      "source": {
+        "title": "Nishu dominates 53kg class at wrestling National Championships, now eyes Olympic qualification",
+        "url": "https://indianexpress.com/article/sports/nishu-dominates-53kg-wrestling-nationals-olympic-qualification-11015570/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "SEBI",
+      "clue": "Regulator seeking to attract more foreign money to the markets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "With eye on foreign money, Sebi scraps additional disclosures of 2023",
+        "url": "https://indianexpress.com/article/business/sebi-scraps-additional-disclosure-framework-for-foreign-portfolio-investors-to-ease-market-access-11016827/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "BUTTLER",
+      "clue": "Wicket-keeper who drew parallels between golf tours and cricket leagues",
+      "topic": "sports",
+      "source": {
+        "title": "‘It’s almost like the LIV Golf situation…’: Buttler’s take on PSL-IPL tussle",
+        "url": "https://indianexpress.com/article/sports/cricket/jos-buttler-psl-ipl-tussle-stuart-broad-liv-golf-situation-11016773/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "KOHLI",
+      "clue": "Partner of Anushka Sharma who recently celebrated a ninth wedding anniversary",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anushka Sharma twins with Virat Kohli as they head to Alibaug for a getaway, shares adorable selfie",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anushka-sharma-twins-with-virat-kohli-as-they-head-to-alibaug-for-a-getaway-11016758/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DSA"
+        },
+        {
+          "word": "3A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "4A",
+          "guess": "NISHU"
+        },
+        {
+          "word": "5D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "6A",
+          "guess": "BUTTLER"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DSA"
+        },
+        {
+          "word": "3A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "4A",
+          "guess": "NISHU"
+        },
+        {
+          "word": "5D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "6A",
+          "guess": "BUTTLER"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DSA"
+        },
+        {
+          "word": "2D",
+          "guess": "RANKA"
+        },
+        {
+          "word": "3A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "3D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "4A",
+          "guess": "NISHU"
+        },
+        {
+          "word": "5D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "6A",
+          "guess": "BUTTLER"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

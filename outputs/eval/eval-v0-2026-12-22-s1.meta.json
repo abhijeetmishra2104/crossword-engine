@@ -1,0 +1,208 @@
+{
+  "puzzle_id": "eval-v0-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "#####N###",
+        "#KOHLI###",
+        "###E#SEBI",
+        "###G#H#R#",
+        "###D#U#O#",
+        "DUNE###O#",
+        "S######K#",
+        "AXAR#####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "NISHU",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "2A",
+          "answer": "KOHLI",
+          "direction": "across",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "3D",
+          "answer": "HEGDE",
+          "direction": "down",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "4A",
+          "answer": "SEBI",
+          "direction": "across",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "id": "5D",
+          "answer": "BROOK",
+          "direction": "down",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "id": "6A",
+          "answer": "DUNE",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "AXAR",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "NISHU": 2,
+        "KOHLI": 2,
+        "HEGDE": 2,
+        "SEBI": 2,
+        "BROOK": 1,
+        "DUNE": 2,
+        "DSA": 2,
+        "AXAR": 1
+      },
+      "score": 1.444444
+    },
+    "levels": {
+      "NISHU": 2,
+      "KOHLI": 3,
+      "HEGDE": 1,
+      "SEBI": 2,
+      "BROOK": 3,
+      "DUNE": 1,
+      "DSA": 2,
+      "AXAR": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "NISHU",
+        "article_id": "6be05709c58d",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2A",
+        "answer": "KOHLI",
+        "article_id": "4b12d839c03f",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "3D",
+        "answer": "HEGDE",
+        "article_id": "a048b2e6ee4b",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "SEBI",
+        "article_id": "2ec0fb20b280",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "BROOK",
+        "article_id": "0635011efa62",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "6A",
+        "answer": "DUNE",
+        "article_id": "859b72fabea7",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "DSA",
+        "article_id": "a25c4a0d4eb2",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "7A",
+        "answer": "AXAR",
+        "article_id": "e411e19ba6bc",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2103321879268414,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "AUCTION": "The article states that PSL players are signed through a 'direct signing rule', whereas the IPL uses an 'auction'.",
+    "DIPIKA": "The clue makes a game of a real person's illness.",
+    "RATNA": "The clue describes the person he spoke to at the grave (his father), but the answer provided is his wife.",
+    "BOUT": "The clue implies there was only one match to secure the title, but the article describes a tournament with multiple bouts (first round, next bout, quarter-finals, semis, and final)."
+  },
+  "clue_problems": {}
+}

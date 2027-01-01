@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v0-2026-12-21-s3",
+  "news_date": "2026-12-21",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "####G####",
+        "MANDAVIYA",
+        "####B###H",
+        "#P##B###L",
+        "#RAVINDRA",
+        "#E####S#W",
+        "#E#PUJARA",
+        "#T######T",
+        "#ISRO####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "GABBI",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "2A",
+          "answer": "MANDAVIYA",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3D",
+          "answer": "AHLAWAT",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "4D",
+          "answer": "PREETI",
+          "direction": "down",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "RAVINDRA",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "7A",
+          "answer": "PUJARA",
+          "direction": "across",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "id": "8A",
+          "answer": "ISRO",
+          "direction": "across",
+          "row": 9,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "GABBI": 2,
+        "MANDAVIYA": 2,
+        "AHLAWAT": 3,
+        "PREETI": 2,
+        "RAVINDRA": 4,
+        "DSA": 2,
+        "PUJARA": 2,
+        "ISRO": 1
+      },
+      "score": 1.461538
+    },
+    "levels": {
+      "GABBI": 1,
+      "MANDAVIYA": 2,
+      "AHLAWAT": 3,
+      "PREETI": 1,
+      "RAVINDRA": 1,
+      "DSA": 3,
+      "PUJARA": 2,
+      "ISRO": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "GABBI",
+        "article_id": "772b3d8c64b8",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2A",
+        "answer": "MANDAVIYA",
+        "article_id": "de78906ea742",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.2222222222222222
+      },
+      {
+        "word_id": "3D",
+        "answer": "AHLAWAT",
+        "article_id": "d13381a6cc36",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "4D",
+        "answer": "PREETI",
+        "article_id": "d141877006b6",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5A",
+        "answer": "RAVINDRA",
+        "article_id": "565e063d147e",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "DSA",
+        "article_id": "badc50eea4b7",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "7A",
+        "answer": "PUJARA",
+        "article_id": "6beb49846fcf",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "8A",
+        "answer": "ISRO",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.205755709705445,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "HUANG": "The clue makes a game of a person's personal affair/scandal."
+  },
+  "clue_problems": {}
+}

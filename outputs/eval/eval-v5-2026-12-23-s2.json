@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-23-s2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#######I#",
+    "WAZED##Y#",
+    "####H##E#",
+    "###JOHAR#",
+    "##M#N####",
+    "#GOVINDA#",
+    "##D###S##",
+    "DHIR##A##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "IYER",
+      "clue": "Leader picked after being recently appointed as vice-captain",
+      "topic": "sports",
+      "source": {
+        "title": "Selectors considered Ishan Kishan for captaincy before picking Shreyas Iyer",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-captaincy-return-india-odi-squad-meaning-zimbabwe-series-11017495/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "WAZED",
+      "clue": "He claims his mother's homecoming is being obstructed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina’s return: Son accuses Tarique Rahman government of blocking her homecoming",
+        "url": "https://indianexpress.com/article/world/sajeeb-wazed-accuses-tarique-rahman-govt-blocking-sheikh-hasina-return-11018645/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "DHONI",
+      "clue": "Cricketer who views gaming as a skill-oriented sport",
+      "topic": "sports",
+      "source": {
+        "title": "Why MS Dhoni backs India’s esports potential on the global stage",
+        "url": "https://indianexpress.com/article/sports/ms-dhoni-backs-indian-esports-potential-global-stage-11018397/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "JOHAR",
+      "clue": "Renowned filmmaker who took Ajey Nagar to court",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "MODI",
+      "clue": "Prime Minister who launched the west UP campaign",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Farmers will benefit from trade deals’: PM Modi kicks off west UP campaign",
+        "url": "https://indianexpress.com/article/political-pulse/pm-narendra-modi-launches-nda-campaign-western-up-hapur-charan-singh-statue-kisan-rally-farmers-11018568/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "GOVINDA",
+      "clue": "Star who once acted alongside Roopa co-star Komal Rani Swarnkar",
+      "topic": "entertainment",
+      "source": {
+        "title": "Govinda confirmed as Alliance 2’s first contestant, wife Sunita Ahuja or co-star Komal Rani may join him",
+        "url": "https://indianexpress.com/article/entertainment/web-series/govinda-confirmed-as-alliance-2s-first-contestant-wife-sunita-ahuja-or-co-star-komal-rani-may-join-him-11017915/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "DSA",
+      "clue": "Pune native who defeated Qazi Touqeer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yung DSA answers if he won Bigg Boss 20, defeated Qazi Touqeer due to political influence",
+        "url": "https://indianexpress.com/article/entertainment/television/yung-dsa-answers-if-he-won-bigg-boss-20-defeated-qazi-touqeer-due-to-political-influence-11017696/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "DHIR",
+      "clue": "Cricketer who received a demerit point for a Level 1 offence",
+      "topic": "sports",
+      "source": {
+        "title": "Why was Naman Dhir fined 15% of match fee after India vs Sri Lanka Rajkot T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/naman-dhir-fined-15-percent-match-fee-india-sri-lanka-rajkot-11018473/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "DHONI"
+        },
+        {
+          "word": "4A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "5D",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "7D",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "IYER"
+        },
+        {
+          "word": "5D",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "3D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7D",
+          "guess": "DSA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "IYER"
+        },
+        {
+          "word": "2A",
+          "guess": "WAZED"
+        },
+        {
+          "word": "4A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "3D",
+          "guess": "DHONI"
+        },
+        {
+          "word": "5D",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "7D",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

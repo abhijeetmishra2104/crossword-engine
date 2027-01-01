@@ -1,0 +1,215 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "DSA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "AXAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__A_",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "AUCTION",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A______",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "NISHU",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____U",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "SEBI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "BUTTLER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__T__E_",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "KOHLI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_O__I",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "__N__",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "DSA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "AXAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__A_",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "AUCTION",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A______",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "NISHU",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____U",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "SEBI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "BUTTLER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__T__E_",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "KOHLI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_O__I",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "__N__",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "DSA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "RANKA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "AXAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__A_",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "AUCTION",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A______",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "NISHU",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "N___U",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "SEBI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "BUTTLER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__T__E_",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "KOHLI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_O__I",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

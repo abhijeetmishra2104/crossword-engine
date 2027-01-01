@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "eval-v0-2026-12-21-s1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#######A#",
+    "#####T#M#",
+    "#ARISHFA#",
+    "#R#M#U#N#",
+    "POORAN###",
+    "#R#A#DSA#",
+    "#A#N#E###",
+    "####GREER",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "AMAN",
+      "clue": "Asian Games gold medallist currently in a higher weight class",
+      "topic": "sports",
+      "source": {
+        "title": "Indian wrestlers will be told to stay at their Olympic weights",
+        "url": "https://indianexpress.com/article/sports/wrestling-wfi-olympics-weight-switching-aman-sehrawat-antim-panghal-11015320/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "THUNDER",
+      "clue": "Video title offering a first look at the spy's return",
+      "topic": "entertainment",
+      "source": {
+        "title": "6 countries, 150 days and 23 sets: G2 BTS video teases Adivi Sesh’s return as Agent Gopi",
+        "url": "https://indianexpress.com/article/entertainment/telugu/g2-bts-video-teases-adivi-seshs-return-as-agent-gopi-watch-11015155/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ARISHFA",
+      "clue": "Content creator dreaming of working with Salman Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arishfa Khan hopes to work with Salman Khan after Bigg Boss 20: ‘It’s my dream’",
+        "url": "https://indianexpress.com/article/entertainment/television/arishfa-khan-hopes-to-work-with-salman-khan-after-bigg-boss-20-11014764/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ARORA",
+      "clue": "Stand-up performer caught in a social media storm",
+      "topic": "entertainment",
+      "source": {
+        "title": "Comedian Pravit Arora apologises for disrupting Bharatanatyam performance in Bengaluru",
+        "url": "https://indianexpress.com/article/entertainment/entertainment-others/pravit-arora-apologises-for-disrupting-bharatanatyam-performance-in-bengaluru-11015194/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "IMRAN",
+      "clue": "US citizen whose detention prompted new restrictions on foreign protesters",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Foreigners barred from protests, strikes and marches against government",
+        "url": "https://indianexpress.com/article/india/centres-protest-curbs-foreigners-barred-from-protests-strikes-and-marches-against-government-11015521/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "POORAN",
+      "clue": "LSG's new skipper for the 2027 IPL",
+      "topic": "sports",
+      "source": {
+        "title": "Nicholas Pooran made LSG’s captain ahead of IPL 2027",
+        "url": "https://indianexpress.com/article/sports/cricket/nicholas-pooran-new-lsg-captain-lucknow-super-giants-ipl-2027-11015388/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "DSA",
+      "clue": "Contestant whose victory led netizens to claim it was Qazi's season",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 records 1,225 crore votes, but questions over voting transparency remain",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-records-1225-crore-votes-but-questions-over-voting-transparency-remain-11014763/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "GREER",
+      "clue": "US Trade Representative who announced the new trade deal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US trade deal: Cheaper American lentils are worrying Indian farmers",
+        "url": "https://indianexpress.com/article/business/bku-demands-full-text-india-us-trade-deal-ddgs-lentils-farmers-concerns-11015530/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AMAN"
+        },
+        {
+          "word": "3A",
+          "guess": "ARISHFA"
+        },
+        {
+          "word": "5A",
+          "guess": "POORAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "THUNDER"
+        },
+        {
+          "word": "3A",
+          "guess": "ARISHFA"
+        },
+        {
+          "word": "3D",
+          "guess": "ARORA"
+        },
+        {
+          "word": "5A",
+          "guess": "POORAN"
+        },
+        {
+          "word": "6A",
+          "guess": "DSA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ARISHFA"
+        },
+        {
+          "word": "4D",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "POORAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GREER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

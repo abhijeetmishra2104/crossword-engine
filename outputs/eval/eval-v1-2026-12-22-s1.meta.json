@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v1-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "creator_version": 1,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "BROOK###T",
+        "####A#D#R",
+        "#B##NISHU",
+        "#A##O#A#M",
+        "#S##O###P",
+        "SANANTH##",
+        "#L##G####",
+        "#T#MODI##"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "BROOK",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "KANOONGO",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "TRUMP",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "4D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "id": "5D",
+          "answer": "BASALT",
+          "direction": "down",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "6A",
+          "answer": "NISHU",
+          "direction": "across",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "SANANTH",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "MODI",
+          "direction": "across",
+          "row": 9,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "BROOK": 1,
+        "KANOONGO": 4,
+        "TRUMP": 1,
+        "DSA": 1,
+        "BASALT": 1,
+        "NISHU": 3,
+        "SANANTH": 2,
+        "MODI": 1
+      },
+      "score": 1.333333
+    },
+    "levels": {
+      "BROOK": 1,
+      "KANOONGO": 2,
+      "TRUMP": 1,
+      "DSA": 1,
+      "BASALT": 2,
+      "NISHU": 1,
+      "SANANTH": 2,
+      "MODI": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "BROOK",
+        "article_id": "0635011efa62",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "KANOONGO",
+        "article_id": "c865b9c44b29",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "TRUMP",
+        "article_id": "d6c140290520",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4D",
+        "answer": "DSA",
+        "article_id": "a25c4a0d4eb2",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5D",
+        "answer": "BASALT",
+        "article_id": "cf0af4c04840",
+        "topic": "other",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "6A",
+        "answer": "NISHU",
+        "article_id": "6be05709c58d",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "7A",
+        "answer": "SANANTH",
+        "article_id": "12ebccc35ea5",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "8A",
+        "answer": "MODI",
+        "article_id": "c8fcc172dbbc",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.420842098342591,
+      "entertainment_fan": 5.530948944522185,
+      "current_affairs_fan": 5.535021029694495
+    },
+    "band_prob": {
+      "sports_fan": 0.7839913604352717,
+      "entertainment_fan": 0.7419886380394258,
+      "current_affairs_fan": 0.7304686639333758
+    },
+    "objective": -0.7349869222584666,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "DIPIKA": "The clue makes a game of a real person's illness."
+  },
+  "clue_problems": {}
+}

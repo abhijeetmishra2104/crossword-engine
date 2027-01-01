@@ -5,197 +5,197 @@
   "plan": {
     "layout": {
       "grid": [
-        "######A##",
-        "CUMMINS##",
-        "H#####H##",
-        "I##A##E##",
-        "TRUMP#S##",
-        "K##B###G#",
-        "UJJAIN#O#",
-        "L##N###L#",
-        "#GAIKWAD#"
+        "########I",
+        "###KHAN#Y",
+        "DHAR####E",
+        "###OPENER",
+        "###G#####",
+        "##MEHMOOD",
+        "###R#O###",
+        "####GOLD#",
+        "#####N###"
       ],
       "placements": [
         {
           "id": "1D",
-          "answer": "ASHES",
+          "answer": "IYER",
           "direction": "down",
           "row": 1,
-          "col": 7
+          "col": 9
         },
         {
           "id": "2A",
-          "answer": "CUMMINS",
+          "answer": "KHAN",
           "direction": "across",
           "row": 2,
-          "col": 1
+          "col": 4
         },
         {
           "id": "2D",
-          "answer": "CHITKUL",
+          "answer": "KROGER",
           "direction": "down",
           "row": 2,
+          "col": 4
+        },
+        {
+          "id": "3A",
+          "answer": "DHAR",
+          "direction": "across",
+          "row": 3,
           "col": 1
         },
         {
-          "id": "3D",
-          "answer": "AMBANI",
-          "direction": "down",
+          "id": "4A",
+          "answer": "OPENER",
+          "direction": "across",
           "row": 4,
           "col": 4
         },
         {
-          "id": "4A",
-          "answer": "TRUMP",
+          "id": "5A",
+          "answer": "MEHMOOD",
           "direction": "across",
-          "row": 5,
-          "col": 1
+          "row": 6,
+          "col": 3
         },
         {
-          "id": "5D",
-          "answer": "GOLD",
+          "id": "6D",
+          "answer": "MOON",
           "direction": "down",
           "row": 6,
-          "col": 8
-        },
-        {
-          "id": "6A",
-          "answer": "UJJAIN",
-          "direction": "across",
-          "row": 7,
-          "col": 1
+          "col": 6
         },
         {
           "id": "7A",
-          "answer": "GAIKWAD",
+          "answer": "GOLD",
           "direction": "across",
-          "row": 9,
-          "col": 2
+          "row": 8,
+          "col": 5
         }
       ],
       "crossed": {
-        "ASHES": 1,
-        "CUMMINS": 2,
-        "CHITKUL": 3,
-        "AMBANI": 3,
-        "TRUMP": 2,
-        "GOLD": 1,
-        "UJJAIN": 2,
-        "GAIKWAD": 2
+        "IYER": 1,
+        "KHAN": 1,
+        "KROGER": 4,
+        "DHAR": 1,
+        "OPENER": 2,
+        "MEHMOOD": 2,
+        "MOON": 2,
+        "GOLD": 1
       },
-      "score": 1.354701
+      "score": 1.3125
     },
     "levels": {
-      "ASHES": 3,
-      "CUMMINS": 2,
-      "CHITKUL": 1,
-      "AMBANI": 1,
-      "TRUMP": 2,
-      "GOLD": 3,
-      "UJJAIN": 2,
-      "GAIKWAD": 2
+      "IYER": 1,
+      "KHAN": 1,
+      "KROGER": 2,
+      "DHAR": 1,
+      "OPENER": 2,
+      "MEHMOOD": 1,
+      "MOON": 1,
+      "GOLD": 2
     },
     "metas": [
       {
         "word_id": "1D",
-        "answer": "ASHES",
-        "article_id": "be35ac844eed",
+        "answer": "IYER",
+        "article_id": "0efb6bcca2fa",
         "topic": "sports",
-        "level": 3,
-        "kind": "common",
-        "in_headline": false,
-        "length": 5,
-        "checked_ratio": 0.2
-      },
-      {
-        "word_id": "2A",
-        "answer": "CUMMINS",
-        "article_id": "be35ac844eed",
-        "topic": "sports",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.2857142857142857
-      },
-      {
-        "word_id": "2D",
-        "answer": "CHITKUL",
-        "article_id": "23eb2a84acf5",
-        "topic": "other",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 7,
-        "checked_ratio": 0.42857142857142855
-      },
-      {
-        "word_id": "3D",
-        "answer": "AMBANI",
-        "article_id": "4712160fe5fa",
-        "topic": "other",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.5
-      },
-      {
-        "word_id": "4A",
-        "answer": "TRUMP",
-        "article_id": "af20e3018944",
-        "topic": "current_affairs",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.4
-      },
-      {
-        "word_id": "5D",
-        "answer": "GOLD",
-        "article_id": "36fa16ce138f",
-        "topic": "entertainment",
-        "level": 3,
-        "kind": "common",
-        "in_headline": false,
         "length": 4,
         "checked_ratio": 0.25
       },
       {
-        "word_id": "6A",
-        "answer": "UJJAIN",
-        "article_id": "8629791a0201",
+        "word_id": "2A",
+        "answer": "KHAN",
+        "article_id": "d9f689d8f0f4",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "KROGER",
+        "article_id": "8acca8c808e7",
         "topic": "current_affairs",
         "level": 2,
         "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "3A",
+        "answer": "DHAR",
+        "article_id": "18260b8b8476",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
         "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4A",
+        "answer": "OPENER",
+        "article_id": "756204f3df68",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
         "length": 6,
         "checked_ratio": 0.3333333333333333
       },
       {
-        "word_id": "7A",
-        "answer": "GAIKWAD",
-        "article_id": "756204f3df68",
-        "topic": "sports",
-        "level": 2,
+        "word_id": "5A",
+        "answer": "MEHMOOD",
+        "article_id": "48da5143c59e",
+        "topic": "entertainment",
+        "level": 1,
         "kind": "proper",
         "in_headline": true,
         "length": 7,
         "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "6D",
+        "answer": "MOON",
+        "article_id": "6c171fe129c2",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "GOLD",
+        "article_id": "36fa16ce138f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
       }
     ],
     "expected_solved": {
-      "sports_fan": 5.539453325847705,
-      "entertainment_fan": 5.834841334579353,
-      "current_affairs_fan": 5.685898870984422
+      "sports_fan": 5.724577304169889,
+      "entertainment_fan": 5.621156921357538,
+      "current_affairs_fan": 5.4374511424646315
     },
     "band_prob": {
-      "sports_fan": 0.7910779315611479,
-      "entertainment_fan": 0.7565435005024032,
-      "current_affairs_fan": 0.8857154662459912
+      "sports_fan": 0.6977199753687162,
+      "entertainment_fan": 0.7593342216082775,
+      "current_affairs_fan": 0.7469764008753569
     },
-    "objective": -0.5120820476840593,
+    "objective": -0.8092544764603151,
     "mode": "model"
   },
   "dropped_answers": {},

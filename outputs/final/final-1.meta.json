@@ -1,0 +1,207 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#P#######",
+        "BULLETS##",
+        "#N####M##",
+        "#E####I##",
+        "###AJITH#",
+        "#N#Z##H##",
+        "DODA#####",
+        "#E#DHAR##",
+        "#L#######"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "PUNE",
+          "direction": "down",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2A",
+          "answer": "BULLETS",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3D",
+          "answer": "SMITH",
+          "direction": "down",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "id": "4A",
+          "answer": "AJITH",
+          "direction": "across",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "4D",
+          "answer": "AZAD",
+          "direction": "down",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "5D",
+          "answer": "NOEL",
+          "direction": "down",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "id": "6A",
+          "answer": "DODA",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "DHAR",
+          "direction": "across",
+          "row": 8,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "PUNE": 1,
+        "BULLETS": 2,
+        "SMITH": 2,
+        "AJITH": 2,
+        "AZAD": 3,
+        "NOEL": 1,
+        "DODA": 2,
+        "DHAR": 1
+      },
+      "score": 1.411111
+    },
+    "levels": {
+      "PUNE": 1,
+      "BULLETS": 2,
+      "SMITH": 3,
+      "AJITH": 2,
+      "AZAD": 1,
+      "NOEL": 1,
+      "DODA": 2,
+      "DHAR": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "PUNE",
+        "article_id": "695175d8f3bc",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2A",
+        "answer": "BULLETS",
+        "article_id": "32a32b0f7f44",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "3D",
+        "answer": "SMITH",
+        "article_id": "9216c194dc72",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "AJITH",
+        "article_id": "0558afdd49aa",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4D",
+        "answer": "AZAD",
+        "article_id": "d918695a44ee",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.75
+      },
+      {
+        "word_id": "5D",
+        "answer": "NOEL",
+        "article_id": "ac0d66ea6f9a",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6A",
+        "answer": "DODA",
+        "article_id": "79e12c8de61d",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "DHAR",
+        "article_id": "1a4e80f0f185",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.928980203467768,
+      "entertainment_fan": 5.177719199864743,
+      "current_affairs_fan": 5.515561788844758
+    },
+    "band_prob": {
+      "sports_fan": 0.585290147307354,
+      "entertainment_fan": 0.6266075496336743,
+      "current_affairs_fan": 0.6555659638212616
+    },
+    "objective": -1.2893723171786642,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "ARYAN": "The article states the brand D'yavol is a collaboration between Aryan Khan's brand and Golden Goose, not that Aryan himself is the collaborator.",
+    "JAISWAL": "The clue misattributes the quote; the former cricketer said 'no one owns Indian cricket' to argue that Jaiswal should be played, not that Jaiswal doesn't own it.",
+    "KANGANA": "The article states Karan Johar chose to keep the comment on air, not Kangana."
+  },
+  "clue_problems": {}
+}

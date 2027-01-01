@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v3-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "creator_version": 3,
+  "plan": {
+    "layout": {
+      "grid": [
+        "######N##",
+        "####J#V#T",
+        "#S#MODI#H",
+        "FOG#H#DSA",
+        "#O##A#I#R",
+        "#DHIR#A#U",
+        "########N",
+        "#########",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "NVIDIA",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "2D",
+          "answer": "JOHAR",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "THARUN",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "4D",
+          "answer": "SOOD",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "MODI",
+          "direction": "across",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "6A",
+          "answer": "FOG",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "DSA",
+          "direction": "across",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "id": "8A",
+          "answer": "DHIR",
+          "direction": "across",
+          "row": 6,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "NVIDIA": 2,
+        "JOHAR": 2,
+        "THARUN": 1,
+        "SOOD": 2,
+        "MODI": 2,
+        "FOG": 1,
+        "DSA": 2,
+        "DHIR": 2
+      },
+      "score": 1.388889
+    },
+    "levels": {
+      "NVIDIA": 1,
+      "JOHAR": 1,
+      "THARUN": 3,
+      "SOOD": 3,
+      "MODI": 1,
+      "FOG": 1,
+      "DSA": 1,
+      "DHIR": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "NVIDIA",
+        "article_id": "dc45ffbb13cb",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2D",
+        "answer": "JOHAR",
+        "article_id": "f1294ee4d523",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "3D",
+        "answer": "THARUN",
+        "article_id": "bec0894ec0a7",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "4D",
+        "answer": "SOOD",
+        "article_id": "9304da14f57f",
+        "topic": "other",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "MODI",
+        "article_id": "7fb7df37c8ac",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "FOG",
+        "article_id": "4187d8a11634",
+        "topic": "other",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7A",
+        "answer": "DSA",
+        "article_id": "b8a6b383736e",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "8A",
+        "answer": "DHIR",
+        "article_id": "e5b5122af2ef",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.440846931274203,
+      "entertainment_fan": 4.94882728844707,
+      "current_affairs_fan": 5.689384735739261
+    },
+    "band_prob": {
+      "sports_fan": 0.7551102669257217,
+      "entertainment_fan": 0.5783819605321092,
+      "current_affairs_fan": 0.780709773153714
+    },
+    "objective": -0.9409059279931186,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

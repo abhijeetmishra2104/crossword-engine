@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "A########",
+    "H###F#V##",
+    "MYSAA#A##",
+    "E###RBI##",
+    "DUTTA#S#C",
+    "####H#H#A",
+    "######N#R",
+    "######A#O",
+    "##JAISWAL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "AHMED",
+      "clue": "Writer who portrays contrasts brilliantly and effortlessly",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dar-e-Nijaat and the beauty of Umera Ahmed’s layered storytelling",
+        "url": "https://indianexpress.com/article/entertainment/television/dar-e-nijaat-and-the-beauty-of-umera-ahmeds-layered-storytelling-11028367/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "FARAH",
+      "clue": "Successful YouTuber who shared a video with Tanmay Bhat",
+      "topic": "entertainment",
+      "source": {
+        "title": "Farah Khan reveals she had 13 FIRs against her: ‘They burnt my effigies in Punjab’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/farah-khan-13-firs-against-her-they-burnt-my-effigies-in-punjab-11029479/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "VAISHNAW",
+      "clue": "Minister who said the Passenger Reservation System will be overhauled",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways’ 2027 plans: 24 Amrit Bharat trains, overhaul of passenger reservation system",
+        "url": "https://indianexpress.com/article/business/railways-2027-plans-24-amrit-bharat-trains-overhaul-of-passenger-reservation-system-11029782/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MYSAA",
+      "clue": "Tribal identity story that fails to find its narrative",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mysaa movie review: Rashmika Mandanna’s action film is a snoozefest",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/mysaa-review-rashmika-mandanna-film-is-a-snoozefest-11029423/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "RBI",
+      "clue": "Central bank upgrading various denominations of banknotes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI to upgrade Rs 10, Rs 20 and Rs 100 notes with new security, durability features",
+        "url": "https://indianexpress.com/article/india/rbi-new-features-rs-10-rs-20-rs-100-notes-11029921/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DUTTA",
+      "clue": "IE journalist receiving an IPI award",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IPI award to Amrita Nayak Dutta of IE for disabled cadets series",
+        "url": "https://indianexpress.com/article/india/amrita-nayak-dutta-ipi-india-journalism-award-2026-11029609/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "CAROL",
+      "clue": "Romanian tradition that served as inspiration for Teri Meri",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan’s New Year photo with Iulia Vantur sparks fresh romance rumours",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-new-year-photo-with-mystery-woman-sparks-fresh-romance-rumours-11029566/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "JAISWAL",
+      "clue": "Scorer of 664 runs during a remarkable tournament for Mumbai",
+      "topic": "sports",
+      "source": {
+        "title": "Why Yashasvi Jaiswal should have been in India squad for Zimbabwe series",
+        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-vijay-hazare-trophy-zimbabwe-odi-squad-omission-11029788/",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "5A",
+          "guess": "NEW"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "UMERA"
+        },
+        {
+          "word": "2D",
+          "guess": "FARAH"
+        },
+        {
+          "word": "4A",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "7D",
+          "guess": "CAROL"
+        },
+        {
+          "word": "1D",
+          "guess": "AHMED"
+        },
+        {
+          "word": "6A",
+          "guess": "DUTTA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "VAISHNAW"
+        },
+        {
+          "word": "5A",
+          "guess": "RBI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

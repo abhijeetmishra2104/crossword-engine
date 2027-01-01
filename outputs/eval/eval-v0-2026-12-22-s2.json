@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v0-2026-12-22-s2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#R##V####",
+    "PARMAR###",
+    "#N##R##B#",
+    "#K##AXAR#",
+    "#A##N##O#",
+    "###KAPOOR",
+    "#D##S##K#",
+    "#SEBI####",
+    "#A#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RANKA",
+      "clue": "Co-convenor present during the joining of 39 sarpanches",
+      "topic": "current_affairs",
+      "source": {
+        "title": "As CJP eyes Rajasthan expansion, 39 sarpanches offer a shot in the arm",
+        "url": "https://indianexpress.com/article/india/udaipur-adivasi-leader-praveen-parmar-and-39-newly-elected-sarpanches-join-cockroach-janta-party-cjp-11016817/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "VARANASI",
+      "clue": "Place where officials checked Aadhar and other documents",
+      "topic": "sports",
+      "source": {
+        "title": "Crackdown on age fraud hits 45 wrestlers; total number for the year at 700-plus",
+        "url": "https://indianexpress.com/article/sports/crackdown-age-fraud-45-wrestlers-total-number-year-700-plus-wfi-11016934/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "PARMAR",
+      "clue": "Newly elected leader from Udaipur joining the CJP",
+      "topic": "current_affairs",
+      "source": {
+        "title": "As CJP eyes Rajasthan expansion, 39 sarpanches offer a shot in the arm",
+        "url": "https://indianexpress.com/article/india/udaipur-adivasi-leader-praveen-parmar-and-39-newly-elected-sarpanches-join-cockroach-janta-party-cjp-11016817/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "BROOK",
+      "clue": "England vice-captain facing criticism for his form",
+      "topic": "sports",
+      "source": {
+        "title": "‘Harry Brook has to start showing a bit of common sense’: Boycott’s brutal take on England vice-captain",
+        "url": "https://indianexpress.com/article/sports/cricket/harry-brook-common-sense-geoffrey-boycott-england-south-africa-11016425/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "AXAR",
+      "clue": "All-rounder who keeps coming back from setbacks",
+      "topic": "sports",
+      "source": {
+        "title": "The quiet survivor: How Axar Patel keeps coming back from setbacks",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-quiet-survivor-comeback-set-backs-india-sri-lanka-11017104/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "KAPOOR",
+      "clue": "He sparked a debate over inclusivity during a recent discussion",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anil Kapoor faces flak for refusing to speak English at roundtable with Tamil actors",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anil-kapoor-faces-flak-for-refusing-to-speak-english-at-roundtable-with-tamil-actors-11016331/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "DSA",
+      "clue": "He defeated a singer to claim the prize money",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Qazi Touqeer, Scout Op earned more than winner Yung DSA; here’s each finalist’s fee",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-scout-op-bigger-fee-than-yung-dsa-each-finalist-fee-11016219/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "SEBI",
+      "clue": "Capital markets regulator removing new disclosure rules for foreign investors",
+      "topic": "current_affairs",
+      "source": {
+        "title": "With eye on foreign money, Sebi scraps additional disclosures of 2023",
+        "url": "https://indianexpress.com/article/business/sebi-scraps-additional-disclosure-framework-for-foreign-portfolio-investors-to-ease-market-access-11016827/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "VARANASI"
+        },
+        {
+          "word": "4D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "5A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "8A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "5A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "6A",
+          "guess": "KAPOOR"
+        },
+        {
+          "word": "7D",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RANKA"
+        },
+        {
+          "word": "3A",
+          "guess": "PARMAR"
+        },
+        {
+          "word": "4D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "5A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "8A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
