@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v5-2026-12-22-s2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "C##KING##",
+    "H##O#####",
+    "I##H#D###",
+    "L##L#SEBI",
+    "DIPIKA#R#",
+    "C######O#",
+    "AXAR###O#",
+    "R######K#",
+    "E########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CHILDCARE",
+      "clue": "Service being cut from families of immigrants",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump’s plan to pay stay-at-home parents: What it means for H-1B, green card families",
+        "url": "https://indianexpress.com/article/world/us-news/trump-childcare-plan-stay-at-home-married-parents-h1b-indian-families-us-born-children-11015967/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "KING",
+      "clue": "Film that surpassed Maatrubhumi at the domestic box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film earns Rs 39 cr, surpasses Salman Khan’s Maatrubhumi",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-box-office-shah-rukh-khan-film-earns-rs-39-cr-surpasses-salman-khans-maatrubhumi-11015822/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "KOHLI",
+      "clue": "Man who recently celebrated a ninth wedding anniversary",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anushka Sharma twins with Virat Kohli as they head to Alibaug for a getaway, shares adorable selfie",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anushka-sharma-twins-with-virat-kohli-as-they-head-to-alibaug-for-a-getaway-11016758/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "DSA",
+      "clue": "Rapper who took home the trophy and 50 lakh rupees",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Qazi Touqeer, Scout Op earned more than winner Yung DSA; here’s each finalist’s fee",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-scout-op-bigger-fee-than-yung-dsa-each-finalist-fee-11016219/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "SEBI",
+      "clue": "Capital markets regulator removing certain foreign investor disclosure rules",
+      "topic": "current_affairs",
+      "source": {
+        "title": "With eye on foreign money, Sebi scraps additional disclosures of 2023",
+        "url": "https://indianexpress.com/article/business/sebi-scraps-additional-disclosure-framework-for-foreign-portfolio-investors-to-ease-market-access-11016827/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "BROOK",
+      "clue": "He is being told to show more common sense",
+      "topic": "sports",
+      "source": {
+        "title": "‘Harry Brook has to start showing a bit of common sense’: Boycott’s brutal take on England vice-captain",
+        "url": "https://indianexpress.com/article/sports/cricket/harry-brook-common-sense-geoffrey-boycott-england-south-africa-11016425/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DIPIKA",
+      "clue": "Star who required an IV drip at home",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dipika Kakar hospitalised due to severe infection, Shoaib Ibrahim says, ‘Have to be more careful’",
+        "url": "https://indianexpress.com/article/entertainment/television/dipika-kakar-hospitalisation-health-update-sever-infection-shoaib-ibrahim-11016023/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "AXAR",
+      "clue": "Fighter who played in the first T20I against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "The quiet survivor: How Axar Patel keeps coming back from setbacks",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-quiet-survivor-comeback-set-backs-india-sri-lanka-11017104/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "7A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "2D",
+          "guess": "KUSAL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "3D",
+          "guess": "DSA"
+        },
+        {
+          "word": "4A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "DIPIKA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CHILDCARE"
+        },
+        {
+          "word": "2A",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "3D",
+          "guess": "KSI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

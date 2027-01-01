@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##MODI###",
+        "#K##S#N##",
+        "#OUTAGE##",
+        "#H####T##",
+        "#L####F#I",
+        "KING##L#Y",
+        "######I#E",
+        "#####AXAR",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "MODI",
+          "direction": "across",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "KOHLI",
+          "direction": "down",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "4D",
+          "answer": "NETFLIX",
+          "direction": "down",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "id": "5A",
+          "answer": "OUTAGE",
+          "direction": "across",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "IYER",
+          "direction": "down",
+          "row": 5,
+          "col": 9
+        },
+        {
+          "id": "7A",
+          "answer": "KING",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "AXAR",
+          "direction": "across",
+          "row": 8,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "MODI": 1,
+        "DSA": 2,
+        "KOHLI": 2,
+        "NETFLIX": 2,
+        "OUTAGE": 3,
+        "IYER": 1,
+        "KING": 1,
+        "AXAR": 2
+      },
+      "score": 1.411111
+    },
+    "levels": {
+      "MODI": 1,
+      "DSA": 1,
+      "KOHLI": 2,
+      "NETFLIX": 2,
+      "OUTAGE": 2,
+      "IYER": 2,
+      "KING": 2,
+      "AXAR": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "MODI",
+        "article_id": "c8fcc172dbbc",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "DSA",
+        "article_id": "a25c4a0d4eb2",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "3D",
+        "answer": "KOHLI",
+        "article_id": "4b12d839c03f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4D",
+        "answer": "NETFLIX",
+        "article_id": "ba7c39e49f5b",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "5A",
+        "answer": "OUTAGE",
+        "article_id": "3f502448682b",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "IYER",
+        "article_id": "ac1fc87ea28a",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "KING",
+        "article_id": "390c9d1e084f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "8A",
+        "answer": "AXAR",
+        "article_id": "e411e19ba6bc",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.199671703401988,
+      "entertainment_fan": 5.129794163712374,
+      "current_affairs_fan": 5.040452503076164
+    },
+    "band_prob": {
+      "sports_fan": 0.6932768854193225,
+      "entertainment_fan": 0.6747456315500079,
+      "current_affairs_fan": 0.627851195579683
+    },
+    "objective": -1.099141073924693,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

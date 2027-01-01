@@ -2,112 +2,98 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-27",
   "grid": [
-    "#K#BAFNA#",
-    "#A#O#####",
-    "#S#U#Y#H#",
-    "KHAN#A#A#",
-    "#M#D#T#R#",
-    "#I#AARTI#",
-    "BRAR#A#S#",
-    "###Y#####",
-    "#########"
+    "B########",
+    "U##KING##",
+    "I#####U##",
+    "L##M##K##",
+    "D#BONNETS",
+    "I##D##S#H",
+    "NIKIN#H#A",
+    "G#######M",
+    "#####NANI"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "KASHMIR",
-      "clue": "Region where snowfall has disrupted road and air connectivity",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "BUILDING",
+      "clue": "Target of a camera zoom in the new title glimpse",
+      "topic": "entertainment",
       "source": {
-        "title": "Kashmir snowfall disrupts road, air traffic; Railways helps 25,000 passengers, announces special trains",
-        "url": "https://indianexpress.com/article/india/kashmir-snowfall-railways-special-trains-11000-passengers-11022760/",
+        "title": "Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/monster-title-glimpse-salman-khan-assassin-on-the-loose-vamshi-paidipally-11022644/",
         "published_date": "2026-12-27"
       }
     },
     {
       "id": "2A",
       "direction": "across",
-      "row": 1,
+      "row": 2,
       "col": 4,
-      "answer": "BAFNA",
-      "clue": "Husband and wife duo linked to the Bengaluru shell company",
-      "topic": "other",
+      "answer": "KING",
+      "clue": "New action thriller featuring Shah Rukh Khan",
+      "topic": "entertainment",
       "source": {
-        "title": "BoM cyber heist: Bengaluru shell company with 2 untraceable proprietors leads to first arrests; Pune couple held",
-        "url": "https://indianexpress.com/article/cities/pune/pune-police-arrest-shruti-bafna-mayur-bafna-bank-of-maharashtra-92-crore-cyber-heist-mule-operators-11023194/",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "BOUNDARY",
-      "clue": "The perimeter cleared by a striker with striking ease",
-      "topic": "sports",
-      "source": {
-        "title": "Vaibhav Sooryavanshi has the shots, but the real deal is his temperament",
-        "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-shots-but-real-deal-temperament-11023133/",
+        "title": "King actor says Shah Rukh Khan doesn’t hit women in axed Durga Puja scene: ‘Respect girls’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-actor-says-shah-rukh-khan-doesnt-hit-women-in-axed-durga-puja-scene-11022382/",
         "published_date": "2026-12-27"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 6,
-      "answer": "YATRA",
-      "clue": "Political journey planned by Bihar Congress to reclaim ground",
-      "topic": "current_affairs",
+      "row": 2,
+      "col": 7,
+      "answer": "GUKESH",
+      "clue": "Chess player who finished second in the 2026 prize money list",
+      "topic": "sports",
       "source": {
-        "title": "After RJD rift, Bihar Congress looks to reclaim political ground with yatra",
-        "url": "https://indianexpress.com/article/india/bihar-congress-to-launch-yatra-after-january-15-over-delimitation-law-and-rjd-alliance-rift-11022921/",
+        "title": "Gukesh out-earned Magnus Carlsen, Pragg to end 2nd in 2026 prize money list",
+        "url": "https://indianexpress.com/article/sports/chess/gukesh-out-earned-magnus-carlsen-pragg-2026-prize-money-list-11023117/",
         "published_date": "2026-12-27"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 8,
-      "answer": "HARIS",
-      "clue": "He was spotted at St Patrick's Church after skipping the government event",
+      "row": 4,
+      "col": 4,
+      "answer": "MODI",
+      "clue": "Prime Minister who spoke during the final Mann Ki Baat",
       "topic": "current_affairs",
       "source": {
-        "title": "Why Bengaluru’s ministers snubbed CM Shivakumar ahead of civic polls",
-        "url": "https://indianexpress.com/article/political-pulse/bengaluru-ministers-snub-shivakumar-civic-polls-11022881/",
+        "title": "Border villages deserted after 1962 war are coming alive again: PM Modi",
+        "url": "https://indianexpress.com/article/india/mann-ki-baat-narendra-modi-border-villages-naxalism-trade-agreements-diaspora-11022774/",
         "published_date": "2026-12-27"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 4,
-      "col": 1,
-      "answer": "KHAN",
-      "clue": "Protagonist of the film King",
+      "row": 5,
+      "col": 3,
+      "answer": "BONNETS",
+      "clue": "Landing spots for men during the flight",
       "topic": "entertainment",
       "source": {
-        "title": "Durga Puja pandal scene cut from King after controversy, SRK says, ‘Only intention was to entertain you’",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/durga-puja-pandal-scene-cut-from-srk-starrer-king-after-controversy-11022220/",
+        "title": "Dear Salman Khan, you are making it increasingly difficult to be your fan, but we still love you",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/salman-khan-is-making-it-increasingly-difficult-to-be-his-fan-but-we-still-love-you-11020744/",
         "published_date": "2026-12-27"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 4,
-      "answer": "AARTI",
-      "clue": "OZiva co-founder who built a wellness powerhouse",
-      "topic": "other",
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "SHAMI",
+      "clue": "Cricketer who has joined the Rashtriya Lok Dal",
+      "topic": "current_affairs",
       "source": {
-        "title": "From a Mumbai living room to HUL’s acquisition: How Aarti’s OZiva emerged as a wellness powerhouse",
-        "url": "https://indianexpress.com/article/cities/chandigarh/aarti-gill-oziva-journey-from-rs-20-lakh-debt-to-hul-acquisition-giga-capital-and-shark-tank-india-season-6-11023185/",
+        "title": "Mohammad Shami begins new innings, joins RLD days after attending PM Modi’s rally",
+        "url": "https://indianexpress.com/article/political-pulse/mohammed-shami-joins-rld-jayant-chaudhary-amroha-2027-uttar-pradesh-polls-bjp-nda-11022797/",
         "published_date": "2026-12-27"
       }
     },
@@ -116,12 +102,26 @@
       "direction": "across",
       "row": 7,
       "col": 1,
-      "answer": "BRAR",
-      "clue": "Fast bowler in line for a T20I debut",
+      "answer": "NIKIN",
+      "clue": "Batter who has scored four consecutive tons",
       "topic": "sports",
       "source": {
-        "title": "India vs Sri Lanka Playing 11, 3rd T20 Match: Gurnoor Brar in line to make T20I debut",
-        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-predicted-playing-11-3rd-t20-match-cuttack-11022485/",
+        "title": "Vijay Hazare: Nikin slams 4th straight hundred; Super Over spoils for Hyderabad",
+        "url": "https://indianexpress.com/article/sports/cricket/vijay-hazare-nikin-4th-straight-hundred-super-over-hyderabad-11023206/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "NANI",
+      "clue": "Telugu star who called the new film magic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nani praises Vishnu Vishal, Mamitha Baiju film Irandu Vaanam: ‘Worked like magic’",
+        "url": "https://indianexpress.com/article/entertainment/tamil/nani-praises-vishnu-vishal-mamitha-baiju-film-irandu-vaanam-11022472/",
         "published_date": "2026-12-27"
       }
     }
@@ -131,74 +131,66 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "KASHMIR"
-        },
-        {
-          "word": "2D",
-          "guess": "BOUNDARY"
-        },
-        {
-          "word": "3D",
-          "guess": "YATRA"
-        },
-        {
           "word": "4D",
-          "guess": "KOHLI"
-        },
-        {
-          "word": "6A",
-          "guess": "AARTI"
+          "guess": "MODI"
         },
         {
           "word": "7A",
-          "guess": "BRAR"
+          "guess": "NIKIN"
+        },
+        {
+          "word": "8A",
+          "guess": "NANI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
         },
         {
           "word": "2A",
           "guess": ""
         },
         {
-          "word": "5A",
+          "word": "3D",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 5
+      "gave_up": true,
+      "words_solved": 3
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "KASHMIR"
-        },
-        {
-          "word": "3D",
-          "guess": "YATRA"
-        },
-        {
-          "word": "5A",
-          "guess": "KHAN"
-        },
-        {
-          "word": "6A",
-          "guess": "AARTI"
-        },
-        {
-          "word": "7A",
-          "guess": "BRAR"
+          "guess": "BUILDING"
         },
         {
           "word": "2A",
-          "guess": ""
-        },
-        {
-          "word": "2D",
-          "guess": ""
+          "guess": "KING"
         },
         {
           "word": "4D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "BONNETS"
+        },
+        {
+          "word": "8A",
+          "guess": "NANI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -209,40 +201,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "KASHMIR"
-        },
-        {
-          "word": "3D",
-          "guess": "YATRA"
-        },
-        {
           "word": "4D",
-          "guess": "HARIS"
+          "guess": "MODI"
         },
         {
-          "word": "6A",
-          "guess": "AARTI"
+          "word": "6D",
+          "guess": "SHAMI"
         },
         {
-          "word": "7A",
-          "guess": "BRAR"
+          "word": "8A",
+          "guess": "NANI"
         },
         {
-          "word": "5A",
-          "guess": "SHAH"
+          "word": "1D",
+          "guess": ""
         },
         {
           "word": "2A",
           "guess": ""
         },
         {
-          "word": "2D",
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 3
     }
   ]
 }

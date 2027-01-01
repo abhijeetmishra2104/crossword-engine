@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v3-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#########",
+    "###N#####",
+    "##HEGDE##",
+    "#B#T#S##T",
+    "#R#F#AXAR",
+    "#O#L####U",
+    "MODI####M",
+    "#K#XBOX#P",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "NETFLIX",
+      "clue": "Platform where the new series premiered globally",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Dhurandhar an agenda-driven story about us’: Sanam Saeed demands blanket ban on Indian content",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/dhurandhar-an-agenda-driven-story-about-us-sanam-saeed-demands-blanket-ban-on-indian-content-11016537/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "HEGDE",
+      "clue": "He spoke after threats were made against the comedian",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Goons have won’: Kunal Kamra pulls out of Mumbai shows after Shiv Sena threat",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kunal-kamra-cancels-mumbai-shows-of-his-comedy-special-standing-up-11017025/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "DSA",
+      "clue": "Rapper who won Bigg Boss 20",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Qazi Touqeer, Scout Op earned more than winner Yung DSA; here’s each finalist’s fee",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-scout-op-bigger-fee-than-yung-dsa-each-finalist-fee-11016219/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "BROOK",
+      "clue": "England vice-captain facing criticism for his form",
+      "topic": "sports",
+      "source": {
+        "title": "‘Harry Brook has to start showing a bit of common sense’: Boycott’s brutal take on England vice-captain",
+        "url": "https://indianexpress.com/article/sports/cricket/harry-brook-common-sense-geoffrey-boycott-england-south-africa-11016425/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "TRUMP",
+      "clue": "US President proposing new childcare payments for married couples",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump’s plan to pay stay-at-home parents: What it means for H-1B, green card families",
+        "url": "https://indianexpress.com/article/world/us-news/trump-childcare-plan-stay-at-home-married-parents-h1b-indian-families-us-born-children-11015967/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "AXAR",
+      "clue": "All-rounder who keeps coming back from setbacks",
+      "topic": "sports",
+      "source": {
+        "title": "The quiet survivor: How Axar Patel keeps coming back from setbacks",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-quiet-survivor-comeback-set-backs-india-sri-lanka-11017104/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Former IPL chairman warning about the future of world cricket",
+      "topic": "sports",
+      "source": {
+        "title": "‘World cricket will die’: Lalit Modi urges BCCI, ICC to restrict number of teams an owner can run",
+        "url": "https://indianexpress.com/article/sports/cricket/lalit-modi-ipl-team-owners-other-leagues-bcci-icc-11016009/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "XBOX",
+      "clue": "Gaming platform facing sign-in issues across various devices",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft Xbox services down, users report sign-in issues across platforms",
+        "url": "https://indianexpress.com/article/world/microsoft-confirms-widespread-xbox-live-outage-sign-in-issue-consoles-pc-cloud-gaming-11016736/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DSA"
+        },
+        {
+          "word": "4D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "XBOX"
+        },
+        {
+          "word": "1D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "2A",
+          "guess": "HEGDE"
+        },
+        {
+          "word": "3D",
+          "guess": "DSA"
+        },
+        {
+          "word": "4D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "XBOX"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DSA"
+        },
+        {
+          "word": "4D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "XBOX"
+        },
+        {
+          "word": "1D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

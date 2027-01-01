@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-22-s3",
+  "news_date": "2026-12-22",
+  "grid": [
+    "M########",
+    "O##S###P#",
+    "DUNE#H#A#",
+    "I##B#E#R#",
+    "##KING#M#",
+    "##O##DSA#",
+    "##H##E#R#",
+    "##L######",
+    "##I######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "He claims multiple team ownership harms the sport's development",
+      "topic": "sports",
+      "source": {
+        "title": "‘World cricket will die’: Lalit Modi urges BCCI, ICC to restrict number of teams an owner can run",
+        "url": "https://indianexpress.com/article/sports/cricket/lalit-modi-ipl-team-owners-other-leagues-bcci-icc-11016009/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "SEBI",
+      "clue": "Capital markets regulator removing certain foreign investor disclosure rules",
+      "topic": "current_affairs",
+      "source": {
+        "title": "With eye on foreign money, Sebi scraps additional disclosures of 2023",
+        "url": "https://indianexpress.com/article/business/sebi-scraps-additional-disclosure-framework-for-foreign-portfolio-investors-to-ease-market-access-11016827/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "PARMAR",
+      "clue": "Adivasi head who joined the party during its grassroots expansion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "As CJP eyes Rajasthan expansion, 39 sarpanches offer a shot in the arm",
+        "url": "https://indianexpress.com/article/india/udaipur-adivasi-leader-praveen-parmar-and-39-newly-elected-sarpanches-join-cockroach-janta-party-cjp-11016817/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DUNE",
+      "clue": "Hollywood film whose third premiere was cancelled in China",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China cancels ‘Dune 3’ premiere, amid changing relationship with Hollywood",
+        "url": "https://indianexpress.com/article/explained/explained-culture/china-cancels-dune-3-relationship-hollywood-movies-11016702/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "HEGDE",
+      "clue": "He spoke after a police report was filed against the comedian",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Goons have won’: Kunal Kamra pulls out of Mumbai shows after Shiv Sena threat",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kunal-kamra-cancels-mumbai-shows-of-his-comedy-special-standing-up-11017025/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "KING",
+      "clue": "Action thriller headlined by Shah Rukh Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film earns Rs 39 cr, surpasses Salman Khan’s Maatrubhumi",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-box-office-shah-rukh-khan-film-earns-rs-39-cr-surpasses-salman-khans-maatrubhumi-11015822/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "KOHLI",
+      "clue": "Man who recently celebrated a ninth wedding anniversary",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anushka Sharma twins with Virat Kohli as they head to Alibaug for a getaway, shares adorable selfie",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anushka-sharma-twins-with-virat-kohli-as-they-head-to-alibaug-for-a-getaway-11016758/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "DSA",
+      "clue": "Winner of Bigg Boss 20",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Qazi Touqeer, Scout Op earned more than winner Yung DSA; here’s each finalist’s fee",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-scout-op-bigger-fee-than-yung-dsa-each-finalist-fee-11016219/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "4A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "6D",
+          "guess": "KUSAL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "4A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "HEGDE"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "3D",
+          "guess": "PARMAR"
+        },
+        {
+          "word": "4A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

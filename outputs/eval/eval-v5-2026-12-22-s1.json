@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "##MODI###",
+    "#K##S#N##",
+    "#OUTAGE##",
+    "#H####T##",
+    "#L####F#I",
+    "KING##L#Y",
+    "######I#E",
+    "#####AXAR",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "MODI",
+      "clue": "Former IPL chairman warning about the future of world cricket",
+      "topic": "sports",
+      "source": {
+        "title": "‘World cricket will die’: Lalit Modi urges BCCI, ICC to restrict number of teams an owner can run",
+        "url": "https://indianexpress.com/article/sports/cricket/lalit-modi-ipl-team-owners-other-leagues-bcci-icc-11016009/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DSA",
+      "clue": "Winner of Bigg Boss 20",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Qazi Touqeer, Scout Op earned more than winner Yung DSA; here’s each finalist’s fee",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-scout-op-bigger-fee-than-yung-dsa-each-finalist-fee-11016219/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "KOHLI",
+      "clue": "Man who recently celebrated a ninth wedding anniversary",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anushka Sharma twins with Virat Kohli as they head to Alibaug for a getaway, shares adorable selfie",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anushka-sharma-twins-with-virat-kohli-as-they-head-to-alibaug-for-a-getaway-11016758/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "NETFLIX",
+      "clue": "Service requested by Pakistan to ban content from India",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Dhurandhar an agenda-driven story about us’: Sanam Saeed demands blanket ban on Indian content",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/dhurandhar-an-agenda-driven-story-about-us-sanam-saeed-demands-blanket-ban-on-indian-content-11016537/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "OUTAGE",
+      "clue": "Problem that began around 5:30 am local time",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft Xbox services down, users report sign-in issues across platforms",
+        "url": "https://indianexpress.com/article/world/microsoft-confirms-widespread-xbox-live-outage-sign-in-issue-consoles-pc-cloud-gaming-11016736/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "IYER",
+      "clue": "Player returning to international cricket after losing his ODI spot",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka 1st T20I Playing 11 Today Match: Sooryavanshi’s home debut on the cards",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-1st-t20i-playing-11-today-match-vaibhav-sooryavanshi-shreyas-iyer-11015845/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Film that surpassed Maatrubhumi at the domestic box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film earns Rs 39 cr, surpasses Salman Khan’s Maatrubhumi",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-box-office-shah-rukh-khan-film-earns-rs-39-cr-surpasses-salman-khans-maatrubhumi-11015822/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "AXAR",
+      "clue": "All-rounder described as a quiet survivor",
+      "topic": "sports",
+      "source": {
+        "title": "The quiet survivor: How Axar Patel keeps coming back from setbacks",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-quiet-survivor-comeback-set-backs-india-sri-lanka-11017104/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "DSA"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "DSA"
+        },
+        {
+          "word": "3D",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "4D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "8A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "5A",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "DSA"
+        },
+        {
+          "word": "5A",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

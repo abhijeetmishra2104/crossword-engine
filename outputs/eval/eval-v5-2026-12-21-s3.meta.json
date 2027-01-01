@@ -1,0 +1,207 @@
+{
+  "puzzle_id": "eval-v5-2026-12-21-s3",
+  "news_date": "2026-12-21",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#LENTILS#",
+        "#####S###",
+        "#####R###",
+        "##H#GOYAL",
+        "##U#A##R#",
+        "DSA#B##O#",
+        "##N#B##R#",
+        "##GAIKWAD",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "LENTILS",
+          "direction": "across",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2D",
+          "answer": "ISRO",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "3D",
+          "answer": "HUANG",
+          "direction": "down",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "4A",
+          "answer": "GOYAL",
+          "direction": "across",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "4D",
+          "answer": "GABBI",
+          "direction": "down",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "5D",
+          "answer": "ARORA",
+          "direction": "down",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "id": "6A",
+          "answer": "DSA",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "GAIKWAD",
+          "direction": "across",
+          "row": 8,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "LENTILS": 1,
+        "ISRO": 2,
+        "HUANG": 2,
+        "GOYAL": 3,
+        "GABBI": 2,
+        "ARORA": 2,
+        "DSA": 1,
+        "GAIKWAD": 3
+      },
+      "score": 1.429293
+    },
+    "levels": {
+      "LENTILS": 2,
+      "ISRO": 1,
+      "HUANG": 1,
+      "GOYAL": 1,
+      "GABBI": 2,
+      "ARORA": 2,
+      "DSA": 2,
+      "GAIKWAD": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "LENTILS",
+        "article_id": "8ce82e73233d",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      },
+      {
+        "word_id": "2D",
+        "answer": "ISRO",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "HUANG",
+        "article_id": "1b228c9e358f",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "GOYAL",
+        "article_id": "4d57def6fbbe",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "4D",
+        "answer": "GABBI",
+        "article_id": "772b3d8c64b8",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5D",
+        "answer": "ARORA",
+        "article_id": "f40979c5ceb0",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "DSA",
+        "article_id": "badc50eea4b7",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7A",
+        "answer": "GAIKWAD",
+        "article_id": "b3d036bb16b1",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.0764250647904525,
+      "entertainment_fan": 4.986519272088693,
+      "current_affairs_fan": 5.348453617766664
+    },
+    "band_prob": {
+      "sports_fan": 0.5740545758673697,
+      "entertainment_fan": 0.6113325564735297,
+      "current_affairs_fan": 0.7263952253894208
+    },
+    "objective": -1.2303727324615679,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "BRIJ": "The answer names a person accused of a crime.",
+    "KING": "the clue gives away 1D",
+    "ASIM": "The clue incorrectly identifies Asim Riaz as an Instagram user, whereas he is a person who used Instagram to post a note."
+  },
+  "clue_problems": {}
+}

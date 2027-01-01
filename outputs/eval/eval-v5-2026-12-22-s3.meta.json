@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v5-2026-12-22-s3",
+  "news_date": "2026-12-22",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "M########",
+        "O##S###P#",
+        "DUNE#H#A#",
+        "I##B#E#R#",
+        "##KING#M#",
+        "##O##DSA#",
+        "##H##E#R#",
+        "##L######",
+        "##I######"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "SEBI",
+          "direction": "down",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "PARMAR",
+          "direction": "down",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "id": "4A",
+          "answer": "DUNE",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "HEGDE",
+          "direction": "down",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "6A",
+          "answer": "KING",
+          "direction": "across",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "6D",
+          "answer": "KOHLI",
+          "direction": "down",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "7A",
+          "answer": "DSA",
+          "direction": "across",
+          "row": 6,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "MODI": 1,
+        "SEBI": 2,
+        "PARMAR": 1,
+        "DUNE": 2,
+        "HEGDE": 2,
+        "KING": 3,
+        "KOHLI": 1,
+        "DSA": 2
+      },
+      "score": 1.319444
+    },
+    "levels": {
+      "MODI": 3,
+      "SEBI": 1,
+      "PARMAR": 3,
+      "DUNE": 1,
+      "HEGDE": 3,
+      "KING": 1,
+      "KOHLI": 2,
+      "DSA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "MODI",
+        "article_id": "c8fcc172dbbc",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "SEBI",
+        "article_id": "2ec0fb20b280",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "PARMAR",
+        "article_id": "b840012886aa",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "4A",
+        "answer": "DUNE",
+        "article_id": "859b72fabea7",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "HEGDE",
+        "article_id": "a048b2e6ee4b",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "KING",
+        "article_id": "390c9d1e084f",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.75
+      },
+      {
+        "word_id": "6D",
+        "answer": "KOHLI",
+        "article_id": "4b12d839c03f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "7A",
+        "answer": "DSA",
+        "article_id": "a25c4a0d4eb2",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.918015605579297,
+      "entertainment_fan": 5.290415729734242,
+      "current_affairs_fan": 5.617832205106807
+    },
+    "band_prob": {
+      "sports_fan": 0.6424255788807939,
+      "entertainment_fan": 0.6668030980598,
+      "current_affairs_fan": 0.651077197470604
+    },
+    "objective": -1.1487611507437534,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "RATNA": "The clue describes the person the actor spoke to at the grave, but the answer provided is his wife's name."
+  },
+  "clue_problems": {}
+}

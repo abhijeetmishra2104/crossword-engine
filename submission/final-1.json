@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#P#######",
+    "BULLETS##",
+    "#N####M##",
+    "#E####I##",
+    "###AJITH#",
+    "#N#Z##H##",
+    "DODA#####",
+    "#E#DHAR##",
+    "#L#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PUNE",
+      "clue": "City hosting the upcoming Grand Tour cycling race",
+      "topic": "other",
+      "source": {
+        "title": "Ahead of Pune Grand Tour, citizens can expect double coverage of good roads",
+        "url": "https://indianexpress.com/article/cities/pune/grand-tour-tenders-road-quality-city-11027438/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BULLETS",
+      "clue": "Projected objects that are flying while the music plays",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dhurandhar 2 composer defends Aditya Dhar for using Dil song amid Sameer’s criticism",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shashwat-sachdev-defends-aditya-dhar-for-using-hum-pyaar-karne-wale-in-dhurandhar-2-amid-sameers-criticism-11026523/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SMITH",
+      "clue": "He denied telling anyone he is finishing his career",
+      "topic": "sports",
+      "source": {
+        "title": "Will Steve Smith play in India? Says retirement talk is ‘news to me’",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-retirement-talk-news-india-vs-australia-test-series-11026606/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "AJITH",
+      "clue": "Star of the film showing high-octane footage from Dubai and Malaysia",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ajith Kumar’s Gladiator trailer shows car catching fire, wife Shalini on race-day nerves",
+        "url": "https://indianexpress.com/article/entertainment/tamil/ajith-kumars-gladiator-trailer-shows-car-catching-fire-wife-shalini-on-race-day-nerves-11027132/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "AZAD",
+      "clue": "TMC MP who wants a probe into a colleague",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kirti Azad seeks probe into Mahua Moitra’s ‘financial irregularities’, submits documents to Speaker",
+        "url": "https://indianexpress.com/article/india/kirti-azad-mahua-moitra-alleged-financial-irregularities-11027355/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "NOEL",
+      "clue": "Tata Trusts Chairman facing a request for documents",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts dispute: Charity Commissioner seeks documents from Noel Tata on Neville’s appointment",
+        "url": "https://indianexpress.com/article/business/tata-trusts-dispute-charity-commissioner-documents-noel-tata-nevilles-appointment-11027383/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DODA",
+      "clue": "Mountainous area where people waded through knee-deep snow for 5 kms",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Roads blocked by knee-deep snow, Jammu family carries mother and newborn home — on a cot",
+        "url": "https://indianexpress.com/article/india/doda-snowfall-family-carries-mother-newborn-cot-5-km-ambulance-11027270/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "DHAR",
+      "clue": "Filmmaker who rented three Bandra West units",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aditya Dhar’s B62 Studios lease three Mumbai properties for Rs 15.79 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/aditya-dhars-studio-leases-three-mumbai-properties-for-rs-15-79-cr-11026768/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "3D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "4D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "5D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7A",
+          "guess": "DHAR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "2A",
+          "guess": "BULLETS"
+        },
+        {
+          "word": "4A",
+          "guess": "AJITH"
+        },
+        {
+          "word": "4D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "5D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7A",
+          "guess": "DHAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "4D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "5D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "6A",
+          "guess": "DODA"
+        },
+        {
+          "word": "7A",
+          "guess": "DHAR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

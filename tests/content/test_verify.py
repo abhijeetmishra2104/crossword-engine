@@ -20,7 +20,7 @@ def judge(**bad):
     """All fine, except the answers named here."""
     def verdict(messages):
         answer = field(messages, "Answer").split()[0]
-        return {"supported": True, "unique": True, "problem": "", **bad.get(answer, {})}
+        return {"supported": True, "unique": True, "tasteful": True, "problem": "", **bad.get(answer, {})}
     return ContentLLM(verdict=verdict)
 
 
@@ -35,6 +35,14 @@ def test_unsupported_and_ambiguous_clues_are_named(news_day, puzzle):
     llm = judge(WICKET={"supported": False, "problem": "It was a run"}, ACTOR={"unique": False})
     assert verify_clues(puzzle, news_day, llm) == {
         "2D": "It was a run", "7A": "another answer fits as well",
+    }
+
+
+def test_a_tasteless_clue_is_named(news_day, puzzle):
+    llm = judge(WICKET={"tasteful": False, "problem": "It names an illness"},
+                ACTOR={"tasteful": False})
+    assert verify_clues(puzzle, news_day, llm) == {
+        "2D": "It names an illness", "7A": "it makes a game of someone's misfortune",
     }
 
 

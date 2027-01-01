@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##LONAR##",
+    "##Y#####O",
+    "##O##GILL",
+    "PANT#R##Y",
+    "#R###A##M",
+    "#J###P##P",
+    "#U###E##I",
+    "#NAGESH#C",
+    "########S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "LONAR",
+      "clue": "Buldhana district site where fish now circle a submerged temple",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why fish in Maharashtra’s Lonar Lake is bad news for its ecosystem",
+        "url": "https://indianexpress.com/article/explained/lonar-lake-maharashtra-fish-invasive-tilapia-microbial-ecosystem-11028489/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "LYON",
+      "clue": "Veteran Australian spinner included in plans for the India tour",
+      "topic": "sports",
+      "source": {
+        "title": "Australia head coach McDonald stresses Nathan Lyon will be on India tour",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "OLYMPICS",
+      "clue": "Multi-sport competition hosting the 2028 Los Angeles games",
+      "topic": "sports",
+      "source": {
+        "title": "Indian men’s and women’s cricket team book berth for 2028 LA Olympics",
+        "url": "https://indianexpress.com/article/sports/cricket/india-men-women-cricket-teams-qualify-2028-los-angeles-olympics-la28-11028598/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "New ODI captain whose numbers tell the story",
+      "topic": "sports",
+      "source": {
+        "title": "Agarkar gives a peek into how Gill became India’s ODI captain: ‘Numbers tell you the story’",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "GRAPES",
+      "clue": "Twelve of these are eaten before the final chime",
+      "topic": "other",
+      "source": {
+        "title": "12 grapes, lentils and pomegranates: 8 unusual New Year food traditions from around the world",
+        "url": "https://indianexpress.com/article/lifestyle/food-wine/new-year-food-traditions-12-grapes-lentils-soba-noodles-good-luck-11026841/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PANT",
+      "clue": "Wicketkeeper-batter whose approach is being debated",
+      "topic": "sports",
+      "source": {
+        "title": "‘All of us will get out’: Aakash Chopra on Rishabh Pant’s approach",
+        "url": "https://indianexpress.com/article/sports/cricket/r-ashwin-aakash-chopra-disagree-rishabh-pant-test-batting-approach-11028461/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "ARJUN",
+      "clue": "Most consistent guest across all seasons of the show",
+      "topic": "entertainment",
+      "source": {
+        "title": "Malaika Arora names ex Arjun Kapoor as the ‘most consistent’ guest on Koffee With Karan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-11028448/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "NAGESH",
+      "clue": "Whistle blower responsible for sounds in 1,600 Hindi films",
+      "topic": "entertainment",
+      "source": {
+        "title": "Man behind Shah Rukh Khan’s iconic whistles never got the credit; Kishore Kumar called him ‘flawless’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-iconic-whistles-nagesh-surve-never-got-credit-kishore-kumar-called-him-flawless-11028080/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LONAR"
+        },
+        {
+          "word": "1D",
+          "guess": "LYON"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "5D",
+          "guess": "ARJUN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LONAR"
+        },
+        {
+          "word": "1D",
+          "guess": "LYON"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "5D",
+          "guess": "ARJUN"
+        },
+        {
+          "word": "6A",
+          "guess": "NAGESH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LONAR"
+        },
+        {
+          "word": "1D",
+          "guess": "LYON"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "5D",
+          "guess": "ARJUN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -2,36 +2,36 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-24",
   "grid": [
-    "##C#####K",
-    "##L##G##I",
-    "##I##O##S",
-    "##C##V##H",
-    "##KOLI##A",
-    "TDB##NOON",
-    "A#A##D###",
-    "JAISWAL##",
-    "##T######"
+    "####K####",
+    "#KISHAN##",
+    "#A##A#E##",
+    "#P#MNRE##",
+    "#O####L##",
+    "GOVINDA##",
+    "#R##O#M##",
+    "####O####",
+    "##GANDHI#"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "CLICKBAIT",
-      "clue": "Misleading headlines or thumbnails targeted by the proposed framework",
-      "topic": "current_affairs",
+      "col": 5,
+      "answer": "KHAN",
+      "clue": "Star of the film returning after a three-year gap",
+      "topic": "entertainment",
       "source": {
-        "title": "Why India’s plan for your social media feed could worry Big Tech",
-        "url": "https://indianexpress.com/article/business/india-online-safety-consultation-opt-out-social-media-algorithms-vpn-clickbait-11019893/",
+        "title": "King box office collection day 1: Shah Rukh film earns Rs 27 cr, Christmas advance bookings cross Rs 20 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-box-office-collection-day-1-shah-rukh-film-earns-rs-27-cr-christmas-advance-bookings-cross-rs-20-cr-11019548/",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
       "answer": "KISHAN",
       "clue": "He was replaced by Prabhsimran Singh behind the stumps",
       "topic": "sports",
@@ -42,10 +42,52 @@
       }
     },
     {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "KAPOOR",
+      "clue": "Actor starring in the hit film Mr India",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anil Kapoor’s Mr India makes you question how mainstream Bollywood has lost its soul",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anil-kapoors-mr-india-makes-you-question-how-mainstream-bollywood-has-lost-its-soul-11019778/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 6,
+      "col": 7,
+      "answer": "NEELAM",
+      "clue": "World No 1 wrestler who won silver at the World Championships",
+      "topic": "sports",
+      "source": {
+        "title": "‘UP families don’t support girls in wrestling much, unlike in Haryana’ – Mathura’s Neelam",
+        "url": "https://indianexpress.com/article/sports/neelam-sirohi-wrestling-nationals-mathura-up-haryana-support-11019666/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "MNRE",
+      "clue": "Department advocating for storage at the distribution transformer level",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MNRE pushes battery storage at distribution transformers to tackle rooftop solar challenges",
+        "url": "https://indianexpress.com/article/business/rooftop-solar-battery-storage-grid-stability-11020124/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
       "answer": "GOVINDA",
       "clue": "Actor joining the cast of Alliance Season 2",
       "topic": "entertainment",
@@ -56,52 +98,10 @@
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "KOLI",
-      "clue": "Only Indian individual to tour the upcoming Harry Potter sets",
-      "topic": "entertainment",
-      "source": {
-        "title": "Prajakta Koli on representing India at Grand Palais and Harry Potter series sets: ‘Still pinching myself’",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/prajakta-koli-on-representing-india-at-grand-palais-and-harry-potter-series-sets-11019408/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 6,
-      "col": 1,
-      "answer": "TDB",
-      "clue": "Entity responsible for choosing the latest batch of companies",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Fresh batch of 23 companies selected for funding through RDI Fund",
-        "url": "https://indianexpress.com/article/india/rdi-fund-23-companies-funding-11020039/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5D",
+      "id": "6D",
       "direction": "down",
       "row": 6,
-      "col": 1,
-      "answer": "TAJ",
-      "clue": "Delhi hotel hosting a festive installation with rare diamonds",
-      "topic": "other",
-      "source": {
-        "title": "From Rs 125 crore diamonds to gold: 5 of the world’s most extravagant Christmas trees",
-        "url": "https://indianexpress.com/article/lifestyle/life-style/delhi-taj-palace-abu-dhabi-emirates-palace-expensive-christmas-trees-11016025/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 6,
+      "col": 5,
       "answer": "NOON",
       "clue": "Beverage served in three cups on a wooden tray",
       "topic": "entertainment",
@@ -114,14 +114,14 @@
     {
       "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 1,
-      "answer": "JAISWAL",
-      "clue": "Batter who scored a century in the Vijay Hazare Trophy",
-      "topic": "sports",
+      "row": 9,
+      "col": 3,
+      "answer": "GANDHI",
+      "clue": "Politician warned of isolation for calling everyone a traitor",
+      "topic": "current_affairs",
       "source": {
-        "title": "Yashasvi Jaiswal hits third straight Vijay Hazare ton a day after ODI omission",
-        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-third-straight-vijay-hazare-ton-odi-omission-wrap-11019992/",
+        "title": "Amit Shah’s word of caution for Rahul Gandhi: ‘Keeps calling everyone traitor… will end up isolated’",
+        "url": "https://indianexpress.com/article/india/amit-shah-rahul-gandhi-gaddar-remark-india-bloc-gwalior-speech-11020158/",
         "published_date": "2026-12-24"
       }
     }
@@ -131,74 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "GOVINDA"
-        },
-        {
-          "word": "4A",
-          "guess": "KOLI"
-        },
-        {
-          "word": "5A",
-          "guess": "RDI"
-        },
-        {
-          "word": "7A",
-          "guess": "JAISWAL"
-        },
-        {
           "word": "1D",
-          "guess": "CLICKBAIT"
-        },
-        {
-          "word": "5D",
-          "guess": "TAJ"
+          "guess": "KING"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "KAPOOR"
         },
         {
-          "word": "6A",
+          "word": "2A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "3D",
+          "guess": "NEELAM"
+        },
+        {
+          "word": "4A",
+          "guess": "MNRE"
+        },
+        {
+          "word": "5A",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "7A",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "KOLI"
-        },
-        {
-          "word": "5A",
-          "guess": "RDI"
-        },
-        {
-          "word": "5D",
-          "guess": "TAJ"
-        },
-        {
-          "word": "6A",
-          "guess": "NOON"
-        },
-        {
-          "word": "3D",
-          "guess": "GOVINDA"
-        },
-        {
-          "word": "7A",
-          "guess": "JAISWAL"
-        },
-        {
           "word": "1D",
-          "guess": "CLICKBAIT"
+          "guess": "KHAN"
         },
         {
           "word": "2D",
+          "guess": "KAPOOR"
+        },
+        {
+          "word": "4A",
+          "guess": "MNRE"
+        },
+        {
+          "word": "5A",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "6D",
+          "guess": "NOON"
+        },
+        {
+          "word": "7A",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
           "guess": ""
         }
       ],
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "CLICKBAIT"
-        },
-        {
-          "word": "3D",
-          "guess": "GOVINDA"
+          "word": "2D",
+          "guess": "KAPOOR"
         },
         {
           "word": "4A",
-          "guess": "KOLI"
+          "guess": "MNRE"
         },
         {
           "word": "5A",
-          "guess": "TDB"
+          "guess": "GOVINDA"
         },
         {
           "word": "7A",
-          "guess": "JAISWAL"
+          "guess": "GANDHI"
         },
         {
-          "word": "5D",
-          "guess": "TAJ"
+          "word": "1D",
+          "guess": "KHAN"
         },
         {
-          "word": "2D",
+          "word": "2A",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ]
 }

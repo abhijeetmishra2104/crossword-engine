@@ -13,7 +13,7 @@ from xword.personas import PERSONAS
 from xword.types import Puzzle
 from xword.validate import check_full
 
-FINE = {"supported": True, "unique": True, "problem": ""}
+FINE = {"supported": True, "unique": True, "tasteful": True, "problem": ""}
 
 
 def test_a_round_gives_a_valid_puzzle_with_three_plays(play_one):
@@ -60,7 +60,7 @@ def test_a_word_with_a_bad_clue_is_replaced(play_one, tools):
 
     def verdict(messages):
         wrong = f"Answer: {bad} " in messages[1]["content"]
-        return {"supported": False, "unique": True, "problem": "not true"} if wrong else FINE
+        return {**FINE, "supported": False, "problem": "not true"} if wrong else FINE
 
     result = play_one(tools=with_model(tools, VERIFY_SCHEMA, verdict))
     assert bad not in {word.answer for word in result.puzzle.words}
@@ -76,7 +76,7 @@ def test_when_nothing_passes_the_draft_with_the_fewest_problems_is_used(play_one
         # Only the first word of each draft is wrong, except in the first draft, where two are.
         place = (len(asked) - 1) % 8
         wrong = place == 0 or (len(asked) <= 8 and place == 1)
-        return {"supported": not wrong, "unique": True, "problem": "not true" if wrong else ""}
+        return {**FINE, "supported": False, "problem": "not true"} if wrong else FINE
 
     result = play_one(tools=with_model(tools, VERIFY_SCHEMA, verdict))
     assert 8 < len(asked) <= 8 * (MAX_REPLANS + 1)

@@ -2,106 +2,22 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-28",
   "grid": [
-    "AKRAM###B",
-    "####A###A",
-    "##RAHUL#C",
-    "####A###H",
-    "#MAGNETIC",
-    "##W#A#A#H",
-    "##H#D#T#A",
-    "#HASINA#N",
-    "##D######"
+    "T#C######",
+    "A#H#KING#",
+    "T#A#O####",
+    "ABRAHAM##",
+    "##V#L##T#",
+    "##I#IYER#",
+    "#######U#",
+    "###AKRAM#",
+    "#######P#"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
       "col": 1,
-      "answer": "AKRAM",
-      "clue": "Pakistan cricket legend who spoke on fan moods",
-      "topic": "sports",
-      "source": {
-        "title": "Wasim Akram: ‘Pakistan fans don’t watch India games anymore, it ruins their mood’",
-        "url": "https://indianexpress.com/article/sports/cricket/wasim-akram-pakistan-fans-dont-watch-india-ruins-mood-11024488/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "MAHANADI",
-      "clue": "River subject to a new water-sharing formula",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Mahanadi breakthrough? Odisha, Chhattisgarh find common ground on water-sharing",
-        "url": "https://indianexpress.com/article/india/mahanadi-breakthrough-odisha-chhattisgarh-find-common-ground-on-water-sharing-11024537/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "BACHCHAN",
-      "clue": "Host puzzled by the cake at the milestone celebration",
-      "topic": "entertainment",
-      "source": {
-        "title": "KBC 18 completes 100 episodes, Amitabh Bachchan puzzled by celebrations: ‘Why the cake?",
-        "url": "https://indianexpress.com/article/entertainment/television/kaun-banega-crorepati-18-completes-100-episodes-amitabh-bachchan-puzzled-by-celebrations-11024438/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "RAHUL",
-      "clue": "Leader of Opposition making claims about tribal rights",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Sparks fly in Lok Sabha over Rahul Gandhi’s ‘Adivasi vs Vanvasi’ barbs, Rijiju hits back",
-        "url": "https://indianexpress.com/article/political-pulse/rahul-gandhi-adivasi-vs-vanvasi-remark-sparks-lok-sabha-uproar-and-opposition-walkout-tribal-rights-debate-11024599/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "MAGNETIC",
-      "clue": "Force that seems to pull cars up a slope",
-      "topic": "other",
-      "source": {
-        "title": "Roads that appear to defy gravity to puzzling stone carvings: 5 optical illusions in India",
-        "url": "https://indianexpress.com/article/lifestyle/destination-of-the-week/roads-that-appear-to-defy-gravity-to-puzzling-stone-carvings-5-optical-illusions-in-india-10931050/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 3,
-      "answer": "AWHAD",
-      "clue": "Leader overseeing a fleet of approximately 2,175 vehicles",
-      "topic": "other",
-      "source": {
-        "title": "More buses, longer Metro lines, but no immediate increase in Pune local trains",
-        "url": "https://indianexpress.com/article/cities/pune/more-buses-longer-metro-lines-but-no-immediate-increase-in-pune-local-trains-11024672/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "7D",
-      "direction": "down",
-      "row": 5,
-      "col": 7,
       "answer": "TATA",
       "clue": "Trustees involved in the power struggle at SRTT and SDTT",
       "topic": "current_affairs",
@@ -112,16 +28,100 @@
       }
     },
     {
-      "id": "8A",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CHARVI",
+      "clue": "Bengaluru girl who won four games across eight rounds",
+      "topic": "sports",
+      "source": {
+        "title": "143.2 Elo gain and 778 ranks climbed in 2 days! This 12-year-old Indian girl has set World Rapid Championship on fire",
+        "url": "https://indianexpress.com/article/sports/chess/charvi-143-elo-jump-world-rapid-championship-2026-istanbul-11023699/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "HASINA",
-      "clue": "Former Bangladesh Prime Minister who sought refuge in India",
+      "row": 2,
+      "col": 5,
+      "answer": "KING",
+      "clue": "Film whose Durga Puja sequence was deleted",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Years of hard work behind 2-minute scene’: Shah Rukh’s King co-star on Durga Puja scene being axed",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khans-king-co-star-on-removal-of-durga-puja-scene-after-backlash-years-of-dedication-11023577/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "KOHLI",
+      "clue": "Batter who wrote against fans harassing his family",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Good thing Virat Kohli left India’: Chinmayi, Dr Sriram Nene support Virat-Anushka after Kabini incident",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/good-virat-kohli-left-india-chinmayi-dr-sriram-nene-support-virat-anushka-sharma-kabini-11023644/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ABRAHAM",
+      "clue": "Name shared by the actor and his father",
+      "topic": "entertainment",
+      "source": {
+        "title": "John Abraham says his mother doesn’t recognise him amid dementia battle: ‘Heartbreaking’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/john-abraham-heartbreaking-iranian-mother-does-not-recognize-him-dementia-11023634/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "TRUMP",
+      "clue": "US President warning Cuba against striking back",
       "topic": "current_affairs",
       "source": {
-        "title": "From the Dalai Lama to Sheikh Hasina: When India sheltered foreign leaders",
-        "url": "https://indianexpress.com/article/explained/explained-history/foreign-leaders-sheltered-by-india-dalai-lama-sheikh-hasina-11024372/",
+        "title": "‘We’re not finished’: Trump warns Cuba against striking back",
+        "url": "https://indianexpress.com/article/world/us-precision-strikes-cuba-havana-donald-trump-f35-drones-diaz-canel-11024553/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "Batter who scored fifty against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer on his 51 against Sri Lanka: ‘I like to take the bull by the horns’",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-51-ind-vs-sl-3rd-t20-take-bull-by-horns-11023489/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "AKRAM",
+      "clue": "Pakistan cricket legend who spoke on fan moods",
+      "topic": "sports",
+      "source": {
+        "title": "Wasim Akram: ‘Pakistan fans don’t watch India games anymore, it ruins their mood’",
+        "url": "https://indianexpress.com/article/sports/cricket/wasim-akram-pakistan-fans-dont-watch-india-ruins-mood-11024488/",
         "published_date": "2026-12-28"
       }
     }
@@ -131,39 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "WASIM"
-        },
-        {
           "word": "2D",
-          "guess": "MAHANADI"
+          "guess": "CHARVI"
         },
         {
-          "word": "1A",
-          "guess": "AKRAM"
-        },
-        {
-          "word": "8A",
-          "guess": "HASINA"
-        },
-        {
-          "word": "7D",
-          "guess": "TATA"
+          "word": "3A",
+          "guess": "KING"
         },
         {
           "word": "3D",
-          "guess": "BACHCHAN"
+          "guess": "KOHLI"
         },
         {
-          "word": "5A",
-          "guess": "MAGNETIC"
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "7A",
+          "guess": "WASIM"
+        },
+        {
+          "word": "1D",
+          "guess": "TATA"
         },
         {
           "word": "4A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
           "guess": ""
         }
       ],
@@ -174,83 +170,83 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
+          "word": "1D",
+          "guess": "TATA"
+        },
+        {
+          "word": "3A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4A",
+          "guess": "ABRAHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "7A",
           "guess": "WASIM"
         },
         {
           "word": "2D",
-          "guess": "MAHANADI"
-        },
-        {
-          "word": "3D",
-          "guess": "BACHCHAN"
-        },
-        {
-          "word": "7D",
-          "guess": "TATA"
-        },
-        {
-          "word": "5A",
-          "guess": "MAGNETIC"
-        },
-        {
-          "word": "8A",
-          "guess": "HASINA"
-        },
-        {
-          "word": "4A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
+          "word": "1D",
+          "guess": "TATA"
+        },
+        {
+          "word": "3A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "KAPIL"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
           "guess": "WASIM"
         },
         {
           "word": "2D",
-          "guess": "MAHANADI"
-        },
-        {
-          "word": "1A",
-          "guess": "AKRAM"
+          "guess": ""
         },
         {
           "word": "4A",
-          "guess": "RAHUL"
-        },
-        {
-          "word": "7D",
-          "guess": "TATA"
-        },
-        {
-          "word": "8A",
-          "guess": "HASINA"
-        },
-        {
-          "word": "3D",
-          "guess": "BACHCHAN"
-        },
-        {
-          "word": "5A",
-          "guess": "MAGNETIC"
-        },
-        {
-          "word": "6D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     }
   ]
 }

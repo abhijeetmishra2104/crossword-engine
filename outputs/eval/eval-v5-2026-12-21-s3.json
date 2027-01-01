@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "eval-v5-2026-12-21-s3",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#LENTILS#",
+    "#####S###",
+    "#####R###",
+    "##H#GOYAL",
+    "##U#A##R#",
+    "DSA#B##O#",
+    "##N#B##R#",
+    "##GAIKWAD",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "LENTILS",
+      "clue": "Cheaper American product arriving during the harvesting season",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US trade deal: Cheaper American lentils are worrying Indian farmers",
+        "url": "https://indianexpress.com/article/business/bku-demands-full-text-india-us-trade-deal-ddgs-lentils-farmers-concerns-11015530/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ISRO",
+      "clue": "Agency that successfully tested Gaganyaan's splashdown systems",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "HUANG",
+      "clue": "Executive involved in the Nvidia chip scandal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia chip scandal widens: Singapore appoints inspector to investigate Megaspeed, Alice Huang",
+        "url": "https://indianexpress.com/article/world/singapore-steps-up-probe-megaspeed-nvidia-ai-chip-scandal-alice-huang-11015331/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "GOYAL",
+      "clue": "Union Minister discussing trade deals in the Rajya Sabha",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trade deals open access to $1 trillion market in labour-intensive sectors: Piyush Goyal in RS",
+        "url": "https://indianexpress.com/article/india/piyush-goyal-rajya-sabha-statement-us-eu-canada-trade-deals-open-1-trillion-markets-jaishankar-lok-sabha-11015410/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "GABBI",
+      "clue": "Co-star of Adivi Sesh in the upcoming film",
+      "topic": "entertainment",
+      "source": {
+        "title": "6 countries, 150 days and 23 sets: G2 BTS video teases Adivi Sesh’s return as Agent Gopi",
+        "url": "https://indianexpress.com/article/entertainment/telugu/g2-bts-video-teases-adivi-seshs-return-as-agent-gopi-watch-11015155/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "ARORA",
+      "clue": "Stand-up comic caught on viral video in Bengaluru",
+      "topic": "entertainment",
+      "source": {
+        "title": "Comedian Pravit Arora apologises for disrupting Bharatanatyam performance in Bengaluru",
+        "url": "https://indianexpress.com/article/entertainment/entertainment-others/pravit-arora-apologises-for-disrupting-bharatanatyam-performance-in-bengaluru-11015194/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "DSA",
+      "clue": "Contestant whose victory led netizens to claim it was Qazi's season",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 records 1,225 crore votes, but questions over voting transparency remain",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-records-1225-crore-votes-but-questions-over-voting-transparency-remain-11014763/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "GAIKWAD",
+      "clue": "Batter who occupied the number four position recently",
+      "topic": "sports",
+      "source": {
+        "title": "Captain one day, out of team the next: Shreyas Iyer eyes ODI return via T20Is",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-odi-return-india-t20i-captain-out-of-team-11015387/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LENTILS"
+        },
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "3D",
+          "guess": "ALICE"
+        },
+        {
+          "word": "4A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "5D",
+          "guess": "ARORA"
+        },
+        {
+          "word": "7A",
+          "guess": "GAIKWAD"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LENTILS"
+        },
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "4D",
+          "guess": "GABBI"
+        },
+        {
+          "word": "5D",
+          "guess": "ARORA"
+        },
+        {
+          "word": "6A",
+          "guess": "DSA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LENTILS"
+        },
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "3D",
+          "guess": "ALICE"
+        },
+        {
+          "word": "4A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "5D",
+          "guess": "ARORA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

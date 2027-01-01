@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-23-s2",
+  "news_date": "2026-12-23",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#######I#",
+        "WAZED##Y#",
+        "####H##E#",
+        "###JOHAR#",
+        "##M#N####",
+        "#GOVINDA#",
+        "##D###S##",
+        "DHIR##A##",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "IYER",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "2A",
+          "answer": "WAZED",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3D",
+          "answer": "DHONI",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "4A",
+          "answer": "JOHAR",
+          "direction": "across",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "5D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "6A",
+          "answer": "GOVINDA",
+          "direction": "across",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "id": "7D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "id": "8A",
+          "answer": "DHIR",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "IYER": 1,
+        "WAZED": 1,
+        "DHONI": 3,
+        "JOHAR": 2,
+        "MODI": 2,
+        "GOVINDA": 3,
+        "DSA": 1,
+        "DHIR": 1
+      },
+      "score": 1.361728
+    },
+    "levels": {
+      "IYER": 2,
+      "WAZED": 3,
+      "DHONI": 2,
+      "JOHAR": 2,
+      "MODI": 1,
+      "GOVINDA": 3,
+      "DSA": 2,
+      "DHIR": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "IYER",
+        "article_id": "d0e1cea2d1c6",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2A",
+        "answer": "WAZED",
+        "article_id": "94d2716a8e3b",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "3D",
+        "answer": "DHONI",
+        "article_id": "b6c75c395013",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "4A",
+        "answer": "JOHAR",
+        "article_id": "f1294ee4d523",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5D",
+        "answer": "MODI",
+        "article_id": "7fb7df37c8ac",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "GOVINDA",
+        "article_id": "35d4371c4af0",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "7D",
+        "answer": "DSA",
+        "article_id": "b8a6b383736e",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "8A",
+        "answer": "DHIR",
+        "article_id": "e5b5122af2ef",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.448794040166295,
+      "entertainment_fan": 5.039829716016907,
+      "current_affairs_fan": 5.575056190026426
+    },
+    "band_prob": {
+      "sports_fan": 0.7247608826358498,
+      "entertainment_fan": 0.6056074129441796,
+      "current_affairs_fan": 0.5993719306170403
+    },
+    "objective": -1.200587428424439,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

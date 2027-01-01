@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v1-2026-12-21-s1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "RAVINDRA#",
+    "###Y#S###",
+    "#A#E#A#P#",
+    "ARORA##U#",
+    "#I#####J#",
+    "#S#####A#",
+    "CHEMISTRY",
+    "#F#####A#",
+    "CAPSULE##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "RAVINDRA",
+      "clue": "All-rounder who dismissed Mitchell Swepson with only 30 deliveries",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand record first Test win in Australia in 15 years: How result affects India’s WTC hopes",
+        "url": "https://indianexpress.com/article/sports/cricket/wtc-points-table-update-new-zealand-first-test-win-australia-15-years-adelaide-india-chances-11014741/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "IYER",
+      "clue": "New captain for the T20I series against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka T20Is: Flat decks at home, a World Cup in Australia and a gap to close",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-1st-t20i-preview-flat-decks-shreyas-iyer-gautam-gambhir-11014880/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "DSA",
+      "clue": "Winner of the twentieth season of Bigg Boss",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 records 1,225 crore votes, but questions over voting transparency remain",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-records-1225-crore-votes-but-questions-over-voting-transparency-remain-11014763/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ARISHFA",
+      "clue": "Content creator who dreams of working with Salman Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arishfa Khan hopes to work with Salman Khan after Bigg Boss 20: ‘It’s my dream’",
+        "url": "https://indianexpress.com/article/entertainment/television/arishfa-khan-hopes-to-work-with-salman-khan-after-bigg-boss-20-11014764/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "PUJARA",
+      "clue": "Former India player who considered retiring earlier",
+      "topic": "sports",
+      "source": {
+        "title": "‘I might have retired earlier’: Pujara rues lack of clarity on India future",
+        "url": "https://indianexpress.com/article/sports/cricket/cheteshwar-pujara-retirement-lack-of-clarity-india-return-future-11015057/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ARORA",
+      "clue": "Delhi-based comedian who interrupted a dance performance",
+      "topic": "entertainment",
+      "source": {
+        "title": "Comedian Pravit Arora apologises for disrupting Bharatanatyam performance in Bengaluru",
+        "url": "https://indianexpress.com/article/entertainment/entertainment-others/pravit-arora-apologises-for-disrupting-bharatanatyam-performance-in-bengaluru-11015194/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CHEMISTRY",
+      "clue": "What the Monday footage reveals about the two leads",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kamal Sridevi teaser: Prabhu Deva and Simran reunite as childhood sweethearts, watch",
+        "url": "https://indianexpress.com/article/entertainment/tamil/kamal-sridevi-prabhu-deva-and-simran-reunite-as-childhood-sweethearts-11015355/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "CAPSULE",
+      "clue": "Temperature-controlled housing for astronauts during flight",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RAVINDRA"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "DSA"
+        },
+        {
+          "word": "4D",
+          "guess": "ARISHFA"
+        },
+        {
+          "word": "5D",
+          "guess": "PUJARA"
+        },
+        {
+          "word": "6A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "8A",
+          "guess": "CAPSULE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DSA"
+        },
+        {
+          "word": "4D",
+          "guess": "ARISHFA"
+        },
+        {
+          "word": "5D",
+          "guess": "PUJARA"
+        },
+        {
+          "word": "6A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "8A",
+          "guess": "CAPSULE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DSA"
+        },
+        {
+          "word": "4D",
+          "guess": "ARISHFA"
+        },
+        {
+          "word": "5D",
+          "guess": "PUJARA"
+        },
+        {
+          "word": "6A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "8A",
+          "guess": "CAPSULE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

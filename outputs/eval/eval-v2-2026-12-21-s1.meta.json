@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v2-2026-12-21-s1",
+  "news_date": "2026-12-21",
+  "creator_version": 2,
+  "plan": {
+    "layout": {
+      "grid": [
+        "####K###P",
+        "GABBI###O",
+        "#H##N###O",
+        "#L##GREER",
+        "#A######A",
+        "#W###AMAN",
+        "#A###S###",
+        "#T###ISRO",
+        "#####M###"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "KING",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "2D",
+          "answer": "POORAN",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "3A",
+          "answer": "GABBI",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "AHLAWAT",
+          "direction": "down",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "GREER",
+          "direction": "across",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "6A",
+          "answer": "AMAN",
+          "direction": "across",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "id": "6D",
+          "answer": "ASIM",
+          "direction": "down",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "id": "7A",
+          "answer": "ISRO",
+          "direction": "across",
+          "row": 8,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "KING": 2,
+        "POORAN": 2,
+        "GABBI": 2,
+        "AHLAWAT": 1,
+        "GREER": 2,
+        "AMAN": 2,
+        "ASIM": 2,
+        "ISRO": 1
+      },
+      "score": 1.4375
+    },
+    "levels": {
+      "KING": 3,
+      "POORAN": 1,
+      "GABBI": 2,
+      "AHLAWAT": 3,
+      "GREER": 2,
+      "AMAN": 2,
+      "ASIM": 3,
+      "ISRO": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "KING",
+        "article_id": "11b0ce4f2ecc",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "POORAN",
+        "article_id": "c60a548f5db6",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3A",
+        "answer": "GABBI",
+        "article_id": "772b3d8c64b8",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4D",
+        "answer": "AHLAWAT",
+        "article_id": "d13381a6cc36",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      },
+      {
+        "word_id": "5A",
+        "answer": "GREER",
+        "article_id": "8ce82e73233d",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "AMAN",
+        "article_id": "6e5797a76fe4",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "ASIM",
+        "article_id": "3e530e87ffe7",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "ISRO",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.605646613377736,
+      "entertainment_fan": 5.382521664010939,
+      "current_affairs_fan": 5.737173073511226
+    },
+    "band_prob": {
+      "sports_fan": 0.6340494878376245,
+      "entertainment_fan": 0.7358539846642944,
+      "current_affairs_fan": 0.6353195170629768
+    },
+    "objective": -1.0815061607090466,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

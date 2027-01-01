@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v0-2026-12-21-s3",
+  "news_date": "2026-12-21",
+  "grid": [
+    "####G####",
+    "MANDAVIYA",
+    "####B###H",
+    "#P##B###L",
+    "#RAVINDRA",
+    "#E####S#W",
+    "#E#PUJARA",
+    "#T######T",
+    "#ISRO####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "GABBI",
+      "clue": "Actress appearing in the sequel's behind-the-scenes video",
+      "topic": "entertainment",
+      "source": {
+        "title": "6 countries, 150 days and 23 sets: G2 BTS video teases Adivi Sesh’s return as Agent Gopi",
+        "url": "https://indianexpress.com/article/entertainment/telugu/g2-bts-video-teases-adivi-seshs-return-as-agent-gopi-watch-11015155/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MANDAVIYA",
+      "clue": "Minister called on by Harivansh to present the anti-doping legislation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bills to amend GST laws, strengthen anti-doping law among 5 introduced in Parliament",
+        "url": "https://indianexpress.com/article/india/parliament-winter-session-gst-bills-delhi-laws-anti-doping-amendment-2026-11015504/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "AHLAWAT",
+      "clue": "One of three stars in the crime and chaos series",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pushpak Viman trailer: Jaideep Ahlawat, Barun Sobti, Abhishek Banerjee serve up crime and chaos",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/pushpak-viman-trailer-jaideep-ahlawat-barun-sobti-abhishek-banerjee-serve-up-crime-and-chaos-11014866/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "PREETI",
+      "clue": "Commonwealth Games gold medallist who lost the national final",
+      "topic": "sports",
+      "source": {
+        "title": "CWG champ Preeti alleges Boxing Nationals loss to Nikhat Zareen was ‘pre-decided’",
+        "url": "https://indianexpress.com/article/sports/preeti-pawar-alleges-judges-bias-nikhat-zareen-boxing-nationals-final-pre-decided-11014536/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "RAVINDRA",
+      "clue": "New Zealand player in a historic first Test win in Australia",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand record first Test win in Australia in 15 years: How result affects India’s WTC hopes",
+        "url": "https://indianexpress.com/article/sports/cricket/wtc-points-table-update-new-zealand-first-test-win-australia-15-years-adelaide-india-chances-11014741/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "DSA",
+      "clue": "Winner declared just minutes before fans expressed disappointment on X",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 records 1,225 crore votes, but questions over voting transparency remain",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-records-1225-crore-votes-but-questions-over-voting-transparency-remain-11014763/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "PUJARA",
+      "clue": "Batter who kept playing domestic cricket after being dropped",
+      "topic": "sports",
+      "source": {
+        "title": "‘I might have retired earlier’: Pujara rues lack of clarity on India future",
+        "url": "https://indianexpress.com/article/sports/cricket/cheteshwar-pujara-retirement-lack-of-clarity-india-return-future-11015057/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ISRO",
+      "clue": "Organisation that completed recent Crew Module tests in the Bay of Bengal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JAIDEEP"
+        },
+        {
+          "word": "4D",
+          "guess": "PREETI"
+        },
+        {
+          "word": "5A",
+          "guess": "RAVINDRA"
+        },
+        {
+          "word": "1D",
+          "guess": "ADITI"
+        },
+        {
+          "word": "7A",
+          "guess": "PUJARA"
+        },
+        {
+          "word": "8A",
+          "guess": "ISRO"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JAIDEEP"
+        },
+        {
+          "word": "6D",
+          "guess": "DSA"
+        },
+        {
+          "word": "8A",
+          "guess": "ISRO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MANDAVIYA"
+        },
+        {
+          "word": "8A",
+          "guess": "ISRO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

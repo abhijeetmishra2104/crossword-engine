@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v1-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "######A##",
+    "#C###BURJ",
+    "DHIR##C#O",
+    "#H##H#T#H",
+    "GADKARI#A",
+    "#B##S#O#R",
+    "#R##I#N##",
+    "VARANASI#",
+    "####A####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "AUCTIONS",
+      "clue": "Events overseen by the new head of the cricket body",
+      "topic": "sports",
+      "source": {
+        "title": "Minu Chithambaram: Kerala CA is first woman to head a cricket body in India",
+        "url": "https://indianexpress.com/article/sports/cricket/minu-chithambaram-kerala-ca-first-woman-cricket-body-india-11018313/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "CHHABRA",
+      "clue": "New chairman and managing director of the state-owned operator",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BSNL gets first private-sector chief in Nokia India’s former head",
+        "url": "https://indianexpress.com/article/business/govt-appoints-former-nokia-india-head-tarun-chhabra-as-bsnl-cmd-for-three-year-term-in-first-private-sector-hire-11018655/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "BURJ",
+      "clue": "World's tallest building used for a grand promotional canvas",
+      "topic": "entertainment",
+      "source": {
+        "title": "King again shows Shah Rukh Khan doesn’t just release films, he creates occasions",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/king-shah-rukh-khan-doesnt-just-release-films-he-creates-occasions-11018207/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "JOHAR",
+      "clue": "Director-producer involved in a defamation suit against a YouTuber",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DHIR",
+      "clue": "Indian player fined 15% of his match fee",
+      "topic": "sports",
+      "source": {
+        "title": "Why was Naman Dhir fined 15% of match fee after India vs Sri Lanka Rajkot T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/naman-dhir-fined-15-percent-match-fee-india-sri-lanka-rajkot-11018473/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "HASINA",
+      "clue": "Deposed prime minister planning a return to Dhaka",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina’s Bangladesh return: India says she must obtain travel documents from Dhaka",
+        "url": "https://indianexpress.com/article/world/sheikh-hasina-return-bangladesh-mea-travel-documents-140-awami-league-leaders-flights-dhaka-11018259/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "GADKARI",
+      "clue": "Union Minister who spoke about motorists masking their number plates",
+      "topic": "current_affairs",
+      "source": {
+        "title": "People smear ‘cow dung’ on number plate to avoid toll in barrier-less system: Gadkari",
+        "url": "https://indianexpress.com/article/india/nitin-gadkari-flags-gobar-masked-number-plates-at-barrier-less-mlff-toll-plazas-in-rajya-sabha-11018542/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "VARANASI",
+      "clue": "Upcoming production that Mahesh Babu is currently deep into",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mahesh Babu steps out for nephew Siddharth Galla’s wedding with family",
+        "url": "https://indianexpress.com/article/entertainment/telugu/mahesh-babu-steps-out-for-nephew-siddharth-gallas-wedding-with-family-11017909/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "3A",
+          "guess": "BURJ"
+        },
+        {
+          "word": "5A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "7A",
+          "guess": "GADKARI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BURJ"
+        },
+        {
+          "word": "4D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "5A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "7A",
+          "guess": "GADKARI"
+        },
+        {
+          "word": "8A",
+          "guess": "VARANASI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHHABRA"
+        },
+        {
+          "word": "3A",
+          "guess": "BURJ"
+        },
+        {
+          "word": "4D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "5A",
+          "guess": "DHIR"
+        },
+        {
+          "word": "6D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "7A",
+          "guess": "GADKARI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

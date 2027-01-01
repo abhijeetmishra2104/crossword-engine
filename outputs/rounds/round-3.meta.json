@@ -5,99 +5,154 @@
   "plan": {
     "layout": {
       "grid": [
-        "#########",
-        "#########",
-        "######G##",
-        "##ARORA#G",
-        "##A###U#L",
-        "BJP###B#A",
-        "#O#ARBAAZ",
-        "#G######E",
-        "JINNAH##R"
+        "SHERWANI#",
+        "H##A#####",
+        "AVENGERS#",
+        "R##A###I#",
+        "M###G##N#",
+        "ARBAAZ#D#",
+        "####U##H#",
+        "####B##U#",
+        "#ARYAN###"
       ],
       "placements": [
         {
-          "id": "1D",
-          "answer": "GAUBA",
-          "direction": "down",
-          "row": 3,
-          "col": 7
-        },
-        {
-          "id": "2A",
-          "answer": "ARORA",
+          "id": "1A",
+          "answer": "SHERWANI",
           "direction": "across",
-          "row": 4,
-          "col": 3
-        },
-        {
-          "id": "2D",
-          "answer": "AAP",
-          "direction": "down",
-          "row": 4,
-          "col": 3
-        },
-        {
-          "id": "3D",
-          "answer": "GLAZER",
-          "direction": "down",
-          "row": 4,
-          "col": 9
-        },
-        {
-          "id": "4A",
-          "answer": "BJP",
-          "direction": "across",
-          "row": 6,
+          "row": 1,
           "col": 1
         },
         {
-          "id": "5D",
-          "answer": "JOGI",
+          "id": "1D",
+          "answer": "SHARMA",
           "direction": "down",
-          "row": 6,
-          "col": 2
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "RANA",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3A",
+          "answer": "AVENGERS",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "SINDHU",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "5D",
+          "answer": "GAUBA",
+          "direction": "down",
+          "row": 5,
+          "col": 5
         },
         {
           "id": "6A",
           "answer": "ARBAAZ",
           "direction": "across",
-          "row": 7,
-          "col": 4
+          "row": 6,
+          "col": 1
         },
         {
           "id": "7A",
-          "answer": "JINNAH",
+          "answer": "ARYAN",
           "direction": "across",
           "row": 9,
-          "col": 1
+          "col": 2
         }
       ],
       "crossed": {
+        "SHERWANI": 2,
+        "SHARMA": 3,
+        "RANA": 2,
+        "AVENGERS": 3,
+        "SINDHU": 1,
         "GAUBA": 2,
-        "ARORA": 2,
-        "AAP": 2,
-        "GLAZER": 1,
-        "BJP": 2,
-        "JOGI": 2,
         "ARBAAZ": 2,
-        "JINNAH": 1
+        "ARYAN": 1
       },
-      "score": 1.340502
+      "score": 1.344444
     },
     "levels": {
+      "SHERWANI": 3,
+      "SHARMA": 2,
+      "RANA": 2,
+      "AVENGERS": 3,
+      "SINDHU": 1,
       "GAUBA": 3,
-      "ARORA": 1,
-      "AAP": 1,
-      "GLAZER": 3,
-      "BJP": 1,
-      "JOGI": 1,
-      "ARBAAZ": 1,
-      "JINNAH": 1
+      "ARBAAZ": 3,
+      "ARYAN": 3
     },
     "metas": [
       {
+        "word_id": "1A",
+        "answer": "SHERWANI",
+        "article_id": "6ecd897394af",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
+      },
+      {
         "word_id": "1D",
+        "answer": "SHARMA",
+        "article_id": "e114f039c699",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "RANA",
+        "article_id": "aff8667dcda0",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "AVENGERS",
+        "article_id": "c00b30a8e88b",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "4D",
+        "answer": "SINDHU",
+        "article_id": "6befa0f26aba",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "5D",
         "answer": "GAUBA",
         "article_id": "123d4ba885d8",
         "topic": "current_affairs",
@@ -108,66 +163,11 @@
         "checked_ratio": 0.4
       },
       {
-        "word_id": "2A",
-        "answer": "ARORA",
-        "article_id": "858c5fb4d9a9",
-        "topic": "entertainment",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.4
-      },
-      {
-        "word_id": "2D",
-        "answer": "AAP",
-        "article_id": "d0b47f905c6d",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      {
-        "word_id": "3D",
-        "answer": "GLAZER",
-        "article_id": "d2f521d6f458",
-        "topic": "sports",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 6,
-        "checked_ratio": 0.16666666666666666
-      },
-      {
-        "word_id": "4A",
-        "answer": "BJP",
-        "article_id": "5bd3a6de5217",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      {
-        "word_id": "5D",
-        "answer": "JOGI",
-        "article_id": "bb8da6263913",
-        "topic": "entertainment",
-        "level": 1,
-        "kind": "common",
-        "in_headline": false,
-        "length": 4,
-        "checked_ratio": 0.5
-      },
-      {
         "word_id": "6A",
         "answer": "ARBAAZ",
         "article_id": "11f6ec4a7073",
         "topic": "entertainment",
-        "level": 1,
+        "level": 3,
         "kind": "proper",
         "in_headline": true,
         "length": 6,
@@ -175,29 +175,31 @@
       },
       {
         "word_id": "7A",
-        "answer": "JINNAH",
-        "article_id": "0e0ca4b571c6",
-        "topic": "current_affairs",
-        "level": 1,
+        "answer": "ARYAN",
+        "article_id": "676ddd2ae34d",
+        "topic": "entertainment",
+        "level": 3,
         "kind": "proper",
         "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.16666666666666666
+        "length": 5,
+        "checked_ratio": 0.2
       }
     ],
     "expected_solved": {
-      "sports_fan": 5.4996065968244885,
-      "entertainment_fan": 5.539587024361323,
-      "current_affairs_fan": 5.433925412448904
+      "sports_fan": 5.445773581384257,
+      "entertainment_fan": 5.0129256133907045,
+      "current_affairs_fan": 5.53038742057069
     },
     "band_prob": {
-      "sports_fan": 0.6782332526949124,
-      "entertainment_fan": 0.7824432387633877,
-      "current_affairs_fan": 0.6779558297551659
+      "sports_fan": 0.6118493806817228,
+      "entertainment_fan": 0.7128472187379076,
+      "current_affairs_fan": 0.628655776367655
     },
-    "objective": -0.89243603761613,
+    "objective": -1.167149180103129,
     "mode": "model"
   },
-  "dropped_answers": {},
+  "dropped_answers": {
+    "PATEL": "The clue describes Axar Patel himself, rather than his partner."
+  },
   "clue_problems": {}
 }

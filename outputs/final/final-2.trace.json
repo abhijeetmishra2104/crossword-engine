@@ -1,0 +1,215 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "LONAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "LYON",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "L___",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "OLYMPICS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "________",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "GILL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___L",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "PANT",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__N_",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "ARJUN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "G_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "N_____",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "LONAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "LYON",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "L___",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "OLYMPICS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "________",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "GILL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___L",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "PANT",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__N_",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "ARJUN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "NAGESH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "N_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "G____S",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 15,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "LONAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "LYON",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "L___",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "OLYMPICS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "________",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "GILL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___L",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "PANT",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__N_",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "ARJUN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "G_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "N_____",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

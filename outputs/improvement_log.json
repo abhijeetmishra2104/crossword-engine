@@ -7,9 +7,9 @@
     "creator_version_after": 1,
     "plan_mode": "default",
     "solved": {
-      "sports_fan": 5,
+      "sports_fan": 6,
       "entertainment_fan": 6,
-      "current_affairs_fan": 6
+      "current_affairs_fan": 5
     },
     "gave_up": {
       "sports_fan": false,
@@ -22,21 +22,35 @@
       "current_affairs_fan": 4.0
     },
     "band_distance": 0,
-    "dropped_answers": {},
+    "dropped_answers": {
+      "AVATAR": "the clue gives away 5D",
+      "DHOLAKIA": "The clue describes Sayani Gupta's reaction, not Rahul Dholakia's.",
+      "JAISWAL": "another answer fits as well"
+    },
     "clue_problems": {},
-    "diagnosis": "The clues were generally well-balanced, but level 3 clues for proper nouns (2D, 5A) proved too difficult even for readers with full article access. Level 2 clues for common words (6A) were too hard for those without the specific article, while level 1 clues for proper nouns (3D, 7A) were too easy for everyone.",
+    "diagnosis": "The clues were generally well-calibrated for the readers' specific interests. However, level 2 clues for proper nouns (1D) can be ambiguous if the clue is too generic, leading to incorrect guesses. Level 3 clues for common words (6D) are highly effective, but level 3 clues for acronyms (4A) can be solved by anyone if the detail is distinct enough.",
     "changes": {
       "model": [
-        "A level-3 clue outside the persona's topic: 50% to 7% chance of being solved.",
-        "A level-1 clue outside the persona's topic whose answer is a name: 50% to 89% chance of being solved.",
-        "A level-1 clue outside the persona's topic with a nine-letter answer: 50% to 78% chance of being solved.",
-        "Out-of-topic body clues solved 4 of 10; in-topic body clues solved 4 of 5 so far."
+        "A level-2 clue outside the persona's topic: 50% to 12% chance of being solved.",
+        "A level-1 clue in the persona's topic: 50% to 88% chance of being solved.",
+        "A level-2 clue in the persona's topic: 50% to 78% chance of being solved.",
+        "Out-of-topic body clues solved 3 of 10; in-topic body clues solved 5 of 5 so far."
       ],
-      "playbook": [],
+      "playbook": [
+        {
+          "op": "add",
+          "rule_id": "r1",
+          "text": "When writing level 2 clues for proper nouns, ensure the descriptor is specific enough to avoid common misidentifications.",
+          "evidence": [
+            "1D"
+          ],
+          "old_text": null
+        }
+      ],
       "playbook_refused": [],
-      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic body-only word with a level-2 clue (91%). Hardest kind: off-topic body-only word with a level-3 clue (7%). Biggest shifts: off-topic body-only word with a level-3 clue, 50% to 7%; off-topic headline word with a level-3 clue, 50% to 7%."
+      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-3 clue (95%). Hardest kind: off-topic body-only word with a level-2 clue (12%). Biggest shifts: own-topic headline word with a level-3 clue, 50% to 95%; own-topic headline word with a level-1 clue, 50% to 94%."
     },
-    "beliefs": "Creator version 1: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        72%                  83%                  80%\nown     yes          2                        81%                  89%                  87%\nown     yes          3                        15%                  26%                  22%\nown     no           1                        80%                  89%                  87%\nown     no           2                        88%                  93%                  92%\nown     no           3                        23%                  36%                  32%\nother   yes          1                        59%                  74%                  70%\nother   yes          2                        56%                  70%                  67%\nother   yes          3                         5%                   9%                   8%\nother   no           1                        57%                  72%                  68%\nother   no           2                        53%                  68%                  65%\nother   no           3                         4%                   8%                   7%",
+    "beliefs": "Creator version 1: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        96%                  94%                  93%\nown     yes          2                        91%                  88%                  87%\nown     yes          3                        96%                  94%                  94%\nown     no           1                        90%                  87%                  86%\nown     no           2                        82%                  76%                  76%\nown     no           3                        91%                  88%                  88%\nother   yes          1                        76%                  68%                  68%\nother   yes          2                        27%                  20%                  20%\nother   yes          3                        46%                  37%                  36%\nother   no           1                        61%                  52%                  51%\nother   no           2                        15%                  11%                  11%\nother   no           3                        29%                  22%                  22%",
     "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
   },
   {
@@ -47,55 +61,36 @@
     "creator_version_after": 2,
     "plan_mode": "model",
     "solved": {
-      "sports_fan": 5,
+      "sports_fan": 6,
       "entertainment_fan": 4,
-      "current_affairs_fan": 3
+      "current_affairs_fan": 8
     },
     "gave_up": {
-      "sports_fan": true,
+      "sports_fan": false,
       "entertainment_fan": true,
       "current_affairs_fan": false
     },
     "predicted_solved": {
-      "sports_fan": 5.5,
-      "entertainment_fan": 5.8,
-      "current_affairs_fan": 5.7
+      "sports_fan": 5.7,
+      "entertainment_fan": 5.6,
+      "current_affairs_fan": 5.4
     },
     "band_distance": 3,
     "dropped_answers": {},
     "clue_problems": {},
-    "diagnosis": "The clues were too vague for level 3 answers, leading to incorrect guesses like 'FIGHT' for 'ASHES'. Level 2 clues for proper nouns were effective, but level 1 clues for proper nouns (like 'AMBANI') were too easy, while level 2 clues for specific locations (like 'UJJAIN') were too difficult for those without the full article.",
+    "diagnosis": "The entertainment fan struggled because level 1 clues for proper nouns (2A) were too vague, and level 2 clues for common words (7A) were too easy. The current affairs fan solved everything because level 2 clues for proper nouns (2D) and common words (6D) were accessible via their full article access.",
     "changes": {
       "model": [
-        "A level-1 clue outside the persona's topic whose answer is a name: 89% to 47% chance of being solved.",
-        "A level-1 clue outside the persona's topic with a nine-letter answer: 78% to 75% chance of being solved.",
-        "A level-3 clue outside the persona's topic: 7% to 32% chance of being solved.",
-        "Out-of-topic body clues solved 9 of 22; in-topic body clues solved 8 of 11 so far."
+        "A level-1 clue outside the persona's topic with a nine-letter answer: 47% to 70% chance of being solved.",
+        "A level-1 clue outside the entertainment fan's topic: 52% to 44% chance of being solved.",
+        "A level-1 clue outside the persona's topic whose answer is a name: 73% to 60% chance of being solved.",
+        "Out-of-topic body clues solved 6 of 16; in-topic body clues solved 8 of 8 so far."
       ],
-      "playbook": [
-        {
-          "op": "add",
-          "rule_id": "r1",
-          "text": "Avoid overly metaphorical or abstract clues for level 3 common words to prevent incorrect guesses.",
-          "evidence": [
-            "1D"
-          ],
-          "old_text": null
-        },
-        {
-          "op": "add",
-          "rule_id": "r2",
-          "text": "For level 2 proper noun clues, ensure the identifying detail is prominent enough to be found in a headline.",
-          "evidence": [
-            "6A"
-          ],
-          "old_text": null
-        }
-      ],
+      "playbook": [],
       "playbook_refused": [],
-      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-1 clue (96%). Hardest kind: off-topic body-only word with a level-3 clue (32%). Biggest shifts: own-topic headline word with a level-3 clue, 21% to 83%; off-topic headline word with a level-3 clue, 7% to 66%."
+      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-3 clue (98%). Hardest kind: off-topic body-only word with a level-2 clue (34%). Biggest shifts: off-topic headline word with a level-2 clue, 22% to 64%; off-topic headline word with a level-3 clue, 40% to 70%."
     },
-    "beliefs": "Creator version 2: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        97%                  97%                  95%\nown     yes          2                        93%                  93%                  91%\nown     yes          3                        84%                  85%                  80%\nown     no           1                        93%                  94%                  91%\nown     no           2                        87%                  87%                  83%\nown     no           3                        73%                  74%                  67%\nother   yes          1                        94%                  95%                  93%\nother   yes          2                        84%                  85%                  79%\nother   yes          3                        68%                  69%                  62%\nother   no           1                        80%                  81%                  74%\nother   no           2                        54%                  56%                  47%\nother   no           3                        33%                  35%                  27%",
+    "beliefs": "Creator version 2: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        96%                  88%                  96%\nown     yes          2                        98%                  94%                  98%\nown     yes          3                        98%                  95%                  99%\nown     no           1                        92%                  80%                  93%\nown     no           2                        96%                  90%                  97%\nown     no           3                        97%                  92%                  98%\nother   yes          1                        90%                  75%                  91%\nother   yes          2                        72%                  46%                  75%\nother   yes          3                        77%                  53%                  80%\nother   no           1                        70%                  44%                  73%\nother   no           2                        40%                  18%                  44%\nother   no           3                        47%                  23%                  51%",
     "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
   },
   {
@@ -106,36 +101,49 @@
     "creator_version_after": 3,
     "plan_mode": "model",
     "solved": {
-      "sports_fan": 6,
-      "entertainment_fan": 7,
-      "current_affairs_fan": 6
+      "sports_fan": 2,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 2
     },
     "gave_up": {
-      "sports_fan": false,
-      "entertainment_fan": false,
-      "current_affairs_fan": false
+      "sports_fan": true,
+      "entertainment_fan": true,
+      "current_affairs_fan": true
     },
     "predicted_solved": {
-      "sports_fan": 5.5,
-      "entertainment_fan": 5.5,
-      "current_affairs_fan": 5.4
+      "sports_fan": 5.4,
+      "entertainment_fan": 5.0,
+      "current_affairs_fan": 5.5
     },
-    "band_distance": 1,
-    "dropped_answers": {},
+    "band_distance": 9,
+    "dropped_answers": {
+      "PATEL": "The clue describes Axar Patel himself, rather than his partner."
+    },
     "clue_problems": {},
-    "diagnosis": "The clues were generally well-balanced, but level 1 clues for proper nouns in article bodies (5D) were too difficult for readers who only saw headlines. Level 3 clues for proper nouns (1D, 3D) were appropriately challenging for those without the full article, though 3D was solved by non-specialists, suggesting it might be slightly too easy.",
+    "diagnosis": "The clues were too difficult for readers with full article access. Level 3 clues often relied on obscure biographical details or indirect descriptions that failed to trigger the answer, even when the topic was known. Level 2 clues for proper nouns were too vague, providing only job titles or ages which lack sufficient identifying power.",
     "changes": {
       "model": [
-        "A level-1 clue outside the persona's topic with every letter crossed: 93% to 78% chance of being solved.",
-        "A level-1 clue outside the persona's topic whose answer is a name: 47% to 57% chance of being solved.",
-        "A level-1 clue in the persona's topic: 93% to 94% chance of being solved.",
-        "Out-of-topic body clues solved 10 of 26; in-topic body clues solved 10 of 13 so far."
+        "A level-1 clue outside the persona's topic with a nine-letter answer: 70% to 16% chance of being solved.",
+        "A level-1 clue outside the persona's topic with every letter crossed: 47% to 31% chance of being solved.",
+        "A level-3 clue outside the persona's topic: 40% to 9% chance of being solved.",
+        "Out-of-topic body clues solved 8 of 31; in-topic body clues solved 12 of 14 so far."
       ],
-      "playbook": [],
+      "playbook": [
+        {
+          "op": "replace",
+          "rule_id": "r1",
+          "text": "When writing level 2 clues for proper nouns, include a unique identifier (like a specific role or achievement) to prevent ambiguity.",
+          "evidence": [
+            "1D",
+            "2D"
+          ],
+          "old_text": "When writing level 2 clues for proper nouns, ensure the descriptor is specific enough to avoid common misidentifications."
+        }
+      ],
       "playbook_refused": [],
-      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-1 clue (95%). Hardest kind: off-topic body-only word with a level-3 clue (25%). Biggest shifts: off-topic body-only word with a level-2 clue, 53% to 35%; off-topic headline word with a level-2 clue, 83% to 68%."
+      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-2 clue (94%). Hardest kind: off-topic body-only word with a level-3 clue (9%). Biggest shifts: off-topic body-only word with a level-3 clue, 40% to 9%; off-topic headline word with a level-3 clue, 70% to 39%."
     },
-    "beliefs": "Creator version 3: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        95%                  96%                  93%\nown     yes          2                        86%                  89%                  82%\nown     yes          3                        79%                  83%                  74%\nown     no           1                        94%                  95%                  92%\nown     no           2                        84%                  87%                  79%\nown     no           3                        76%                  81%                  71%\nother   yes          1                        89%                  91%                  86%\nother   yes          2                        69%                  74%                  62%\nother   yes          3                        58%                  64%                  51%\nother   no           1                        65%                  71%                  59%\nother   no           2                        34%                  41%                  29%\nother   no           3                        25%                  30%                  20%",
+    "beliefs": "Creator version 3: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        94%                  84%                  95%\nown     yes          2                        97%                  90%                  97%\nown     yes          3                        93%                  82%                  94%\nown     no           1                        84%                  63%                  85%\nown     no           2                        90%                  74%                  91%\nown     no           3                        82%                  59%                  83%\nother   yes          1                        81%                  58%                  83%\nother   yes          2                        63%                  36%                  66%\nother   yes          3                        46%                  22%                  49%\nother   no           1                        38%                  17%                  41%\nother   no           2                        20%                   7%                  22%\nother   no           3                        11%                   4%                  12%",
     "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
   },
   {
@@ -146,48 +154,48 @@
     "creator_version_after": 4,
     "plan_mode": "model",
     "solved": {
-      "sports_fan": 5,
+      "sports_fan": 3,
       "entertainment_fan": 5,
-      "current_affairs_fan": 5
+      "current_affairs_fan": 3
     },
     "gave_up": {
-      "sports_fan": false,
+      "sports_fan": true,
       "entertainment_fan": false,
       "current_affairs_fan": false
     },
     "predicted_solved": {
-      "sports_fan": 5.5,
-      "entertainment_fan": 5.3,
-      "current_affairs_fan": 5.3
+      "sports_fan": 5.4,
+      "entertainment_fan": 5.1,
+      "current_affairs_fan": 5.4
     },
-    "band_distance": 0,
+    "band_distance": 4,
     "dropped_answers": {},
     "clue_problems": {},
-    "diagnosis": "The clues were generally well-balanced, but level 3 clues for proper nouns (BAFNA, HARIS) were too difficult because they relied on specific details without enough context to narrow down the identity. Additionally, level 1 clues for proper nouns (KHAN) can lead to ambiguity if the clue is too generic, allowing wrong guesses.",
+    "diagnosis": "The level 1 clues for proper nouns were too specific to the article content (e.g., specific prize lists or political affiliations), making them impossible for readers who only saw the headlines. Conversely, level 3 clues for common words were too vague, failing to provide enough context for non-specialists.",
     "changes": {
       "model": [
-        "A level-1 clue in the persona's topic: 94% to 96% chance of being solved.",
-        "A level-3 clue outside the persona's topic: 25% to 20% chance of being solved.",
-        "A level-1 clue outside the persona's topic with the answer in a headline: 89% to 89% chance of being solved.",
-        "Out-of-topic body clues solved 10 of 33; in-topic body clues solved 12 of 15 so far."
+        "A level-3 clue outside the persona's topic: 9% to 11% chance of being solved.",
+        "A level-2 clue outside the persona's topic: 16% to 17% chance of being solved.",
+        "A level-1 clue in the persona's topic with the answer in a headline: 91% to 87% chance of being solved.",
+        "Out-of-topic body clues solved 8 of 35; in-topic body clues solved 14 of 16 so far."
       ],
       "playbook": [
         {
           "op": "replace",
-          "rule_id": "r2",
-          "text": "For level 2 or 3 proper noun clues, provide enough context to distinguish the subject from other potential candidates.",
+          "rule_id": "r1",
+          "text": "When writing level 1 clues for proper nouns, ensure the clue relies on information present in the headline to be solvable by all readers.",
           "evidence": [
-            "2A",
-            "4D",
-            "5A"
+            "3D",
+            "6D",
+            "7A"
           ],
-          "old_text": "For level 2 proper noun clues, ensure the identifying detail is prominent enough to be found in a headline."
+          "old_text": "When writing level 2 clues for proper nouns, include a unique identifier (like a specific role or achievement) to prevent ambiguity."
         }
       ],
       "playbook_refused": [],
-      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-1 clue (96%). Hardest kind: off-topic body-only word with a level-3 clue (20%). Biggest shifts: own-topic body-only word with a level-2 clue, 83% to 89%; own-topic body-only word with a level-3 clue, 76% to 81%."
+      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-2 clue (95%). Hardest kind: off-topic body-only word with a level-3 clue (11%). Biggest shifts: off-topic headline word with a level-1 clue, 74% to 59%; own-topic body-only word with a level-3 clue, 75% to 84%."
     },
-    "beliefs": "Creator version 4: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        96%                  97%                  95%\nown     yes          2                        90%                  93%                  87%\nown     yes          3                        82%                  87%                  78%\nown     no           1                        96%                  97%                  95%\nown     no           2                        89%                  92%                  87%\nown     no           3                        81%                  86%                  77%\nother   yes          1                        89%                  92%                  86%\nother   yes          2                        68%                  76%                  63%\nother   yes          3                        52%                  61%                  46%\nother   no           1                        64%                  73%                  58%\nother   no           2                        32%                  41%                  27%\nother   no           3                        19%                  26%                  16%",
+    "beliefs": "Creator version 4: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        90%                  80%                  91%\nown     yes          2                        96%                  92%                  96%\nown     yes          3                        93%                  87%                  94%\nown     no           1                        81%                  66%                  83%\nown     no           2                        92%                  85%                  93%\nown     no           3                        88%                  77%                  89%\nother   yes          1                        65%                  46%                  67%\nother   yes          2                        55%                  36%                  58%\nother   yes          3                        42%                  25%                  45%\nother   no           1                        27%                  14%                  29%\nother   no           2                        20%                  10%                  22%\nother   no           3                        13%                   6%                  14%",
     "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
   },
   {
@@ -199,8 +207,8 @@
     "plan_mode": "model",
     "solved": {
       "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 7
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
     },
     "gave_up": {
       "sports_fan": false,
@@ -208,37 +216,36 @@
       "current_affairs_fan": false
     },
     "predicted_solved": {
-      "sports_fan": 5.4,
-      "entertainment_fan": 5.8,
-      "current_affairs_fan": 5.5
+      "sports_fan": 5.6,
+      "entertainment_fan": 4.8,
+      "current_affairs_fan": 5.1
     },
-    "band_distance": 1,
+    "band_distance": 0,
     "dropped_answers": {},
     "clue_problems": {},
-    "diagnosis": "The clues were generally well-balanced, but level 3 clues for proper nouns (6D) were too obscure, even for readers with the full article, as they lacked a defining characteristic or category. Level 1 clues for proper nouns (1A) occasionally led to incorrect guesses because the context was too broad.",
+    "diagnosis": "The clues were generally well-balanced, but level 1 clues for proper nouns occasionally allowed for incorrect guesses (7A) because the clue provided a description that could apply to multiple famous figures. Level 2 clues for non-specialists (2D) were too difficult because they relied on specific details not present in headlines.",
     "changes": {
       "model": [
-        "A level-1 clue outside the persona's topic with every letter crossed: 76% to 89% chance of being solved.",
-        "A level-1 clue outside the persona's topic with a nine-letter answer: 64% to 77% chance of being solved.",
-        "A level-1 clue outside the persona's topic: 65% to 64% chance of being solved.",
-        "Out-of-topic body clues solved 13 of 39; in-topic body clues solved 12 of 15 so far."
+        "A level-1 clue outside the persona's topic with every letter crossed: 20% to 27% chance of being solved.",
+        "A level-1 clue outside the persona's topic with a nine-letter answer: 11% to 7% chance of being solved.",
+        "A level-2 clue in the persona's topic: 90% to 92% chance of being solved.",
+        "Out-of-topic body clues solved 12 of 43; in-topic body clues solved 18 of 20 so far."
       ],
       "playbook": [
         {
-          "op": "replace",
+          "op": "add",
           "rule_id": "r2",
-          "text": "For level 2 or 3 proper noun clues, provide enough context to distinguish the subject from other potential candidates, including their profession or nationality.",
+          "text": "For level 1 clues involving proper nouns, ensure the description is specific enough to exclude other famous figures with the same role or title.",
           "evidence": [
-            "1A",
-            "6D"
+            "7A"
           ],
-          "old_text": "For level 2 or 3 proper noun clues, provide enough context to distinguish the subject from other potential candidates."
+          "old_text": null
         }
       ],
       "playbook_refused": [],
-      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-1 clue (97%). Hardest kind: off-topic body-only word with a level-3 clue (28%). Biggest shifts: off-topic body-only word with a level-3 clue, 20% to 28%; off-topic headline word with a level-2 clue, 69% to 63%."
+      "next_plan": "The planner will pick words and clue levels from these new chances. Easiest kind: own-topic headline word with a level-2 clue (96%). Hardest kind: off-topic body-only word with a level-3 clue (9%). Biggest shifts: off-topic headline word with a level-2 clue, 50% to 58%; off-topic headline word with a level-1 clue, 59% to 65%."
     },
-    "beliefs": "Creator version 5: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        97%                  97%                  97%\nown     yes          2                        88%                  89%                  86%\nown     yes          3                        85%                  86%                  83%\nown     no           1                        97%                  97%                  96%\nown     no           2                        86%                  87%                  85%\nown     no           3                        83%                  84%                  81%\nother   yes          1                        86%                  87%                  85%\nother   yes          2                        63%                  65%                  61%\nother   yes          3                        57%                  59%                  54%\nother   no           1                        64%                  66%                  61%\nother   no           2                        33%                  35%                  31%\nother   no           3                        28%                  30%                  26%",
+    "beliefs": "Creator version 5: chance of solving a typical six-letter word\ntopic   in headline  level             sports_fan    entertainment_fan  current_affairs_fan\nown     yes          1                        87%                  80%                  88%\nown     yes          2                        97%                  95%                  97%\nown     yes          3                        94%                  91%                  95%\nown     no           1                        76%                  63%                  77%\nown     no           2                        94%                  89%                  94%\nown     no           3                        88%                  81%                  89%\nother   yes          1                        69%                  56%                  71%\nother   yes          2                        62%                  48%                  64%\nother   yes          3                        46%                  32%                  48%\nother   no           1                        23%                  14%                  24%\nother   no           2                        18%                  11%                  19%\nother   no           3                        10%                   6%                  11%",
     "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
   }
 ]

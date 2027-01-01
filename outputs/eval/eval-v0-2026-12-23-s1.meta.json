@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##N###H##",
+        "GOVINDA##",
+        "##I###S##",
+        "##DHONI#D",
+        "##I###N#R",
+        "#MANDHANA",
+        "#O######V",
+        "#D##JOSHI",
+        "#I######D"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "NVIDIA",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "HASINA",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "3A",
+          "answer": "GOVINDA",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "4A",
+          "answer": "DHONI",
+          "direction": "across",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "5D",
+          "answer": "DRAVID",
+          "direction": "down",
+          "row": 4,
+          "col": 9
+        },
+        {
+          "id": "6A",
+          "answer": "MANDHANA",
+          "direction": "across",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "id": "7A",
+          "answer": "JOSHI",
+          "direction": "across",
+          "row": 8,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "NVIDIA": 3,
+        "HASINA": 3,
+        "GOVINDA": 2,
+        "DHONI": 2,
+        "DRAVID": 2,
+        "MANDHANA": 4,
+        "MODI": 1,
+        "JOSHI": 1
+      },
+      "score": 1.473684
+    },
+    "levels": {
+      "NVIDIA": 2,
+      "HASINA": 3,
+      "GOVINDA": 1,
+      "DHONI": 2,
+      "DRAVID": 3,
+      "MANDHANA": 1,
+      "MODI": 2,
+      "JOSHI": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "NVIDIA",
+        "article_id": "dc45ffbb13cb",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "HASINA",
+        "article_id": "3cdb016f781b",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "GOVINDA",
+        "article_id": "35d4371c4af0",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "4A",
+        "answer": "DHONI",
+        "article_id": "b6c75c395013",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5D",
+        "answer": "DRAVID",
+        "article_id": "acd792c5a04c",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "6A",
+        "answer": "MANDHANA",
+        "article_id": "5ad7e649a3b4",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "MODI",
+        "article_id": "7fb7df37c8ac",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "JOSHI",
+        "article_id": "472c2c0f8b2f",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.1957245414529076,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

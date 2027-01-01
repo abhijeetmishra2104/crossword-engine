@@ -2,22 +2,92 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-26",
   "grid": [
-    "#########",
-    "#########",
-    "######G##",
-    "##ARORA#G",
-    "##A###U#L",
-    "BJP###B#A",
-    "#O#ARBAAZ",
-    "#G######E",
-    "JINNAH##R"
+    "SHERWANI#",
+    "H##A#####",
+    "AVENGERS#",
+    "R##A###I#",
+    "M###G##N#",
+    "ARBAAZ#D#",
+    "####U##H#",
+    "####B##U#",
+    "#ARYAN###"
   ],
   "words": [
     {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SHERWANI",
+      "clue": "Clothing that required some insistence to be worn",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neha Dhupia recalls people evaluating pregnancy timeline after wedding to Angad Bedi",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/neha-dhupia-recalls-people-evaluating-pregnancy-timeline-wedding-angad-bedi-11021636/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
       "id": "1D",
       "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SHARMA",
+      "clue": "Senior Consultant at Aakash Healthcare",
+      "topic": "other",
+      "source": {
+        "title": "60 seconds, one simple move: This post-meal activity may keep blood sugar in check",
+        "url": "https://indianexpress.com/article/lifestyle/health/60-seconds-one-simple-move-this-post-meal-activity-may-keep-blood-sugar-in-check-11008577/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "RANA",
+      "clue": "Thirty-two-year-old brought in by the team",
+      "topic": "sports",
+      "source": {
+        "title": "‘They have gone back to the older philosophy’: Aakash Chopra on CSK",
+        "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-nitish-rana-csk-ipl-2027-auction-11021711/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
       "row": 3,
-      "col": 7,
+      "col": 1,
+      "answer": "AVENGERS",
+      "clue": "Marvel property facing dismal reviews globally despite Indian success",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collections-day-9-51-percent-increase-earns-rs-535-crore-11021457/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "SINDHU",
+      "clue": "Ace shuttler who plans meals around training schedules",
+      "topic": "other",
+      "source": {
+        "title": "PV Sindhu shares her meal routine: ‘It depends on how many carbs’",
+        "url": "https://indianexpress.com/article/lifestyle/health/pv-sindhu-shares-her-meal-routine-it-depends-on-how-many-carbs-10985083/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
       "answer": "GAUBA",
       "clue": "Leader of the group proposing narrower patent opposition windows",
       "topic": "current_affairs",
@@ -28,82 +98,12 @@
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
-      "row": 4,
-      "col": 3,
-      "answer": "ARORA",
-      "clue": "Actress who lost 14 kg in a year",
-      "topic": "entertainment",
-      "source": {
-        "title": "Amrita Arora on losing 14 kg in a year, recalls husband’s words: ‘This is not the person I know’",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/amrita-arora-on-losing-14-kg-in-a-year-recalls-husbands-words-11021688/",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 4,
-      "col": 3,
-      "answer": "AAP",
-      "clue": "Political party that dropped from 14 seats to just two",
-      "topic": "current_affairs",
-      "source": {
-        "title": "From 14 seats to just 2: What went wrong for AAP in Chandigarh civic polls?",
-        "url": "https://indianexpress.com/article/political-pulse/aap-chandigarh-civic-poll-results-2026-evm-punjab-strategy-11021745/",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 4,
-      "col": 9,
-      "answer": "GLAZER",
-      "clue": "Majority shareholders facing a sea of green and gold",
-      "topic": "sports",
-      "source": {
-        "title": "Why Manchester United fans want to turn Old Trafford into sea of green and gold on Sunday",
-        "url": "https://indianexpress.com/article/sports/football/manchester-united-fan-protests-old-trafford-green-and-gold-glazers-premier-league-relegation-11021851/",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "4A",
+      "id": "6A",
       "direction": "across",
       "row": 6,
       "col": 1,
-      "answer": "BJP",
-      "clue": "Political force that retained its standing in Chandigarh's 2026 civic polls",
-      "topic": "current_affairs",
-      "source": {
-        "title": "How BJP kept its edge in Chandigarh’s 2026 civic polls: Know the 5 reasons",
-        "url": "https://indianexpress.com/article/political-pulse/chandigarh-municipal-corporation-2026-bjp-five-factors-aap-congress-11021861/",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 6,
-      "col": 2,
-      "answer": "JOGI",
-      "clue": "Title track for the film Dhurandhar",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘Ranveer Singh suggested Hanumankind for Dhurandhar,’ reveals Shashwat Sachdev",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-singh-suggested-hanumankind-for-dhurandhar-reveals-shashwat-sachdev-11021765/",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 4,
       "answer": "ARBAAZ",
-      "clue": "Actor who declined a role in Khiladi",
+      "clue": "He played an obsessive husband in his first film",
       "topic": "entertainment",
       "source": {
         "title": "Arbaaz Khan says he turned down Akshay Kumar’s role in Khiladi, signed Daraar ‘on the road’",
@@ -115,13 +115,13 @@
       "id": "7A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "JINNAH",
-      "clue": "Founder of Pakistan celebrated on his 150th birth anniversary",
-      "topic": "current_affairs",
+      "col": 2,
+      "answer": "ARYAN",
+      "clue": "He suggested burning a photograph to avoid a role",
+      "topic": "entertainment",
       "source": {
-        "title": "Jinnah at 150: Four questions about the man who founded Pakistan",
-        "url": "https://indianexpress.com/article/explained/explained-history/jinnah-150-birth-anniversary-pakistan-founder-facts-myths-11021863/",
+        "title": "Aryan Khan was reluctant to act in King, came up with idea of burning Shah Rukh Khan’s photo",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/how-aryan-khan-planned-cameo-in-shah-rukh-khan-king-11021922/",
         "published_date": "2026-12-26"
       }
     }
@@ -131,59 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "ARORA"
-        },
-        {
           "word": "2D",
-          "guess": "AAP"
-        },
-        {
-          "word": "3D",
-          "guess": "GLAZER"
-        },
-        {
-          "word": "4A",
-          "guess": "BJP"
-        },
-        {
-          "word": "6A",
-          "guess": "ARBAAZ"
+          "guess": "RANA"
         },
         {
           "word": "7A",
-          "guess": "JINNAH"
+          "guess": "ARYAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "3A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 2
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "ARORA"
-        },
-        {
-          "word": "2D",
-          "guess": "AAP"
-        },
-        {
-          "word": "4A",
-          "guess": "BJP"
-        },
-        {
-          "word": "5D",
-          "guess": "JOGI"
+          "word": "3A",
+          "guess": "DOOMSDAY"
         },
         {
           "word": "6A",
@@ -191,58 +167,66 @@
         },
         {
           "word": "7A",
-          "guess": "JINNAH"
+          "guess": "ARYAN"
         },
         {
-          "word": "3D",
-          "guess": "GLAZER"
+          "word": "1A",
+          "guess": ""
         },
         {
           "word": "1D",
           "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 7
+      "gave_up": true,
+      "words_solved": 2
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
+          "word": "5D",
           "guess": "GAUBA"
         },
         {
-          "word": "2A",
-          "guess": "ARORA"
+          "word": "7A",
+          "guess": "ARYAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
         },
         {
           "word": "2D",
-          "guess": "AAP"
+          "guess": ""
         },
         {
-          "word": "4A",
-          "guess": "BJP"
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
         },
         {
           "word": "6A",
-          "guess": "ARBAAZ"
-        },
-        {
-          "word": "7A",
-          "guess": "JINNAH"
-        },
-        {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "5D",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 2
     }
   ]
 }

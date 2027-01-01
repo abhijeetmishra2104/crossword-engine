@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v4-2026-12-21-s1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#KING####",
+    "S#S######",
+    "T#R#C####",
+    "ARORA####",
+    "N###P##K#",
+    "T##DSA#O#",
+    "O###U##H#",
+    "N###L##L#",
+    "##PREETI#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan's upcoming film",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film earns Rs 28 cr, but still trails Jawan and Pathaan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-earns-rs-28-cr-but-still-trails-jawan-and-pathaan-11015197/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ISRO",
+      "clue": "Agency that successfully tested Gaganyaan's splashdown systems",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "STANTON",
+      "clue": "Londoner who recited the poem Invictus",
+      "topic": "entertainment",
+      "source": {
+        "title": "40,000 children, a self-written poem: How Harry Potter series found the Chosen One",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/how-hbo-harry-potter-series-found-its-wizard-dominic-mclaughlin-11015196/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "CAPSULE",
+      "clue": "Temperature-controlled housing for astronauts during flight",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ARORA",
+      "clue": "Stand-up performer who walked onto a Bengaluru stage",
+      "topic": "entertainment",
+      "source": {
+        "title": "Comedian Pravit Arora apologises for disrupting Bharatanatyam performance in Bengaluru",
+        "url": "https://indianexpress.com/article/entertainment/entertainment-others/pravit-arora-apologises-for-disrupting-bharatanatyam-performance-in-bengaluru-11015194/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "KOHLI",
+      "clue": "Cricket star targeted by a Pak-American PSL owner",
+      "topic": "sports",
+      "source": {
+        "title": "The Pak-American PSL owner offering Virat Kohli USD 50 million, outsmarted by KKR",
+        "url": "https://indianexpress.com/article/sports/cricket/pakistan-super-league-psl-virat-kohli-fawad-sarwar-india-pakistan-hyderabad-kingsmen-11014848/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "DSA",
+      "clue": "Winner of the twentieth season of Bigg Boss",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 records 1,225 crore votes, but questions over voting transparency remain",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-records-1225-crore-votes-but-questions-over-voting-transparency-remain-11014763/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "PREETI",
+      "clue": "Boxer who lost the 54kg final on Sunday",
+      "topic": "sports",
+      "source": {
+        "title": "CWG champ Preeti alleges Boxing Nationals loss to Nikhat Zareen was ‘pre-decided’",
+        "url": "https://indianexpress.com/article/sports/preeti-pawar-alleges-judges-bias-nikhat-zareen-boxing-nationals-final-pre-decided-11014536/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "5A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "4D",
+          "guess": "CAPSULE"
+        },
+        {
+          "word": "8A",
+          "guess": "PREETI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "3D",
+          "guess": "STANTON"
+        },
+        {
+          "word": "5A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "4D",
+          "guess": "CAPSULE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ISRO"
+        },
+        {
+          "word": "4D",
+          "guess": "CAPSULE"
+        },
+        {
+          "word": "5A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "DSA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v2-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "S#KOHLI##",
+    "T###E###M",
+    "OUTAGE##A",
+    "M###D###N",
+    "A##SEBI#D",
+    "C####O##H",
+    "H####U##A",
+    "###MITHUN",
+    "########A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "STOMACH",
+      "clue": "Area that must be washed out to allow discharge",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dipika Kakar hospitalised due to severe infection, Shoaib Ibrahim says, ‘Have to be more careful’",
+        "url": "https://indianexpress.com/article/entertainment/television/dipika-kakar-hospitalisation-health-update-sever-infection-shoaib-ibrahim-11016023/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "KOHLI",
+      "clue": "Batter heading to Alibaug for a getaway with his wife",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anushka Sharma twins with Virat Kohli as they head to Alibaug for a getaway, shares adorable selfie",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anushka-sharma-twins-with-virat-kohli-as-they-head-to-alibaug-for-a-getaway-11016758/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "HEGDE",
+      "clue": "Party representative who claimed workers would occupy the front row",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Goons have won’: Kunal Kamra pulls out of Mumbai shows after Shiv Sena threat",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kunal-kamra-cancels-mumbai-shows-of-his-comedy-special-standing-up-11017025/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MANDHANA",
+      "clue": "Indian batter with the joint-most hundreds in Women's ODIs",
+      "topic": "sports",
+      "source": {
+        "title": "Smriti Mandhana becomes player with joint-most hundreds in WODIs",
+        "url": "https://indianexpress.com/article/sports/cricket/smriti-mandhana-joint-most-hundreds-wodis-record-meg-lanning-11016924/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "OUTAGE",
+      "clue": "Technical failure that began around 5:30 am local time",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft Xbox services down, users report sign-in issues across platforms",
+        "url": "https://indianexpress.com/article/world/microsoft-confirms-widespread-xbox-live-outage-sign-in-issue-consoles-pc-cloud-gaming-11016736/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "SEBI",
+      "clue": "Capital markets regulator that scrapped certain foreign investor disclosures",
+      "topic": "current_affairs",
+      "source": {
+        "title": "With eye on foreign money, Sebi scraps additional disclosures of 2023",
+        "url": "https://indianexpress.com/article/business/sebi-scraps-additional-disclosure-framework-for-foreign-portfolio-investors-to-ease-market-access-11016827/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "BOUT",
+      "clue": "One specific contest Nishu is excited to face Antim in",
+      "topic": "sports",
+      "source": {
+        "title": "Nishu dominates 53kg class at wrestling National Championships, now eyes Olympic qualification",
+        "url": "https://indianexpress.com/article/sports/nishu-dominates-53kg-wrestling-nationals-olympic-qualification-11015570/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "MITHUN",
+      "clue": "He addressed the controversy surrounding his recent trips to the cinema",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mithun Chakraborty reveals what he told Shah Rukh Khan amid King screening row: ‘Leave it to me’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mithun-chakraborty-reveals-what-he-told-shah-rukh-khan-amid-king-screening-row-leave-it-to-me-11016155/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "4D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "7D",
+          "guess": "BOUT"
+        },
+        {
+          "word": "5A",
+          "guess": "GLITCH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "STOMACH"
+        },
+        {
+          "word": "2A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "3D",
+          "guess": "HEGDE"
+        },
+        {
+          "word": "2A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "8A",
+          "guess": "MITHUN"
+        },
+        {
+          "word": "5A",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "4D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "5A",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "6A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

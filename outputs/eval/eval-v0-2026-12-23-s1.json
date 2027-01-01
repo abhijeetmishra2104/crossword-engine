@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "##N###H##",
+    "GOVINDA##",
+    "##I###S##",
+    "##DHONI#D",
+    "##I###N#R",
+    "#MANDHANA",
+    "#O######V",
+    "#D##JOSHI",
+    "#I######D"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "NVIDIA",
+      "clue": "One of the world's top four companies by market capitalisation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia H-1B filings reveal software engineer salaries of up to Rs 3.9 crore: Report",
+        "url": "https://indianexpress.com/article/world/us-news/nvidia-h1b-filings-software-engineer-salaries-11018441/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "HASINA",
+      "clue": "She must obtain travel documents from the country she left",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina’s Bangladesh return: India says she must obtain travel documents from Dhaka",
+        "url": "https://indianexpress.com/article/world/sheikh-hasina-return-bangladesh-mea-travel-documents-140-awami-league-leaders-flights-dhaka-11018259/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "GOVINDA",
+      "clue": "Bollywood star confirmed as the first contestant",
+      "topic": "entertainment",
+      "source": {
+        "title": "Govinda confirmed as Alliance 2’s first contestant, wife Sunita Ahuja or co-star Komal Rani may join him",
+        "url": "https://indianexpress.com/article/entertainment/web-series/govinda-confirmed-as-alliance-2s-first-contestant-wife-sunita-ahuja-or-co-star-komal-rani-may-join-him-11017915/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "DHONI",
+      "clue": "Cricketer who views gaming as a skill-oriented sport",
+      "topic": "sports",
+      "source": {
+        "title": "Why MS Dhoni backs India’s esports potential on the global stage",
+        "url": "https://indianexpress.com/article/sports/ms-dhoni-backs-indian-esports-potential-global-stage-11018397/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DRAVID",
+      "clue": "He shared an informal set with a famous superstar",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Rahul Dravid held his own kit bag, Virat Kohli comes with massive entourage’: Anuja Chauhan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/rahul-dravid-held-his-kit-bag-virat-kohli-surrounded-by-entourage-anuja-chauhan-11018478/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "MANDHANA",
+      "clue": "Indian batter appointed as full-time captain in October",
+      "topic": "sports",
+      "source": {
+        "title": "How captaincy has sharpened Mandhana’s batting rather than burdened it",
+        "url": "https://indianexpress.com/article/sports/cricket/smriti-mandhana-captaincy-sharpened-batting-odi-hundreds-record-11018557/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "MODI",
+      "clue": "Leader of the BJP-led NDA in the state Assembly elections",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Farmers will benefit from trade deals’: PM Modi kicks off west UP campaign",
+        "url": "https://indianexpress.com/article/political-pulse/pm-narendra-modi-launches-nda-campaign-western-up-hapur-charan-singh-statue-kisan-rally-farmers-11018568/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "JOSHI",
+      "clue": "Union Education Minister who spoke about school textbooks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Under Congress rule, only a select few featured in school textbooks: Education Minister",
+        "url": "https://indianexpress.com/article/india/congress-era-textbooks-unsung-heroes-pralhad-joshi-11018650/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "3A",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "1D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "4A",
+          "guess": "DHONI"
+        },
+        {
+          "word": "6A",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "3A",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "4A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5D",
+          "guess": "DRAVID"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "3A",
+          "guess": "GOVINDA"
+        },
+        {
+          "word": "4A",
+          "guess": "DHONI"
+        },
+        {
+          "word": "7A",
+          "guess": "JOSHI"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

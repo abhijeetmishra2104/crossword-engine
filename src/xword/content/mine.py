@@ -5,7 +5,7 @@ from collections import Counter
 from collections.abc import Sequence
 
 from xword.content.prompts import MAX_ANSWERS, MINE_SCHEMA, mine_messages
-from xword.content.text import flat, fold, has_word, stop_words
+from xword.content.text import flat, fold, has_word, illness_words, is_initials, stop_words
 from xword.llm import LLM, LLMError
 from xword.personas import PERSONAS
 from xword.types import Article, Candidate, NewsDay
@@ -33,13 +33,17 @@ def ask_all(llm: LLM, batch: list[list[dict]], schema: dict, max_tokens: int) ->
     return replies
 
 
-def _problem(answer: str, evidence: str, article: Article) -> str | None:
+def _problem(answer: str, evidence: str, article: Article, headlines: str) -> str | None:
     if not re.fullmatch(r"[A-Z]{3,9}", answer):
         return "not one word of 3 to 9 letters"
     if answer.lower() in stop_words():
         return "on the stop-list"
+    if answer.lower() in illness_words():
+        return "an illness or suffering"
     if not has_word(f"{article.title}\n{article.text}", answer):
         return "answer not in the article"
+    if is_initials(f"{article.title}\n{article.text}", answer) and not has_word(headlines, answer):
+        return "initials that no headline uses"
     if len(evidence.split()) < MIN_EVIDENCE_WORDS or flat(evidence) not in flat(article.text):
         return "evidence not in the article"
     if not has_word(evidence, answer):
@@ -58,7 +62,7 @@ def _candidates(
         tally["proposed"] += 1
         answer = fold(item["answer"].strip()).upper()
         evidence = " ".join(item["evidence"].split())
-        if problem := _problem(answer, evidence, article):
+        if problem := _problem(answer, evidence, article, headlines):
             tally[problem] += 1
             continue
         found.append(Candidate(

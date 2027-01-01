@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v1-2026-12-21-s1",
+  "news_date": "2026-12-21",
+  "creator_version": 1,
+  "plan": {
+    "layout": {
+      "grid": [
+        "RAVINDRA#",
+        "###Y#S###",
+        "#A#E#A#P#",
+        "ARORA##U#",
+        "#I#####J#",
+        "#S#####A#",
+        "CHEMISTRY",
+        "#F#####A#",
+        "CAPSULE##"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "RAVINDRA",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "IYER",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "4D",
+          "answer": "ARISHFA",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "5D",
+          "answer": "PUJARA",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "6A",
+          "answer": "ARORA",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "CHEMISTRY",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "CAPSULE",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "RAVINDRA": 2,
+        "IYER": 2,
+        "DSA": 1,
+        "ARISHFA": 3,
+        "PUJARA": 1,
+        "ARORA": 2,
+        "CHEMISTRY": 2,
+        "CAPSULE": 1
+      },
+      "score": 1.333333
+    },
+    "levels": {
+      "RAVINDRA": 2,
+      "IYER": 1,
+      "DSA": 1,
+      "ARISHFA": 1,
+      "PUJARA": 1,
+      "ARORA": 1,
+      "CHEMISTRY": 2,
+      "CAPSULE": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "RAVINDRA",
+        "article_id": "565e063d147e",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "IYER",
+        "article_id": "0f1b3a68a236",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "DSA",
+        "article_id": "badc50eea4b7",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4D",
+        "answer": "ARISHFA",
+        "article_id": "04852ddc451b",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "5D",
+        "answer": "PUJARA",
+        "article_id": "6beb49846fcf",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "6A",
+        "answer": "ARORA",
+        "article_id": "f40979c5ceb0",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "CHEMISTRY",
+        "article_id": "300524648ce8",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.2222222222222222
+      },
+      {
+        "word_id": "8A",
+        "answer": "CAPSULE",
+        "article_id": "a84354ae7e1b",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.787243209971043,
+      "entertainment_fan": 5.613249240518361,
+      "current_affairs_fan": 5.221357898691291
+    },
+    "band_prob": {
+      "sports_fan": 0.7822746690202664,
+      "entertainment_fan": 0.7610808912380694,
+      "current_affairs_fan": 0.6845850296661831
+    },
+    "objective": -0.7736751497475582,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

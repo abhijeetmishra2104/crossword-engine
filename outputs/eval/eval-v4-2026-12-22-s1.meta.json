@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v4-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "creator_version": 4,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "###N#####",
+        "##HEGDE##",
+        "#B#T#S##T",
+        "#R#F#AXAR",
+        "#O#L####U",
+        "MODI####M",
+        "#K#XBOX#P",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "NETFLIX",
+          "direction": "down",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "2A",
+          "answer": "HEGDE",
+          "direction": "across",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "3D",
+          "answer": "DSA",
+          "direction": "down",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "4D",
+          "answer": "BROOK",
+          "direction": "down",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "5D",
+          "answer": "TRUMP",
+          "direction": "down",
+          "row": 4,
+          "col": 9
+        },
+        {
+          "id": "6A",
+          "answer": "AXAR",
+          "direction": "across",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "id": "7A",
+          "answer": "MODI",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "XBOX",
+          "direction": "across",
+          "row": 8,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "NETFLIX": 3,
+        "HEGDE": 2,
+        "DSA": 2,
+        "BROOK": 1,
+        "TRUMP": 1,
+        "AXAR": 2,
+        "MODI": 2,
+        "XBOX": 1
+      },
+      "score": 1.355556
+    },
+    "levels": {
+      "NETFLIX": 2,
+      "HEGDE": 2,
+      "DSA": 1,
+      "BROOK": 1,
+      "TRUMP": 1,
+      "AXAR": 1,
+      "MODI": 1,
+      "XBOX": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "NETFLIX",
+        "article_id": "ba7c39e49f5b",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "2A",
+        "answer": "HEGDE",
+        "article_id": "a048b2e6ee4b",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "3D",
+        "answer": "DSA",
+        "article_id": "a25c4a0d4eb2",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "4D",
+        "answer": "BROOK",
+        "article_id": "0635011efa62",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "5D",
+        "answer": "TRUMP",
+        "article_id": "d6c140290520",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "6A",
+        "answer": "AXAR",
+        "article_id": "e411e19ba6bc",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "MODI",
+        "article_id": "c8fcc172dbbc",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "XBOX",
+        "article_id": "3f502448682b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.177948386883246,
+      "entertainment_fan": 5.008646216682475,
+      "current_affairs_fan": 5.100358770066684
+    },
+    "band_prob": {
+      "sports_fan": 0.6693318785099789,
+      "entertainment_fan": 0.5375172168785689,
+      "current_affairs_fan": 0.6378281386519766
+    },
+    "objective": -1.3490744657691858,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

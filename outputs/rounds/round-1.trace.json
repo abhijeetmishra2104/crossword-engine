@@ -3,138 +3,67 @@
     "persona": "sports_fan",
     "steps": [
       {
-        "word": "3D",
-        "guess": "GOVINDA",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "_______",
-        "attempt_no": 1
-      },
-      {
-        "word": "4A",
-        "guess": "KOLI",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "___I",
-        "attempt_no": 1
-      },
-      {
-        "word": "5A",
-        "guess": "RDI",
+        "word": "1D",
+        "guess": "KING",
         "correct": false,
         "confidence": 100.0,
-        "pattern": "___",
-        "attempt_no": 1
-      },
-      {
-        "word": "7A",
-        "guess": "JAISWAL",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "_____A_",
-        "attempt_no": 1
-      },
-      {
-        "word": "1D",
-        "guess": "CLICKBAIT",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "____K__I_",
-        "attempt_no": 1
-      },
-      {
-        "word": "5D",
-        "guess": "TAJ",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "__J",
+        "pattern": "____",
         "attempt_no": 1
       },
       {
         "word": "2D",
-        "guess": "",
-        "correct": false,
-        "confidence": 0.0,
+        "guess": "KAPOOR",
+        "correct": true,
+        "confidence": 100.0,
         "pattern": "______",
         "attempt_no": 1
       },
       {
-        "word": "6A",
-        "guess": "",
-        "correct": false,
-        "confidence": 0.0,
-        "pattern": "N___",
-        "attempt_no": 1
-      }
-    ],
-    "llm_calls": 16,
-    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
-  },
-  {
-    "persona": "entertainment_fan",
-    "steps": [
-      {
-        "word": "4A",
-        "guess": "KOLI",
+        "word": "2A",
+        "guess": "KISHAN",
         "correct": true,
         "confidence": 100.0,
-        "pattern": "____",
-        "attempt_no": 1
-      },
-      {
-        "word": "5A",
-        "guess": "RDI",
-        "correct": false,
-        "confidence": 100.0,
-        "pattern": "___",
-        "attempt_no": 1
-      },
-      {
-        "word": "5D",
-        "guess": "TAJ",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "___",
-        "attempt_no": 1
-      },
-      {
-        "word": "6A",
-        "guess": "NOON",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "____",
+        "pattern": "K_____",
         "attempt_no": 1
       },
       {
         "word": "3D",
+        "guess": "NEELAM",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "N_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "MNRE",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___E",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
         "guess": "GOVINDA",
         "correct": true,
         "confidence": 100.0,
-        "pattern": "___IN__",
+        "pattern": "_O____A",
         "attempt_no": 1
       },
       {
         "word": "7A",
-        "guess": "JAISWAL",
+        "guess": "GANDHI",
         "correct": true,
         "confidence": 100.0,
-        "pattern": "J____A_",
+        "pattern": "______",
         "attempt_no": 1
       },
       {
-        "word": "1D",
-        "guess": "CLICKBAIT",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "____K__I_",
-        "attempt_no": 1
-      },
-      {
-        "word": "2D",
+        "word": "6D",
         "guess": "",
         "correct": false,
         "confidence": 0.0,
-        "pattern": "_____N",
+        "pattern": "N__N",
         "attempt_no": 1
       }
     ],
@@ -142,70 +71,141 @@
     "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
   },
   {
-    "persona": "current_affairs_fan",
+    "persona": "entertainment_fan",
     "steps": [
       {
         "word": "1D",
-        "guess": "CLICKBAIT",
+        "guess": "KHAN",
         "correct": true,
         "confidence": 100.0,
-        "pattern": "_________",
-        "attempt_no": 1
-      },
-      {
-        "word": "3D",
-        "guess": "GOVINDA",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "_______",
-        "attempt_no": 1
-      },
-      {
-        "word": "4A",
-        "guess": "KOLI",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "K__I",
-        "attempt_no": 1
-      },
-      {
-        "word": "5A",
-        "guess": "TDB",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "__B",
-        "attempt_no": 1
-      },
-      {
-        "word": "7A",
-        "guess": "JAISWAL",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "__I__A_",
-        "attempt_no": 1
-      },
-      {
-        "word": "5D",
-        "guess": "TAJ",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "T_J",
+        "pattern": "____",
         "attempt_no": 1
       },
       {
         "word": "2D",
-        "guess": "",
-        "correct": false,
-        "confidence": 0.0,
+        "guess": "KAPOOR",
+        "correct": true,
+        "confidence": 100.0,
         "pattern": "______",
         "attempt_no": 1
       },
       {
-        "word": "6A",
+        "word": "4A",
+        "guess": "MNRE",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_N__",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "GOVINDA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_O_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "NOON",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "N___",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "GANDHI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__N___",
+        "attempt_no": 1
+      },
+      {
+        "word": "2A",
         "guess": "",
         "correct": false,
         "confidence": 0.0,
-        "pattern": "N___",
+        "pattern": "K__H__",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "__E_A_",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "2D",
+        "guess": "KAPOOR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "MNRE",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "GOVINDA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_O_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "GANDHI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "KHAN",
+        "correct": true,
+        "confidence": 95.0,
+        "pattern": "___N",
+        "attempt_no": 1
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "K__H__",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "__E_A_",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "N__N",
         "attempt_no": 1
       }
     ],

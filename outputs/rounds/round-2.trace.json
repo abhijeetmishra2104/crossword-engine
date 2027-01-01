@@ -3,86 +3,102 @@
     "persona": "sports_fan",
     "steps": [
       {
+        "word": "1D",
+        "guess": "IYER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
         "word": "2A",
-        "guess": "CUMMINS",
+        "guess": "KHAN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "DHAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "OPENER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____R",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "MEHMOOD",
         "correct": true,
         "confidence": 100.0,
         "pattern": "_______",
         "attempt_no": 1
       },
       {
-        "word": "3D",
-        "guess": "AMBANI",
+        "word": "2D",
+        "guess": "KROGER",
         "correct": true,
-        "confidence": 100.0,
-        "pattern": "______",
+        "confidence": 80.0,
+        "pattern": "KRO_E_",
         "attempt_no": 1
       },
       {
-        "word": "6A",
-        "guess": "UJJAIN",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "___A__",
+        "word": "6D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "M___",
         "attempt_no": 1
       },
       {
         "word": "7A",
-        "guess": "GAIKWAD",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "__I____",
-        "attempt_no": 1
-      },
-      {
-        "word": "5D",
-        "guess": "GOLD",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "___D",
-        "attempt_no": 1
-      },
-      {
-        "word": "1D",
         "guess": "",
         "correct": false,
         "confidence": 0.0,
-        "pattern": "_S___",
-        "attempt_no": 1
-      },
-      {
-        "word": "2D",
-        "guess": "",
-        "correct": false,
-        "confidence": 0.0,
-        "pattern": "C____U_",
-        "attempt_no": 1
-      },
-      {
-        "word": "4A",
-        "guess": "",
-        "correct": false,
-        "confidence": 0.0,
-        "pattern": "___M_",
+        "pattern": "____",
         "attempt_no": 1
       }
     ],
-    "llm_calls": 15,
+    "llm_calls": 14,
     "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
   },
   {
     "persona": "entertainment_fan",
     "steps": [
       {
-        "word": "3D",
-        "guess": "AMBANI",
+        "word": "1D",
+        "guess": "IYER",
         "correct": true,
         "confidence": 100.0,
-        "pattern": "______",
+        "pattern": "____",
         "attempt_no": 1
       },
       {
-        "word": "5D",
+        "word": "3A",
+        "guess": "DHAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "MEHMOOD",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
         "guess": "GOLD",
         "correct": true,
         "confidence": 100.0,
@@ -90,35 +106,11 @@
         "attempt_no": 1
       },
       {
-        "word": "6A",
-        "guess": "UJJAIN",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "___A__",
-        "attempt_no": 1
-      },
-      {
-        "word": "7A",
-        "guess": "GAIKWAD",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "__I___D",
-        "attempt_no": 1
-      },
-      {
-        "word": "1D",
-        "guess": "FIGHT",
-        "correct": false,
-        "confidence": 60.0,
-        "pattern": "_____",
-        "attempt_no": 1
-      },
-      {
         "word": "2A",
         "guess": "",
         "correct": false,
         "confidence": 0.0,
-        "pattern": "_______",
+        "pattern": "____",
         "attempt_no": 1
       },
       {
@@ -126,7 +118,7 @@
         "guess": "",
         "correct": false,
         "confidence": 0.0,
-        "pattern": "_____U_",
+        "pattern": "_R__E_",
         "attempt_no": 1
       },
       {
@@ -134,7 +126,15 @@
         "guess": "",
         "correct": false,
         "confidence": 0.0,
-        "pattern": "___M_",
+        "pattern": "_____R",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "M_O_",
         "attempt_no": 1
       }
     ],
@@ -145,71 +145,71 @@
     "persona": "current_affairs_fan",
     "steps": [
       {
-        "word": "3D",
-        "guess": "AMBANI",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "______",
-        "attempt_no": 1
-      },
-      {
-        "word": "4A",
-        "guess": "TRUMP",
-        "correct": true,
-        "confidence": 100.0,
-        "pattern": "___M_",
-        "attempt_no": 1
-      },
-      {
-        "word": "6A",
-        "guess": "DATANA",
-        "correct": false,
-        "confidence": 100.0,
-        "pattern": "___A__",
-        "attempt_no": 1
-      },
-      {
         "word": "1D",
-        "guess": "FIGHT",
-        "correct": false,
-        "confidence": 40.0,
-        "pattern": "_____",
-        "attempt_no": 1
-      },
-      {
-        "word": "5D",
-        "guess": "GOLD",
+        "guess": "IYER",
         "correct": true,
-        "confidence": 30.0,
+        "confidence": 100.0,
         "pattern": "____",
         "attempt_no": 1
       },
       {
         "word": "2A",
-        "guess": "",
-        "correct": false,
-        "confidence": 0.0,
-        "pattern": "_______",
+        "guess": "KHAN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
         "attempt_no": 1
       },
       {
         "word": "2D",
-        "guess": "",
-        "correct": false,
-        "confidence": 0.0,
-        "pattern": "___T___",
+        "guess": "KROGER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "K_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "DHAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___R",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "MEHMOOD",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_E_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "MOON",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "M___",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "OPENER",
+        "correct": true,
+        "confidence": 80.0,
+        "pattern": "O____R",
         "attempt_no": 1
       },
       {
         "word": "7A",
-        "guess": "",
-        "correct": false,
-        "confidence": 0.0,
-        "pattern": "__I___D",
+        "guess": "GOLD",
+        "correct": true,
+        "confidence": 30.0,
+        "pattern": "_O__",
         "attempt_no": 1
       }
     ],
-    "llm_calls": 13,
+    "llm_calls": 15,
     "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
   }
 ]

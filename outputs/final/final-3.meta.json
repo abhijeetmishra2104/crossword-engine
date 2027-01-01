@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "A########",
+        "H###F#V##",
+        "MYSAA#A##",
+        "E###RBI##",
+        "DUTTA#S#C",
+        "####H#H#A",
+        "######N#R",
+        "######A#O",
+        "##JAISWAL"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "AHMED",
+          "direction": "down",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "FARAH",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "VAISHNAW",
+          "direction": "down",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "id": "4A",
+          "answer": "MYSAA",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "5A",
+          "answer": "RBI",
+          "direction": "across",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "6A",
+          "answer": "DUTTA",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "7D",
+          "answer": "CAROL",
+          "direction": "down",
+          "row": 5,
+          "col": 9
+        },
+        {
+          "id": "8A",
+          "answer": "JAISWAL",
+          "direction": "across",
+          "row": 9,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "AHMED": 2,
+        "FARAH": 3,
+        "VAISHNAW": 2,
+        "MYSAA": 2,
+        "RBI": 2,
+        "DUTTA": 2,
+        "CAROL": 1,
+        "JAISWAL": 2
+      },
+      "score": 1.457143
+    },
+    "levels": {
+      "AHMED": 2,
+      "FARAH": 2,
+      "VAISHNAW": 2,
+      "MYSAA": 2,
+      "RBI": 1,
+      "DUTTA": 1,
+      "CAROL": 2,
+      "JAISWAL": 3
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "AHMED",
+        "article_id": "27881e7e52ed",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2D",
+        "answer": "FARAH",
+        "article_id": "8f38a45953e4",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "3D",
+        "answer": "VAISHNAW",
+        "article_id": "45f7c0d299fb",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4A",
+        "answer": "MYSAA",
+        "article_id": "032f700d8c6c",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "RBI",
+        "article_id": "dfc942d5d37c",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "6A",
+        "answer": "DUTTA",
+        "article_id": "67e1d8ea39d6",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7D",
+        "answer": "CAROL",
+        "article_id": "46dd8868c47d",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "8A",
+        "answer": "JAISWAL",
+        "article_id": "2067a805e7a7",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.7797368341947974,
+      "entertainment_fan": 5.413058208702916,
+      "current_affairs_fan": 5.1560620936566215
+    },
+    "band_prob": {
+      "sports_fan": 0.5229198713107681,
+      "entertainment_fan": 0.7296985814670991,
+      "current_affairs_fan": 0.6117999958891336
+    },
+    "objective": -1.318416816039793,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

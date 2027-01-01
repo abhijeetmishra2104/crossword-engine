@@ -5,99 +5,176 @@
   "plan": {
     "layout": {
       "grid": [
-        "AKRAM###B",
-        "####A###A",
-        "##RAHUL#C",
-        "####A###H",
-        "#MAGNETIC",
-        "##W#A#A#H",
-        "##H#D#T#A",
-        "#HASINA#N",
-        "##D######"
+        "T#C######",
+        "A#H#KING#",
+        "T#A#O####",
+        "ABRAHAM##",
+        "##V#L##T#",
+        "##I#IYER#",
+        "#######U#",
+        "###AKRAM#",
+        "#######P#"
       ],
       "placements": [
         {
-          "id": "1A",
-          "answer": "AKRAM",
-          "direction": "across",
+          "id": "1D",
+          "answer": "TATA",
+          "direction": "down",
           "row": 1,
           "col": 1
         },
         {
           "id": "2D",
-          "answer": "MAHANADI",
+          "answer": "CHARVI",
           "direction": "down",
           "row": 1,
+          "col": 3
+        },
+        {
+          "id": "3A",
+          "answer": "KING",
+          "direction": "across",
+          "row": 2,
           "col": 5
         },
         {
           "id": "3D",
-          "answer": "BACHCHAN",
+          "answer": "KOHLI",
           "direction": "down",
-          "row": 1,
-          "col": 9
+          "row": 2,
+          "col": 5
         },
         {
           "id": "4A",
-          "answer": "RAHUL",
+          "answer": "ABRAHAM",
           "direction": "across",
-          "row": 3,
-          "col": 3
+          "row": 4,
+          "col": 1
         },
         {
-          "id": "5A",
-          "answer": "MAGNETIC",
-          "direction": "across",
-          "row": 5,
-          "col": 2
-        },
-        {
-          "id": "6D",
-          "answer": "AWHAD",
+          "id": "5D",
+          "answer": "TRUMP",
           "direction": "down",
           "row": 5,
-          "col": 3
+          "col": 8
         },
         {
-          "id": "7D",
-          "answer": "TATA",
-          "direction": "down",
-          "row": 5,
-          "col": 7
+          "id": "6A",
+          "answer": "IYER",
+          "direction": "across",
+          "row": 6,
+          "col": 5
         },
         {
-          "id": "8A",
-          "answer": "HASINA",
+          "id": "7A",
+          "answer": "AKRAM",
           "direction": "across",
           "row": 8,
-          "col": 2
+          "col": 4
         }
       ],
       "crossed": {
-        "AKRAM": 1,
-        "MAHANADI": 4,
-        "BACHCHAN": 1,
-        "RAHUL": 1,
-        "MAGNETIC": 4,
-        "AWHAD": 2,
-        "TATA": 2,
-        "HASINA": 3
+        "TATA": 1,
+        "CHARVI": 1,
+        "KING": 1,
+        "KOHLI": 3,
+        "ABRAHAM": 3,
+        "TRUMP": 2,
+        "IYER": 2,
+        "AKRAM": 1
       },
-      "score": 1.45
+      "score": 1.368687
     },
     "levels": {
-      "AKRAM": 1,
-      "MAHANADI": 1,
-      "BACHCHAN": 1,
-      "RAHUL": 1,
-      "MAGNETIC": 3,
-      "AWHAD": 3,
       "TATA": 1,
-      "HASINA": 1
+      "CHARVI": 2,
+      "KING": 2,
+      "KOHLI": 2,
+      "ABRAHAM": 2,
+      "TRUMP": 1,
+      "IYER": 1,
+      "AKRAM": 1
     },
     "metas": [
       {
-        "word_id": "1A",
+        "word_id": "1D",
+        "answer": "TATA",
+        "article_id": "52f886d71c0f",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "CHARVI",
+        "article_id": "ca637f1ea127",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "3A",
+        "answer": "KING",
+        "article_id": "09393844d574",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3D",
+        "answer": "KOHLI",
+        "article_id": "391dd071c6b0",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "4A",
+        "answer": "ABRAHAM",
+        "article_id": "a4f1e2c75589",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "5D",
+        "answer": "TRUMP",
+        "article_id": "a9004814a1b6",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "IYER",
+        "article_id": "8db7412e1573",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
         "answer": "AKRAM",
         "article_id": "d2f938903bd5",
         "topic": "sports",
@@ -106,96 +183,19 @@
         "in_headline": true,
         "length": 5,
         "checked_ratio": 0.2
-      },
-      {
-        "word_id": "2D",
-        "answer": "MAHANADI",
-        "article_id": "67843c6f0e31",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 8,
-        "checked_ratio": 0.5
-      },
-      {
-        "word_id": "3D",
-        "answer": "BACHCHAN",
-        "article_id": "93be37d9645f",
-        "topic": "entertainment",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 8,
-        "checked_ratio": 0.125
-      },
-      {
-        "word_id": "4A",
-        "answer": "RAHUL",
-        "article_id": "bd1c1e292bc5",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.2
-      },
-      {
-        "word_id": "5A",
-        "answer": "MAGNETIC",
-        "article_id": "cdbeceae2793",
-        "topic": "other",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 8,
-        "checked_ratio": 0.5
-      },
-      {
-        "word_id": "6D",
-        "answer": "AWHAD",
-        "article_id": "159e3a960078",
-        "topic": "other",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 5,
-        "checked_ratio": 0.4
-      },
-      {
-        "word_id": "7D",
-        "answer": "TATA",
-        "article_id": "52f886d71c0f",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 4,
-        "checked_ratio": 0.5
-      },
-      {
-        "word_id": "8A",
-        "answer": "HASINA",
-        "article_id": "a7d5e6baa2fe",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.5
       }
     ],
     "expected_solved": {
-      "sports_fan": 5.397688346822829,
-      "entertainment_fan": 5.760876517973274,
-      "current_affairs_fan": 5.49500576535372
+      "sports_fan": 5.634246943209364,
+      "entertainment_fan": 4.790924875222265,
+      "current_affairs_fan": 5.058613709405421
     },
     "band_prob": {
-      "sports_fan": 0.723113274242748,
-      "entertainment_fan": 0.7227850389784973,
-      "current_affairs_fan": 0.7745990634049612
+      "sports_fan": 0.5969122195543803,
+      "entertainment_fan": 0.5436063892711682,
+      "current_affairs_fan": 0.583119037851981
     },
-    "objective": -0.761380616851806,
+    "objective": -1.5287066301710248,
     "mode": "model"
   },
   "dropped_answers": {},

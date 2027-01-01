@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v5-2026-12-23-s1",
+  "news_date": "2026-12-23",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#F#D###C#",
+        "JOHAR##H#",
+        "#G#N#M#H#",
+        "###GHOSAL",
+        "#DSA#D#B#",
+        "#H#L#I#R#",
+        "#I#####A#",
+        "#R#######",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "FOG",
+          "direction": "down",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2D",
+          "answer": "DANGAL",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "CHHABRA",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "4A",
+          "answer": "JOHAR",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "6A",
+          "answer": "GHOSAL",
+          "direction": "across",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "7A",
+          "answer": "DSA",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "7D",
+          "answer": "DHIR",
+          "direction": "down",
+          "row": 5,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "FOG": 1,
+        "DANGAL": 3,
+        "CHHABRA": 1,
+        "JOHAR": 2,
+        "MODI": 1,
+        "GHOSAL": 3,
+        "DSA": 2,
+        "DHIR": 1
+      },
+      "score": 1.271057
+    },
+    "levels": {
+      "FOG": 1,
+      "DANGAL": 3,
+      "CHHABRA": 3,
+      "JOHAR": 2,
+      "MODI": 1,
+      "GHOSAL": 3,
+      "DSA": 2,
+      "DHIR": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "FOG",
+        "article_id": "4187d8a11634",
+        "topic": "other",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2D",
+        "answer": "DANGAL",
+        "article_id": "ed01a9a5cd63",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "CHHABRA",
+        "article_id": "1c263d5ebe4a",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      },
+      {
+        "word_id": "4A",
+        "answer": "JOHAR",
+        "article_id": "f1294ee4d523",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5D",
+        "answer": "MODI",
+        "article_id": "7fb7df37c8ac",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6A",
+        "answer": "GHOSAL",
+        "article_id": "db85d8917448",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "DSA",
+        "article_id": "b8a6b383736e",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "7D",
+        "answer": "DHIR",
+        "article_id": "e5b5122af2ef",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.292177643680212,
+      "entertainment_fan": 5.137268178622476,
+      "current_affairs_fan": 5.538949845340301
+    },
+    "band_prob": {
+      "sports_fan": 0.6747531286829268,
+      "entertainment_fan": 0.6817106049955078,
+      "current_affairs_fan": 0.6091713467030886
+    },
+    "objective": -1.1474274122160109,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "DRAVID": "The clue describes the answer as an actor, but the article identifies Rahul Dravid as a cricketer."
+  },
+  "clue_problems": {}
+}

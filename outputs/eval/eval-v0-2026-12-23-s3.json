@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-23-s3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#B#WAZED#",
+    "#U##L##S#",
+    "ORANGUTAN",
+    "#J##O####",
+    "###DRAVID",
+    "####I##Y#",
+    "####T##E#",
+    "##CHHABRA",
+    "####M####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BURJ",
+      "clue": "World's tallest building used for a grand promotional canvas",
+      "topic": "entertainment",
+      "source": {
+        "title": "King again shows Shah Rukh Khan doesn’t just release films, he creates occasions",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/king-shah-rukh-khan-doesnt-just-release-films-he-creates-occasions-11018207/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "WAZED",
+      "clue": "Accuser of the Dhaka dispensation regarding his mother's homecoming",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina’s return: Son accuses Tarique Rahman government of blocking her homecoming",
+        "url": "https://indianexpress.com/article/world/sajeeb-wazed-accuses-tarique-rahman-govt-blocking-sheikh-hasina-return-11018645/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ALGORITHM",
+      "clue": "Mechanism that reduces creative work to a formula",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Algorithms decide everything’: Mohammed Zeeshan Ayyub on Bollywood’s ‘excel sheet filmmaking’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mohammed-zeeshan-ayyub-on-bollywoods-excel-sheet-filmmaking-algorithms-decide-everything-11017786/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DSA",
+      "clue": "Rapper who won the Bigg Boss 20 trophy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yung DSA answers if he won Bigg Boss 20, defeated Qazi Touqeer due to political influence",
+        "url": "https://indianexpress.com/article/entertainment/television/yung-dsa-answers-if-he-won-bigg-boss-20-defeated-qazi-touqeer-due-to-political-influence-11017696/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ORANGUTAN",
+      "clue": "Overall champions of the inaugural esports edition",
+      "topic": "sports",
+      "source": {
+        "title": "Why MS Dhoni backs India’s esports potential on the global stage",
+        "url": "https://indianexpress.com/article/sports/ms-dhoni-backs-indian-esports-potential-global-stage-11018397/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "DRAVID",
+      "clue": "He shared an informal set with a famous superstar",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Rahul Dravid held his own kit bag, Virat Kohli comes with massive entourage’: Anuja Chauhan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/rahul-dravid-held-his-kit-bag-virat-kohli-surrounded-by-entourage-anuja-chauhan-11018478/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "IYER",
+      "clue": "Leader picked over Kishan after serving as vice-captain",
+      "topic": "sports",
+      "source": {
+        "title": "Selectors considered Ishan Kishan for captaincy before picking Shreyas Iyer",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-captaincy-return-india-odi-squad-meaning-zimbabwe-series-11017495/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "CHHABRA",
+      "clue": "New state-owned telecom chief and former country head at Nokia",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BSNL gets first private-sector chief in Nokia India’s former head",
+        "url": "https://indianexpress.com/article/business/govt-appoints-former-nokia-india-head-tarun-chhabra-as-bsnl-cmd-for-three-year-term-in-first-private-sector-hire-11018655/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DSA"
+        },
+        {
+          "word": "5A",
+          "guess": "ORANGUTAN"
+        },
+        {
+          "word": "1D",
+          "guess": "BURJ"
+        },
+        {
+          "word": "7D",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "ALGORITHM"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BURJ"
+        },
+        {
+          "word": "4D",
+          "guess": "DSA"
+        },
+        {
+          "word": "6A",
+          "guess": "DRAVID"
+        },
+        {
+          "word": "3D",
+          "guess": "ALGORITHM"
+        },
+        {
+          "word": "7D",
+          "guess": "IYER"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BURJ"
+        },
+        {
+          "word": "2A",
+          "guess": "WAZED"
+        },
+        {
+          "word": "4D",
+          "guess": "DSA"
+        },
+        {
+          "word": "7D",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "CHHABRA"
+        },
+        {
+          "word": "3D",
+          "guess": "ALGORITHM"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

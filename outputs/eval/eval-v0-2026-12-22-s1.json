@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-22-s1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#########",
+    "#####N###",
+    "#KOHLI###",
+    "###E#SEBI",
+    "###G#H#R#",
+    "###D#U#O#",
+    "DUNE###O#",
+    "S######K#",
+    "AXAR#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "NISHU",
+      "clue": "National champion who won two bouts by technical superiority",
+      "topic": "sports",
+      "source": {
+        "title": "Nishu dominates 53kg class at wrestling National Championships, now eyes Olympic qualification",
+        "url": "https://indianexpress.com/article/sports/nishu-dominates-53kg-wrestling-nationals-olympic-qualification-11015570/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "KOHLI",
+      "clue": "He traveled for a short break after the ODI series against Sri Lanka",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anushka Sharma twins with Virat Kohli as they head to Alibaug for a getaway, shares adorable selfie",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anushka-sharma-twins-with-virat-kohli-as-they-head-to-alibaug-for-a-getaway-11016758/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "HEGDE",
+      "clue": "Shiv Sena spokesperson who spoke about booking front row seats",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Goons have won’: Kunal Kamra pulls out of Mumbai shows after Shiv Sena threat",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kunal-kamra-cancels-mumbai-shows-of-his-comedy-special-standing-up-11017025/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "SEBI",
+      "clue": "Body that removed the Additional Disclosure Framework on Tuesday",
+      "topic": "current_affairs",
+      "source": {
+        "title": "With eye on foreign money, Sebi scraps additional disclosures of 2023",
+        "url": "https://indianexpress.com/article/business/sebi-scraps-additional-disclosure-framework-for-foreign-portfolio-investors-to-ease-market-access-11016827/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "BROOK",
+      "clue": "He must show more common sense according to Boycott",
+      "topic": "sports",
+      "source": {
+        "title": "‘Harry Brook has to start showing a bit of common sense’: Boycott’s brutal take on England vice-captain",
+        "url": "https://indianexpress.com/article/sports/cricket/harry-brook-common-sense-geoffrey-boycott-england-south-africa-11016425/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DUNE",
+      "clue": "Hollywood film whose third installment's premiere was cancelled in China",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China cancels ‘Dune 3’ premiere, amid changing relationship with Hollywood",
+        "url": "https://indianexpress.com/article/explained/explained-culture/china-cancels-dune-3-relationship-hollywood-movies-11016702/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "answer": "DSA",
+      "clue": "Rapper who took home the trophy and 50 lakh rupees",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Qazi Touqeer, Scout Op earned more than winner Yung DSA; here’s each finalist’s fee",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-scout-op-bigger-fee-than-yung-dsa-each-finalist-fee-11016219/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "AXAR",
+      "clue": "All-rounder who keeps coming back from setbacks",
+      "topic": "sports",
+      "source": {
+        "title": "The quiet survivor: How Axar Patel keeps coming back from setbacks",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-quiet-survivor-comeback-set-backs-india-sri-lanka-11017104/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NISHU"
+        },
+        {
+          "word": "4A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "7A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NISHU"
+        },
+        {
+          "word": "3D",
+          "guess": "HEGDE"
+        },
+        {
+          "word": "2A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "6D",
+          "guess": "DSA"
+        },
+        {
+          "word": "7A",
+          "guess": "AXAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "7A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "2A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

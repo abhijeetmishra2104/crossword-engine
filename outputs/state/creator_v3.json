@@ -1,18 +1,18 @@
 {
   "version": 3,
   "weights": [
-    0.13336152501495344,
-    2.112290955697583,
-    0.1843883433775063,
-    -1.2789264874428015,
-    -1.7503018186496837,
-    0.15828901678284457,
-    1.242033730462017,
-    -0.35664434238340437,
-    0.9677055627774284,
-    -0.19111150131351112,
-    0.2764868601852257,
-    0.5554314101783708
+    0.601876093853144,
+    2.13381648944887,
+    1.1433197215949173,
+    -0.9010682218919744,
+    -1.5953095419170218,
+    1.4362822864964253,
+    0.7999396334905414,
+    -0.28986486669146694,
+    -0.023722641365869438,
+    -1.9378663102006826,
+    -0.11620865796924372,
+    -1.2420756304915375
   ],
   "observations": [
     {
@@ -20,14 +20,30 @@
       "persona": "sports_fan",
       "meta": {
         "word_id": "1D",
-        "answer": "CLICKBAIT",
-        "article_id": "546eadfb9231",
-        "topic": "current_affairs",
+        "answer": "KHAN",
+        "article_id": "0601712da567",
+        "topic": "entertainment",
         "level": 2,
-        "kind": "common",
-        "in_headline": false,
-        "length": 9,
-        "checked_ratio": 0.3333333333333333
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": false
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "2A",
+        "answer": "KISHAN",
+        "article_id": "94d68710567e",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
       },
       "solved": true
     },
@@ -36,22 +52,54 @@
       "persona": "sports_fan",
       "meta": {
         "word_id": "2D",
-        "answer": "KISHAN",
-        "article_id": "94d68710567e",
-        "topic": "sports",
-        "level": 3,
+        "answer": "KAPOOR",
+        "article_id": "2162735c0436",
+        "topic": "entertainment",
+        "level": 1,
         "kind": "proper",
         "in_headline": true,
         "length": 6,
-        "checked_ratio": 0.16666666666666666
+        "checked_ratio": 0.3333333333333333
       },
-      "solved": false
+      "solved": true
     },
     {
       "round": 1,
       "persona": "sports_fan",
       "meta": {
         "word_id": "3D",
+        "answer": "NEELAM",
+        "article_id": "73297e324e5d",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      "solved": true
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "4A",
+        "answer": "MNRE",
+        "article_id": "aed8b7d4b705",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": true
+    },
+    {
+      "round": 1,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "5A",
         "answer": "GOVINDA",
         "article_id": "f83595884fff",
         "topic": "entertainment",
@@ -67,55 +115,7 @@
       "round": 1,
       "persona": "sports_fan",
       "meta": {
-        "word_id": "4A",
-        "answer": "KOLI",
-        "article_id": "68ff54d2ec4f",
-        "topic": "entertainment",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 4,
-        "checked_ratio": 0.5
-      },
-      "solved": true
-    },
-    {
-      "round": 1,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "5A",
-        "answer": "TDB",
-        "article_id": "09234f4d1f61",
-        "topic": "current_affairs",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": false
-    },
-    {
-      "round": 1,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "5D",
-        "answer": "TAJ",
-        "article_id": "9fb0d068d605",
-        "topic": "other",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 1,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "6A",
+        "word_id": "6D",
         "answer": "NOON",
         "article_id": "7c94fba819ec",
         "topic": "entertainment",
@@ -132,14 +132,14 @@
       "persona": "sports_fan",
       "meta": {
         "word_id": "7A",
-        "answer": "JAISWAL",
-        "article_id": "a424e65d31e3",
-        "topic": "sports",
+        "answer": "GANDHI",
+        "article_id": "2ca56a4ec047",
+        "topic": "current_affairs",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.42857142857142855
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
       },
       "solved": true
     },
@@ -148,13 +148,45 @@
       "persona": "entertainment_fan",
       "meta": {
         "word_id": "1D",
-        "answer": "CLICKBAIT",
-        "article_id": "546eadfb9231",
-        "topic": "current_affairs",
+        "answer": "KHAN",
+        "article_id": "0601712da567",
+        "topic": "entertainment",
         "level": 2,
-        "kind": "common",
-        "in_headline": false,
-        "length": 9,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": true
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "meta": {
+        "word_id": "2A",
+        "answer": "KISHAN",
+        "article_id": "94d68710567e",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      "solved": false
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "meta": {
+        "word_id": "2D",
+        "answer": "KAPOOR",
+        "article_id": "2162735c0436",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
         "checked_ratio": 0.3333333333333333
       },
       "solved": true
@@ -163,15 +195,15 @@
       "round": 1,
       "persona": "entertainment_fan",
       "meta": {
-        "word_id": "2D",
-        "answer": "KISHAN",
-        "article_id": "94d68710567e",
+        "word_id": "3D",
+        "answer": "NEELAM",
+        "article_id": "73297e324e5d",
         "topic": "sports",
-        "level": 3,
+        "level": 2,
         "kind": "proper",
         "in_headline": true,
         "length": 6,
-        "checked_ratio": 0.16666666666666666
+        "checked_ratio": 0.5
       },
       "solved": false
     },
@@ -179,7 +211,23 @@
       "round": 1,
       "persona": "entertainment_fan",
       "meta": {
-        "word_id": "3D",
+        "word_id": "4A",
+        "answer": "MNRE",
+        "article_id": "aed8b7d4b705",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": true
+    },
+    {
+      "round": 1,
+      "persona": "entertainment_fan",
+      "meta": {
+        "word_id": "5A",
         "answer": "GOVINDA",
         "article_id": "f83595884fff",
         "topic": "entertainment",
@@ -195,55 +243,7 @@
       "round": 1,
       "persona": "entertainment_fan",
       "meta": {
-        "word_id": "4A",
-        "answer": "KOLI",
-        "article_id": "68ff54d2ec4f",
-        "topic": "entertainment",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 4,
-        "checked_ratio": 0.5
-      },
-      "solved": true
-    },
-    {
-      "round": 1,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "5A",
-        "answer": "TDB",
-        "article_id": "09234f4d1f61",
-        "topic": "current_affairs",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": false
-    },
-    {
-      "round": 1,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "5D",
-        "answer": "TAJ",
-        "article_id": "9fb0d068d605",
-        "topic": "other",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 1,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "6A",
+        "word_id": "6D",
         "answer": "NOON",
         "article_id": "7c94fba819ec",
         "topic": "entertainment",
@@ -260,14 +260,14 @@
       "persona": "entertainment_fan",
       "meta": {
         "word_id": "7A",
-        "answer": "JAISWAL",
-        "article_id": "a424e65d31e3",
-        "topic": "sports",
+        "answer": "GANDHI",
+        "article_id": "2ca56a4ec047",
+        "topic": "current_affairs",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.42857142857142855
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
       },
       "solved": true
     },
@@ -276,13 +276,45 @@
       "persona": "current_affairs_fan",
       "meta": {
         "word_id": "1D",
-        "answer": "CLICKBAIT",
-        "article_id": "546eadfb9231",
-        "topic": "current_affairs",
+        "answer": "KHAN",
+        "article_id": "0601712da567",
+        "topic": "entertainment",
         "level": 2,
-        "kind": "common",
-        "in_headline": false,
-        "length": 9,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": true
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "2A",
+        "answer": "KISHAN",
+        "article_id": "94d68710567e",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      "solved": false
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "2D",
+        "answer": "KAPOOR",
+        "article_id": "2162735c0436",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
         "checked_ratio": 0.3333333333333333
       },
       "solved": true
@@ -291,15 +323,15 @@
       "round": 1,
       "persona": "current_affairs_fan",
       "meta": {
-        "word_id": "2D",
-        "answer": "KISHAN",
-        "article_id": "94d68710567e",
+        "word_id": "3D",
+        "answer": "NEELAM",
+        "article_id": "73297e324e5d",
         "topic": "sports",
-        "level": 3,
+        "level": 2,
         "kind": "proper",
         "in_headline": true,
         "length": 6,
-        "checked_ratio": 0.16666666666666666
+        "checked_ratio": 0.5
       },
       "solved": false
     },
@@ -307,7 +339,23 @@
       "round": 1,
       "persona": "current_affairs_fan",
       "meta": {
-        "word_id": "3D",
+        "word_id": "4A",
+        "answer": "MNRE",
+        "article_id": "aed8b7d4b705",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": true
+    },
+    {
+      "round": 1,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "5A",
         "answer": "GOVINDA",
         "article_id": "f83595884fff",
         "topic": "entertainment",
@@ -323,55 +371,7 @@
       "round": 1,
       "persona": "current_affairs_fan",
       "meta": {
-        "word_id": "4A",
-        "answer": "KOLI",
-        "article_id": "68ff54d2ec4f",
-        "topic": "entertainment",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 4,
-        "checked_ratio": 0.5
-      },
-      "solved": true
-    },
-    {
-      "round": 1,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "5A",
-        "answer": "TDB",
-        "article_id": "09234f4d1f61",
-        "topic": "current_affairs",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 1,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "5D",
-        "answer": "TAJ",
-        "article_id": "9fb0d068d605",
-        "topic": "other",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 1,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "6A",
+        "word_id": "6D",
         "answer": "NOON",
         "article_id": "7c94fba819ec",
         "topic": "entertainment",
@@ -388,14 +388,14 @@
       "persona": "current_affairs_fan",
       "meta": {
         "word_id": "7A",
-        "answer": "JAISWAL",
-        "article_id": "a424e65d31e3",
-        "topic": "sports",
+        "answer": "GANDHI",
+        "article_id": "2ca56a4ec047",
+        "topic": "current_affairs",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.42857142857142855
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
       },
       "solved": true
     },
@@ -404,92 +404,12 @@
       "persona": "sports_fan",
       "meta": {
         "word_id": "1D",
-        "answer": "ASHES",
-        "article_id": "be35ac844eed",
+        "answer": "IYER",
+        "article_id": "0efb6bcca2fa",
         "topic": "sports",
-        "level": 3,
-        "kind": "common",
-        "in_headline": false,
-        "length": 5,
-        "checked_ratio": 0.2
-      },
-      "solved": false
-    },
-    {
-      "round": 2,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "2A",
-        "answer": "CUMMINS",
-        "article_id": "be35ac844eed",
-        "topic": "sports",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.2857142857142857
-      },
-      "solved": true
-    },
-    {
-      "round": 2,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "2D",
-        "answer": "CHITKUL",
-        "article_id": "23eb2a84acf5",
-        "topic": "other",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 7,
-        "checked_ratio": 0.42857142857142855
-      },
-      "solved": false
-    },
-    {
-      "round": 2,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "3D",
-        "answer": "AMBANI",
-        "article_id": "4712160fe5fa",
-        "topic": "other",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.5
-      },
-      "solved": true
-    },
-    {
-      "round": 2,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "4A",
-        "answer": "TRUMP",
-        "article_id": "af20e3018944",
-        "topic": "current_affairs",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.4
-      },
-      "solved": false
-    },
-    {
-      "round": 2,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "5D",
-        "answer": "GOLD",
-        "article_id": "36fa16ce138f",
-        "topic": "entertainment",
-        "level": 3,
-        "kind": "common",
-        "in_headline": false,
         "length": 4,
         "checked_ratio": 0.25
       },
@@ -499,13 +419,61 @@
       "round": 2,
       "persona": "sports_fan",
       "meta": {
-        "word_id": "6A",
-        "answer": "UJJAIN",
-        "article_id": "8629791a0201",
+        "word_id": "2A",
+        "answer": "KHAN",
+        "article_id": "d9f689d8f0f4",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "2D",
+        "answer": "KROGER",
+        "article_id": "8acca8c808e7",
         "topic": "current_affairs",
         "level": 2,
         "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.6666666666666666
+      },
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "3A",
+        "answer": "DHAR",
+        "article_id": "18260b8b8476",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
         "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "4A",
+        "answer": "OPENER",
+        "article_id": "756204f3df68",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
         "length": 6,
         "checked_ratio": 0.3333333333333333
       },
@@ -515,109 +483,61 @@
       "round": 2,
       "persona": "sports_fan",
       "meta": {
-        "word_id": "7A",
-        "answer": "GAIKWAD",
-        "article_id": "756204f3df68",
-        "topic": "sports",
-        "level": 2,
+        "word_id": "5A",
+        "answer": "MEHMOOD",
+        "article_id": "48da5143c59e",
+        "topic": "entertainment",
+        "level": 1,
         "kind": "proper",
         "in_headline": true,
         "length": 7,
         "checked_ratio": 0.2857142857142857
       },
       "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "6D",
+        "answer": "MOON",
+        "article_id": "6c171fe129c2",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": false
+    },
+    {
+      "round": 2,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "7A",
+        "answer": "GOLD",
+        "article_id": "36fa16ce138f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      "solved": false
     },
     {
       "round": 2,
       "persona": "entertainment_fan",
       "meta": {
         "word_id": "1D",
-        "answer": "ASHES",
-        "article_id": "be35ac844eed",
+        "answer": "IYER",
+        "article_id": "0efb6bcca2fa",
         "topic": "sports",
-        "level": 3,
-        "kind": "common",
-        "in_headline": false,
-        "length": 5,
-        "checked_ratio": 0.2
-      },
-      "solved": false
-    },
-    {
-      "round": 2,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "2A",
-        "answer": "CUMMINS",
-        "article_id": "be35ac844eed",
-        "topic": "sports",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.2857142857142857
-      },
-      "solved": false
-    },
-    {
-      "round": 2,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "2D",
-        "answer": "CHITKUL",
-        "article_id": "23eb2a84acf5",
-        "topic": "other",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 7,
-        "checked_ratio": 0.42857142857142855
-      },
-      "solved": false
-    },
-    {
-      "round": 2,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "3D",
-        "answer": "AMBANI",
-        "article_id": "4712160fe5fa",
-        "topic": "other",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.5
-      },
-      "solved": true
-    },
-    {
-      "round": 2,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "4A",
-        "answer": "TRUMP",
-        "article_id": "af20e3018944",
-        "topic": "current_affairs",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.4
-      },
-      "solved": false
-    },
-    {
-      "round": 2,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "5D",
-        "answer": "GOLD",
-        "article_id": "36fa16ce138f",
-        "topic": "entertainment",
-        "level": 3,
-        "kind": "common",
-        "in_headline": false,
         "length": 4,
         "checked_ratio": 0.25
       },
@@ -627,15 +547,47 @@
       "round": 2,
       "persona": "entertainment_fan",
       "meta": {
-        "word_id": "6A",
-        "answer": "UJJAIN",
-        "article_id": "8629791a0201",
+        "word_id": "2A",
+        "answer": "KHAN",
+        "article_id": "d9f689d8f0f4",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      "solved": false
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "meta": {
+        "word_id": "2D",
+        "answer": "KROGER",
+        "article_id": "8acca8c808e7",
         "topic": "current_affairs",
         "level": 2,
         "kind": "proper",
-        "in_headline": true,
+        "in_headline": false,
         "length": 6,
-        "checked_ratio": 0.3333333333333333
+        "checked_ratio": 0.6666666666666666
+      },
+      "solved": false
+    },
+    {
+      "round": 2,
+      "persona": "entertainment_fan",
+      "meta": {
+        "word_id": "3A",
+        "answer": "DHAR",
+        "article_id": "18260b8b8476",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
       },
       "solved": true
     },
@@ -643,107 +595,59 @@
       "round": 2,
       "persona": "entertainment_fan",
       "meta": {
-        "word_id": "7A",
-        "answer": "GAIKWAD",
+        "word_id": "4A",
+        "answer": "OPENER",
         "article_id": "756204f3df68",
         "topic": "sports",
         "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.2857142857142857
-      },
-      "solved": true
-    },
-    {
-      "round": 2,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "1D",
-        "answer": "ASHES",
-        "article_id": "be35ac844eed",
-        "topic": "sports",
-        "level": 3,
         "kind": "common",
         "in_headline": false,
-        "length": 5,
-        "checked_ratio": 0.2
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
       },
       "solved": false
     },
     {
       "round": 2,
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "meta": {
-        "word_id": "2A",
-        "answer": "CUMMINS",
-        "article_id": "be35ac844eed",
-        "topic": "sports",
-        "level": 2,
+        "word_id": "5A",
+        "answer": "MEHMOOD",
+        "article_id": "48da5143c59e",
+        "topic": "entertainment",
+        "level": 1,
         "kind": "proper",
         "in_headline": true,
         "length": 7,
         "checked_ratio": 0.2857142857142857
       },
-      "solved": false
+      "solved": true
     },
     {
       "round": 2,
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "meta": {
-        "word_id": "2D",
-        "answer": "CHITKUL",
-        "article_id": "23eb2a84acf5",
-        "topic": "other",
+        "word_id": "6D",
+        "answer": "MOON",
+        "article_id": "6c171fe129c2",
+        "topic": "current_affairs",
         "level": 1,
         "kind": "proper",
         "in_headline": false,
-        "length": 7,
-        "checked_ratio": 0.42857142857142855
+        "length": 4,
+        "checked_ratio": 0.5
       },
       "solved": false
     },
     {
       "round": 2,
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "meta": {
-        "word_id": "3D",
-        "answer": "AMBANI",
-        "article_id": "4712160fe5fa",
-        "topic": "other",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.5
-      },
-      "solved": true
-    },
-    {
-      "round": 2,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "4A",
-        "answer": "TRUMP",
-        "article_id": "af20e3018944",
-        "topic": "current_affairs",
-        "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.4
-      },
-      "solved": true
-    },
-    {
-      "round": 2,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "5D",
+        "word_id": "7A",
         "answer": "GOLD",
         "article_id": "36fa16ce138f",
         "topic": "entertainment",
-        "level": 3,
+        "level": 2,
         "kind": "common",
         "in_headline": false,
         "length": 4,
@@ -755,31 +659,143 @@
       "round": 2,
       "persona": "current_affairs_fan",
       "meta": {
-        "word_id": "6A",
-        "answer": "UJJAIN",
-        "article_id": "8629791a0201",
+        "word_id": "1D",
+        "answer": "IYER",
+        "article_id": "0efb6bcca2fa",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "2A",
+        "answer": "KHAN",
+        "article_id": "d9f689d8f0f4",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "2D",
+        "answer": "KROGER",
+        "article_id": "8acca8c808e7",
         "topic": "current_affairs",
         "level": 2,
         "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.6666666666666666
+      },
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "3A",
+        "answer": "DHAR",
+        "article_id": "18260b8b8476",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
         "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "4A",
+        "answer": "OPENER",
+        "article_id": "756204f3df68",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
         "length": 6,
         "checked_ratio": 0.3333333333333333
       },
-      "solved": false
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "5A",
+        "answer": "MEHMOOD",
+        "article_id": "48da5143c59e",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      "solved": true
+    },
+    {
+      "round": 2,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "6D",
+        "answer": "MOON",
+        "article_id": "6c171fe129c2",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": true
     },
     {
       "round": 2,
       "persona": "current_affairs_fan",
       "meta": {
         "word_id": "7A",
-        "answer": "GAIKWAD",
-        "article_id": "756204f3df68",
-        "topic": "sports",
+        "answer": "GOLD",
+        "article_id": "36fa16ce138f",
+        "topic": "entertainment",
         "level": 2,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 7,
-        "checked_ratio": 0.2857142857142857
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      "solved": true
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "1A",
+        "answer": "SHERWANI",
+        "article_id": "6ecd897394af",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
       },
       "solved": false
     },
@@ -788,6 +804,70 @@
       "persona": "sports_fan",
       "meta": {
         "word_id": "1D",
+        "answer": "SHARMA",
+        "article_id": "e114f039c699",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "2D",
+        "answer": "RANA",
+        "article_id": "aff8667dcda0",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": true
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "3A",
+        "answer": "AVENGERS",
+        "article_id": "c00b30a8e88b",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "4D",
+        "answer": "SINDHU",
+        "article_id": "6befa0f26aba",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "5D",
         "answer": "GAUBA",
         "article_id": "123d4ba885d8",
         "topic": "current_affairs",
@@ -803,76 +883,76 @@
       "round": 3,
       "persona": "sports_fan",
       "meta": {
-        "word_id": "2A",
-        "answer": "ARORA",
-        "article_id": "858c5fb4d9a9",
+        "word_id": "6A",
+        "answer": "ARBAAZ",
+        "article_id": "11f6ec4a7073",
         "topic": "entertainment",
-        "level": 1,
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "sports_fan",
+      "meta": {
+        "word_id": "7A",
+        "answer": "ARYAN",
+        "article_id": "676ddd2ae34d",
+        "topic": "entertainment",
+        "level": 3,
         "kind": "proper",
         "in_headline": true,
         "length": 5,
-        "checked_ratio": 0.4
+        "checked_ratio": 0.2
       },
       "solved": true
     },
     {
       "round": 3,
-      "persona": "sports_fan",
+      "persona": "entertainment_fan",
       "meta": {
-        "word_id": "2D",
-        "answer": "AAP",
-        "article_id": "d0b47f905c6d",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "3D",
-        "answer": "GLAZER",
-        "article_id": "d2f521d6f458",
-        "topic": "sports",
+        "word_id": "1A",
+        "answer": "SHERWANI",
+        "article_id": "6ecd897394af",
+        "topic": "entertainment",
         "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "entertainment_fan",
+      "meta": {
+        "word_id": "1D",
+        "answer": "SHARMA",
+        "article_id": "e114f039c699",
+        "topic": "other",
+        "level": 2,
         "kind": "proper",
         "in_headline": false,
         "length": 6,
-        "checked_ratio": 0.16666666666666666
+        "checked_ratio": 0.5
       },
-      "solved": true
+      "solved": false
     },
     {
       "round": 3,
-      "persona": "sports_fan",
+      "persona": "entertainment_fan",
       "meta": {
-        "word_id": "4A",
-        "answer": "BJP",
-        "article_id": "5bd3a6de5217",
-        "topic": "current_affairs",
-        "level": 1,
+        "word_id": "2D",
+        "answer": "RANA",
+        "article_id": "aff8667dcda0",
+        "topic": "sports",
+        "level": 2,
         "kind": "proper",
-        "in_headline": true,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "sports_fan",
-      "meta": {
-        "word_id": "5D",
-        "answer": "JOGI",
-        "article_id": "bb8da6263913",
-        "topic": "entertainment",
-        "level": 1,
-        "kind": "common",
         "in_headline": false,
         "length": 4,
         "checked_ratio": 0.5
@@ -881,41 +961,41 @@
     },
     {
       "round": 3,
-      "persona": "sports_fan",
+      "persona": "entertainment_fan",
       "meta": {
-        "word_id": "6A",
-        "answer": "ARBAAZ",
-        "article_id": "11f6ec4a7073",
+        "word_id": "3A",
+        "answer": "AVENGERS",
+        "article_id": "c00b30a8e88b",
         "topic": "entertainment",
-        "level": 1,
+        "level": 3,
         "kind": "proper",
         "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.3333333333333333
+        "length": 8,
+        "checked_ratio": 0.375
       },
-      "solved": true
+      "solved": false
     },
     {
       "round": 3,
-      "persona": "sports_fan",
+      "persona": "entertainment_fan",
       "meta": {
-        "word_id": "7A",
-        "answer": "JINNAH",
-        "article_id": "0e0ca4b571c6",
-        "topic": "current_affairs",
+        "word_id": "4D",
+        "answer": "SINDHU",
+        "article_id": "6befa0f26aba",
+        "topic": "other",
         "level": 1,
         "kind": "proper",
         "in_headline": true,
         "length": 6,
         "checked_ratio": 0.16666666666666666
       },
-      "solved": true
+      "solved": false
     },
     {
       "round": 3,
       "persona": "entertainment_fan",
       "meta": {
-        "word_id": "1D",
+        "word_id": "5D",
         "answer": "GAUBA",
         "article_id": "123d4ba885d8",
         "topic": "current_affairs",
@@ -931,91 +1011,11 @@
       "round": 3,
       "persona": "entertainment_fan",
       "meta": {
-        "word_id": "2A",
-        "answer": "ARORA",
-        "article_id": "858c5fb4d9a9",
-        "topic": "entertainment",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.4
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "2D",
-        "answer": "AAP",
-        "article_id": "d0b47f905c6d",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "3D",
-        "answer": "GLAZER",
-        "article_id": "d2f521d6f458",
-        "topic": "sports",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 6,
-        "checked_ratio": 0.16666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "4A",
-        "answer": "BJP",
-        "article_id": "5bd3a6de5217",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "entertainment_fan",
-      "meta": {
-        "word_id": "5D",
-        "answer": "JOGI",
-        "article_id": "bb8da6263913",
-        "topic": "entertainment",
-        "level": 1,
-        "kind": "common",
-        "in_headline": false,
-        "length": 4,
-        "checked_ratio": 0.5
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "entertainment_fan",
-      "meta": {
         "word_id": "6A",
         "answer": "ARBAAZ",
         "article_id": "11f6ec4a7073",
         "topic": "entertainment",
-        "level": 1,
+        "level": 3,
         "kind": "proper",
         "in_headline": true,
         "length": 6,
@@ -1028,14 +1028,14 @@
       "persona": "entertainment_fan",
       "meta": {
         "word_id": "7A",
-        "answer": "JINNAH",
-        "article_id": "0e0ca4b571c6",
-        "topic": "current_affairs",
-        "level": 1,
+        "answer": "ARYAN",
+        "article_id": "676ddd2ae34d",
+        "topic": "entertainment",
+        "level": 3,
         "kind": "proper",
         "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.16666666666666666
+        "length": 5,
+        "checked_ratio": 0.2
       },
       "solved": true
     },
@@ -1043,7 +1043,87 @@
       "round": 3,
       "persona": "current_affairs_fan",
       "meta": {
+        "word_id": "1A",
+        "answer": "SHERWANI",
+        "article_id": "6ecd897394af",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "meta": {
         "word_id": "1D",
+        "answer": "SHARMA",
+        "article_id": "e114f039c699",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "2D",
+        "answer": "RANA",
+        "article_id": "aff8667dcda0",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "3A",
+        "answer": "AVENGERS",
+        "article_id": "c00b30a8e88b",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "4D",
+        "answer": "SINDHU",
+        "article_id": "6befa0f26aba",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      "solved": false
+    },
+    {
+      "round": 3,
+      "persona": "current_affairs_fan",
+      "meta": {
+        "word_id": "5D",
         "answer": "GAUBA",
         "article_id": "123d4ba885d8",
         "topic": "current_affairs",
@@ -1059,111 +1139,31 @@
       "round": 3,
       "persona": "current_affairs_fan",
       "meta": {
-        "word_id": "2A",
-        "answer": "ARORA",
-        "article_id": "858c5fb4d9a9",
-        "topic": "entertainment",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 5,
-        "checked_ratio": 0.4
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "2D",
-        "answer": "AAP",
-        "article_id": "d0b47f905c6d",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "3D",
-        "answer": "GLAZER",
-        "article_id": "d2f521d6f458",
-        "topic": "sports",
-        "level": 3,
-        "kind": "proper",
-        "in_headline": false,
-        "length": 6,
-        "checked_ratio": 0.16666666666666666
-      },
-      "solved": false
-    },
-    {
-      "round": 3,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "4A",
-        "answer": "BJP",
-        "article_id": "5bd3a6de5217",
-        "topic": "current_affairs",
-        "level": 1,
-        "kind": "proper",
-        "in_headline": true,
-        "length": 3,
-        "checked_ratio": 0.6666666666666666
-      },
-      "solved": true
-    },
-    {
-      "round": 3,
-      "persona": "current_affairs_fan",
-      "meta": {
-        "word_id": "5D",
-        "answer": "JOGI",
-        "article_id": "bb8da6263913",
-        "topic": "entertainment",
-        "level": 1,
-        "kind": "common",
-        "in_headline": false,
-        "length": 4,
-        "checked_ratio": 0.5
-      },
-      "solved": false
-    },
-    {
-      "round": 3,
-      "persona": "current_affairs_fan",
-      "meta": {
         "word_id": "6A",
         "answer": "ARBAAZ",
         "article_id": "11f6ec4a7073",
         "topic": "entertainment",
-        "level": 1,
+        "level": 3,
         "kind": "proper",
         "in_headline": true,
         "length": 6,
         "checked_ratio": 0.3333333333333333
       },
-      "solved": true
+      "solved": false
     },
     {
       "round": 3,
       "persona": "current_affairs_fan",
       "meta": {
         "word_id": "7A",
-        "answer": "JINNAH",
-        "article_id": "0e0ca4b571c6",
-        "topic": "current_affairs",
-        "level": 1,
+        "answer": "ARYAN",
+        "article_id": "676ddd2ae34d",
+        "topic": "entertainment",
+        "level": 3,
         "kind": "proper",
         "in_headline": true,
-        "length": 6,
-        "checked_ratio": 0.16666666666666666
+        "length": 5,
+        "checked_ratio": 0.2
       },
       "solved": true
     }
@@ -1171,19 +1171,12 @@
   "playbook": [
     {
       "id": "r1",
-      "text": "Avoid overly metaphorical or abstract clues for level 3 common words to prevent incorrect guesses.",
+      "text": "When writing level 2 clues for proper nouns, include a unique identifier (like a specific role or achievement) to prevent ambiguity.",
       "evidence": [
-        "1D"
+        "1D",
+        "2D"
       ],
-      "added_round": 2
-    },
-    {
-      "id": "r2",
-      "text": "For level 2 proper noun clues, ensure the identifying detail is prominent enough to be found in a headline.",
-      "evidence": [
-        "6A"
-      ],
-      "added_round": 2
+      "added_round": 3
     }
   ]
 }
