@@ -58,6 +58,8 @@ make demo       # the whole loop on made-up news with a simulated player, a few 
 
 To play the final puzzles, open `web/index.html` in a browser. No server is needed.
 
+![The play page: a part-solved crossword, its clues, and solved words in the colour of their topic](docs/play-page.png)
+
 For the real run you need a model behind an OpenAI-compatible address. Either:
 
 - **Modal**, with your own account (its free monthly credit is enough). Follow the first-time steps in

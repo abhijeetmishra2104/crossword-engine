@@ -17,13 +17,13 @@ Not taken: the logo, the mascot, artwork or wording. The page must not pass as d
 | Question | Answer |
 |---|---|
 | Form | still one file, opened from disk, nothing from the network |
-| Grid | only the letter cells are drawn, as light tiles on the dark base. No black squares |
+| Grid | letter cells are light tiles; empty cells are barely lighter than the dark base. No black squares |
 | Selected word | pale orange tiles, solid orange for the current letter |
 | Solved word | its tiles take the topic's colour: sports blue, entertainment pink, current affairs green, other grey |
 | Orange | only for where you are and the main button |
 | Current clue | a large bar directly above the grid, with previous and next |
 | Puzzles | the packed days as a row of tabs |
-| Progress | eight segments, one per word, in the topic's colour once solved |
+| Progress | your own row at the top of the score table: one square per word, in the topic's colour once solved |
 | End of game | your score beside the three fans' scores on the same puzzle, and a way to watch each of them |
 | Replay | stays, and can play by itself as well as step |
 | Motion | 120 to 220 ms, only as a response to an action: key press, right word, wrong word. None with reduced motion |
