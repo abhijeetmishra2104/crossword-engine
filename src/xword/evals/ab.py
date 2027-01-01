@@ -73,10 +73,10 @@ def load_versions(versions: Sequence[int], out_dir: Path) -> dict[int, CreatorSt
 
 def evaluate(
     versions: Sequence[int], dates: Sequence[str], seeds: Sequence[int], *,
-    out_dir: str | Path = "outputs", tools: Tools | None = None,
+    out_dir: str | Path = "outputs", folder: str = "eval", tools: Tools | None = None,
     report: Callable[[EvalRow], None] = lambda row: None,
 ) -> list[EvalRow]:
-    """One puzzle per version, day and seed. The puzzles go to `<out_dir>/eval/`."""
+    """One puzzle per version, day and seed. The puzzles go to `<out_dir>/<folder>/`."""
     out_dir = Path(out_dir)
     states = load_versions(versions, out_dir)
     tools = tools or live_tools()
@@ -91,7 +91,7 @@ def evaluate(
                 row = make_row(result, version, seed)
                 if rows and row.player_fingerprint != rows[0].player_fingerprint:
                     raise RuntimeError("the player changed during the evaluation")
-                save_round(result, out_dir / "eval")
+                save_round(result, out_dir / folder)
                 rows.append(row)
                 report(row)
     return rows
