@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "eval-v0-2026-12-09-s1",
+  "news_date": "2026-12-09",
+  "grid": [
+    "####G###G",
+    "###GUMANI",
+    "#H##K###L",
+    "BADGE###L",
+    "#R##S#M##",
+    "#PICHAI##",
+    "######N##",
+    "######I##",
+    "#PEEVES##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "GUKESH",
+      "clue": "Chess player trailing 5.0-7.0 after a loss in the 12th game",
+      "topic": "sports",
+      "source": {
+        "title": "‘Disaster for Gukesh…’: Anand on world champion’s 12th game loss against Sindarov",
+        "url": "https://indianexpress.com/article/sports/chess/disaster-for-gukesh-anand-on-world-champions-12th-game-loss-against-sindarov-10998622/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GILL",
+      "clue": "He bypassed Rohit Sharma when naming his ideal lineup",
+      "topic": "sports",
+      "source": {
+        "title": "Who does Shubman Gill think has the best pull shot? Hint: It’s not Rohit Sharma",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-pull-shot-india-captain-rohit-sharma-ricky-ponting-10998568/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "GUMANI",
+      "clue": "Part of the 59-km line expansion in West Bengal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cabinet approves Rs 5,451 crore railway project to improve connectivity in West Bengal",
+        "url": "https://indianexpress.com/article/business/indian-railways-west-bengal-routes-gumani-farakka-malda-expansion-approved-10998555/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "HARP",
+      "clue": "Woman who spoke at the 2020 Republican National Convention",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Did Trump save aide Natalie Harp’s life? Her cancer story under scrutiny: Report",
+        "url": "https://indianexpress.com/article/world/us-news/natalie-harp-donald-trump-aide-cancer-story-right-to-try-investigation-10998919/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BADGE",
+      "clue": "Small item used to reveal a character's background",
+      "topic": "entertainment",
+      "source": {
+        "title": "Makkal Kaavalan director Santhosh Kumar thanks audience amid CBFC row: ‘Belief in humanity’",
+        "url": "https://indianexpress.com/article/entertainment/tamil/makkal-kaavalan-director-santhosh-kumar-thanks-audience-amid-cbfc-row-10998628/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "MINIS",
+      "clue": "Specialised co-worker AI agents introduced for personal and team tasks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google expands Gemini agent across Workspace globally, with more model choice",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-expands-gemini-agent-workspace-globally-10998669/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "PICHAI",
+      "clue": "Leader who noted a shift in how 1 billion people use Gemini",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google expands Gemini agent across Workspace globally, with more model choice",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-expands-gemini-agent-workspace-globally-10998669/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "PEEVES",
+      "clue": "Poltergeist making a long-awaited debut in the new series",
+      "topic": "entertainment",
+      "source": {
+        "title": "Peeves, Hermione’s muggle home, Dumbledore’s secret: What makes the Harry Potter show new",
+        "url": "https://indianexpress.com/article/entertainment/web-series/harry-potter-and-the-philosophers-stone-final-trailer-dumbledore-secret-10998107/",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "SPIRIT"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "8A",
+          "guess": "PEEVES"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "3A",
+          "guess": "GUMANI"
+        },
+        {
+          "word": "4D",
+          "guess": "HARP"
+        },
+        {
+          "word": "6D",
+          "guess": "MINIS"
+        },
+        {
+          "word": "7A",
+          "guess": "PICHAI"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

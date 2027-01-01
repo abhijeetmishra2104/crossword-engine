@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-19-s1",
+  "news_date": "2026-12-19",
+  "grid": [
+    "#######N#",
+    "#H##AKRAM",
+    "FOG##O#V#",
+    "#W###H#Y#",
+    "#AKMAL#A#",
+    "#R#I#I###",
+    "#D#R#####",
+    "###Z#####",
+    "#KHAN####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "NAVYA",
+      "clue": "One of 181 students at the Saturday convocation ceremony",
+      "topic": "entertainment",
+      "source": {
+        "title": "Navya Naveli Nanda graduates from IIM Ahmedabad; Jaya Bachchan, Shweta, Agastya attend ceremony",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/navya-naveli-nanda-graduates-from-iim-ahmedabad-jaya-bachchan-shweta-agastya-attend-ceremony-11012897/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "HOWARD",
+      "clue": "First actor to play Colonel James Rhodes",
+      "topic": "entertainment",
+      "source": {
+        "title": "When Terrence Howard claimed he gave $100 million to Robert Downey Jr and lost MCU role",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/terrence-howard-gave-100-million-dollars-robert-downey-jr-lost-mcu-role-iron-man-11008524/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "AKRAM",
+      "clue": "All-rounder who spoke to reporters at the ILT20",
+      "topic": "sports",
+      "source": {
+        "title": "What is Wasim Akram’s advice to coach Sooryavanshi: ‘Not change the way…’",
+        "url": "https://indianexpress.com/article/sports/cricket/what-is-wasim-akrams-advice-to-coaching-sooryavanshi-not-change-the-way-11012376/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "KOHLI",
+      "clue": "Batter facing a USD 50 million upfront offer",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli gets a PSL ‘offer’ from team owner who bought Mitchell Marsh",
+        "url": "https://indianexpress.com/article/sports/cricket/pakistan-hyderabad-kingsmen-owner-fawad-sarwar-50-million-psl-offer-virat-kohli-11012310/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "FOG",
+      "clue": "Obstacle at the airport preventing the scheduled speaker from arriving",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress looks to Haridwar to challenge BJP in Uttarakhand, but Kharge’s absence takes centre stage",
+        "url": "https://indianexpress.com/article/india/fog-grounds-mallikarjun-kharge-greater-noida-misses-uttarakhand-roorkee-rally-sabotage-claims-11013026/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "AKMAL",
+      "clue": "Ex-wicketkeeper who claims retaliatory bans hurt the IPL brand",
+      "topic": "sports",
+      "source": {
+        "title": "‘They have made such a big brand weaker’: Akmal on IPL banning PSL signings",
+        "url": "https://indianexpress.com/article/sports/cricket/kamran-akmal-ipl-brand-weaker-psl-players-ban-11012338/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "MIRZA",
+      "clue": "Surname adopted from her mother's second husband",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dia Mirza on how her parents’ divorce shaped her relationships: ‘I put up with a lot of things’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/dia-mirza-on-how-her-parents-divorce-shaped-her-relationships-i-put-up-with-a-lot-of-things-11012742/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "KHAN",
+      "clue": "Star of the action thriller that sold 2.09 lakh tickets",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film beats Jawan, sells 2.09 lakh tickets, earns Rs 8.34 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-beats-jawan-sells-2-09-lakh-tickets-earns-rs-8-34-cr-11012648/",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AKRAM"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6A",
+          "guess": "AKMAL"
+        },
+        {
+          "word": "8A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7D",
+          "guess": "MIRZA"
+        },
+        {
+          "word": "1D",
+          "guess": "NAVYA"
+        },
+        {
+          "word": "5A",
+          "guess": "FOG"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NAVYA"
+        },
+        {
+          "word": "2D",
+          "guess": "HOWARD"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6A",
+          "guess": "AKMAL"
+        },
+        {
+          "word": "7D",
+          "guess": "MIRZA"
+        },
+        {
+          "word": "8A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "FOG"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NAVYA"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
+          "guess": "FOG"
+        },
+        {
+          "word": "6A",
+          "guess": "AKMAL"
+        },
+        {
+          "word": "8A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

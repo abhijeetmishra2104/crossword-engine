@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-06-s1",
+  "news_date": "2026-12-06",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "B########",
+        "A##S####P",
+        "C#MODI##A",
+        "H##R##E#W",
+        "C##I##E#A",
+        "H##AKHTAR",
+        "ARIN##H##",
+        "N##O#DAR#"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "BACHCHAN",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "SORIANO",
+          "direction": "down",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "PAWAR",
+          "direction": "down",
+          "row": 3,
+          "col": 9
+        },
+        {
+          "id": "4A",
+          "answer": "MODI",
+          "direction": "across",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "5D",
+          "answer": "EETHA",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "6A",
+          "answer": "AKHTAR",
+          "direction": "across",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "id": "7A",
+          "answer": "ARIN",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "DAR",
+          "direction": "across",
+          "row": 9,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "BACHCHAN": 1,
+        "SORIANO": 3,
+        "PAWAR": 1,
+        "MODI": 1,
+        "EETHA": 2,
+        "AKHTAR": 3,
+        "ARIN": 2,
+        "DAR": 1
+      },
+      "score": 1.344444
+    },
+    "levels": {
+      "BACHCHAN": 2,
+      "SORIANO": 2,
+      "PAWAR": 2,
+      "MODI": 2,
+      "EETHA": 2,
+      "AKHTAR": 2,
+      "ARIN": 1,
+      "DAR": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "BACHCHAN",
+        "article_id": "5fc375b897f5",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.125
+      },
+      {
+        "word_id": "2D",
+        "answer": "SORIANO",
+        "article_id": "a7f228343516",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "3D",
+        "answer": "PAWAR",
+        "article_id": "188324c3a547",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4A",
+        "answer": "MODI",
+        "article_id": "fae70f94add0",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "5D",
+        "answer": "EETHA",
+        "article_id": "39ae0c69fd51",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "AKHTAR",
+        "article_id": "631be7ea39cb",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "ARIN",
+        "article_id": "4fbd7c42ec07",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "DAR",
+        "article_id": "89991b5ffdb7",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.239874177072174,
+      "entertainment_fan": 5.309878588198881,
+      "current_affairs_fan": 5.124249178453445
+    },
+    "band_prob": {
+      "sports_fan": 0.5869950742802958,
+      "entertainment_fan": 0.6632445755347665,
+      "current_affairs_fan": 0.6481428281361445
+    },
+    "objective": -1.2458379340897523,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

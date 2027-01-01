@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-11-24-s1",
+  "news_date": "2026-11-24",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#######M#",
+        "DOOM##COX",
+        "H###A##D#",
+        "ANTHROPIC",
+        "N###Y####",
+        "U#Y#A####",
+        "S#O######",
+        "HARBHAJAN",
+        "##O######"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "2A",
+          "answer": "DOOM",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "DHANUSH",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3A",
+          "answer": "COX",
+          "direction": "across",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "id": "4D",
+          "answer": "ARYA",
+          "direction": "down",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "5A",
+          "answer": "ANTHROPIC",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "YORO",
+          "direction": "down",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "7A",
+          "answer": "HARBHAJAN",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "MODI": 2,
+        "DOOM": 1,
+        "DHANUSH": 3,
+        "COX": 1,
+        "ARYA": 1,
+        "ANTHROPIC": 3,
+        "YORO": 1,
+        "HARBHAJAN": 2
+      },
+      "score": 1.378378
+    },
+    "levels": {
+      "MODI": 1,
+      "DOOM": 2,
+      "DHANUSH": 2,
+      "COX": 1,
+      "ARYA": 1,
+      "ANTHROPIC": 2,
+      "YORO": 1,
+      "HARBHAJAN": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "MODI",
+        "article_id": "f3538b525054",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2A",
+        "answer": "DOOM",
+        "article_id": "3d8a8a0d2c5b",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "DHANUSH",
+        "article_id": "2de069c7baf0",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "3A",
+        "answer": "COX",
+        "article_id": "b9fca86280be",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4D",
+        "answer": "ARYA",
+        "article_id": "04b9ac80b0ae",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "5A",
+        "answer": "ANTHROPIC",
+        "article_id": "df8a8ca73b5c",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "6D",
+        "answer": "YORO",
+        "article_id": "70474e4be0f9",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "HARBHAJAN",
+        "article_id": "e8f664945ccb",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.2222222222222222
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.089893200967779,
+      "entertainment_fan": 4.87303838644027,
+      "current_affairs_fan": 5.032917830786275
+    },
+    "band_prob": {
+      "sports_fan": 0.6300608431791637,
+      "entertainment_fan": 0.5988442679707167,
+      "current_affairs_fan": 0.6068035400561522
+    },
+    "objective": -1.340102523550652,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

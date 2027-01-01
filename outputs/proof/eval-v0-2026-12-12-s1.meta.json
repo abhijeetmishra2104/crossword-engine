@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v0-2026-12-12-s1",
+  "news_date": "2026-12-12",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "######J##",
+        "G####HAWK",
+        "AMCA##D##",
+        "R#H#M#D##",
+        "GHAZIPUR#",
+        "##R#S####",
+        "SMASHES##",
+        "##N#I####",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "JADDU",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "2D",
+          "answer": "GARG",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3A",
+          "answer": "HAWK",
+          "direction": "across",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "AMCA",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "CHARAN",
+          "direction": "down",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "6D",
+          "answer": "MISHI",
+          "direction": "down",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "GHAZIPUR",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "SMASHES",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "JADDU": 2,
+        "GARG": 2,
+        "HAWK": 1,
+        "AMCA": 2,
+        "CHARAN": 3,
+        "MISHI": 2,
+        "GHAZIPUR": 4,
+        "SMASHES": 2
+      },
+      "score": 1.473856
+    },
+    "levels": {
+      "JADDU": 2,
+      "GARG": 3,
+      "HAWK": 1,
+      "AMCA": 2,
+      "CHARAN": 3,
+      "MISHI": 1,
+      "GHAZIPUR": 2,
+      "SMASHES": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "JADDU",
+        "article_id": "e600ff1b2df8",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2D",
+        "answer": "GARG",
+        "article_id": "17baaa71c9c2",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "HAWK",
+        "article_id": "05bd3ab55e61",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4A",
+        "answer": "AMCA",
+        "article_id": "458a93572a5f",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "CHARAN",
+        "article_id": "454f6a13509b",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "MISHI",
+        "article_id": "9c56f6c00b3c",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "GHAZIPUR",
+        "article_id": "453dd35565c0",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "SMASHES",
+        "article_id": "3ea469480fa3",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2056387669713495,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "CURRY": "The answer 'CURRY' is too generic; 'DUCK' would be the specific item they crave."
+  },
+  "clue_problems": {}
+}

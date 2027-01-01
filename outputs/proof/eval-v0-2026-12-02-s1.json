@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v0-2026-12-02-s1",
+  "news_date": "2026-12-02",
+  "grid": [
+    "#########",
+    "A########",
+    "U##D#C###",
+    "T##E#ERGO",
+    "U##F#I#U#",
+    "MODI#L#K#",
+    "N##CAINE#",
+    "###I#N#S#",
+    "###T#GOH#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "AUTUMN",
+      "clue": "Word in the name of the Bengali-English film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Michael Caine’s Indian debut that never happened: Made by Kerala Story director, co-starring Mithun",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/michael-caines-indian-debut-that-never-happened-made-by-kerala-story-director-co-starring-mithun-10987915/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "DEFICIT",
+      "clue": "What must be overcome one game at a time",
+      "topic": "sports",
+      "source": {
+        "title": "Vishy Anand’s advice for Gukesh: ‘Don’t care about mathematical possibilities’",
+        "url": "https://indianexpress.com/article/sports/chess/vishy-anand-advice-gukesh-sindarov-world-chess-championship-10988576/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "CEILING",
+      "clue": "The high limit mentioned by Gill regarding the team's potential",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill says India ‘could’ve pushed more’ in dressing room address after NZ draw",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-new-zealand-couldve-pushed-more-dressing-room-10988261/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "ERGO",
+      "clue": "Artificial intelligence designed to manage complex software development",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "GUKESH",
+      "clue": "Grandmaster receiving advice to ignore mathematical possibilities",
+      "topic": "sports",
+      "source": {
+        "title": "Vishy Anand’s advice for Gukesh: ‘Don’t care about mathematical possibilities’",
+        "url": "https://indianexpress.com/article/sports/chess/vishy-anand-advice-gukesh-sindarov-world-chess-championship-10988576/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Prime Minister who called the bill an empowerment agenda",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Bill 2026 passed: How Lok Sabha seats could rise from 543 to 824 | Interactive",
+        "url": "https://indianexpress.com/article/india/delimitation-bill-2026-womens-reservation-lok-sabha-seats-explained-10988870/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "CAINE",
+      "clue": "Actor who played the loyal butler Alfred in The Dark Knight",
+      "topic": "entertainment",
+      "source": {
+        "title": "Michael Caine’s Indian debut that never happened: Made by Kerala Story director, co-starring Mithun",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/michael-caines-indian-debut-that-never-happened-made-by-kerala-story-director-co-starring-mithun-10987915/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "GOH",
+      "clue": "Badminton Asia secretary general who discussed the tournament format",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton Asia secy says 3-match Thomas & Uber Cup ‘punishes’ all-round strength",
+        "url": "https://indianexpress.com/article/sports/badminton/badminton-asia-secy-says-3-match-thomas-uber-cup-punishes-strength-10988700/",
+        "published_date": "2026-12-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEFICIT"
+        },
+        {
+          "word": "3D",
+          "guess": "CEILING"
+        },
+        {
+          "word": "5D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "GOH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AUTUMN"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "CAINE"
+        },
+        {
+          "word": "8A",
+          "guess": "LEE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ERGO"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

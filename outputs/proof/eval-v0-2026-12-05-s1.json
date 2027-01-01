@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-05-s1",
+  "news_date": "2026-12-05",
+  "grid": [
+    "###S#K###",
+    "##JAGAN##",
+    "###L#S###",
+    "#GAMBHIR#",
+    "S##A#M###",
+    "THANDEL##",
+    "E#A##R###",
+    "A#P#YADAV",
+    "D########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SALMAN",
+      "clue": "Star who recently visited a theatre to surprise followers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan surprises fans with Maatrubhumi theatre visit, female fan kisses him on cheek. Video",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-surprises-fans-with-maatrubhumi-theatre-visit-female-fan-kisses-him-on-cheek-video-10992707/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "KASHMERA",
+      "clue": "One side of a pair who described herself as a gunda",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kashmera Shah on 14-year feud and patch-up with Sunita Ahuja: ‘She’s a don, I’m a gunda’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kashmera-on-rift-and-patchup-with-sunita-ahuja-says-she-is-don-i-am-gunda-10992935/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "JAGAN",
+      "clue": "Father of Pradeep who wanted to make films in Bombay",
+      "topic": "entertainment",
+      "source": {
+        "title": "Before Maatrubhumi, a film on Indo-China war was never allowed to release",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/before-maatrubhumi-a-film-on-indo-china-war-was-never-allowed-to-release-10991302/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "GAMBHIR",
+      "clue": "Coach who avoids a superstar culture",
+      "topic": "sports",
+      "source": {
+        "title": "Former CSK player praises Gambhir: ‘Only one who can look the senior players face to face and present them with facts’",
+        "url": "https://indianexpress.com/article/sports/cricket/subramaniam-badrinath-gautam-gambhir-senior-players-facts-10992581/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "STEAD",
+      "clue": "Man who brought a new culture to the Andhra side",
+      "topic": "sports",
+      "source": {
+        "title": "How a former New Zealand coach transformed the Andhra T20 team",
+        "url": "https://indianexpress.com/article/sports/cricket/how-a-former-new-zealand-coach-transformed-the-andhra-t20-team-10993185/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "THANDEL",
+      "clue": "Film with an opening similar to Vrushakarma",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vrushakarma Box Office Day 1: Naga Chaitanya film surpasses Maatrubhumi, earns Rs 18 cr",
+        "url": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-box-office-collection-day-1-naga-chaitanya-film-earns-rs-18-crore-surpasses-maatrubhumi-10992495/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "AAP",
+      "clue": "Political group winning 44 of the 52 municipal wards",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Punjab civic repolls sweep give AAP shot in the arm ahead of Assembly elections",
+        "url": "https://indianexpress.com/article/political-pulse/punjab-civic-repoll-results-aap-wins-44-of-52-wards-sad-draws-blank-10992894/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "YADAV",
+      "clue": "Samajwadi Party president accusing the BJP of fleecing passengers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Train waiting lists, Rs 25,000 airfares’: Akhilesh Yadav accuses BJP of fleecing passengers amid wedding season",
+        "url": "https://indianexpress.com/article/india/akhilesh-yadav-bjp-train-waiting-lists-airfares-wedding-season-10993245/",
+        "published_date": "2026-12-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "KASHMERA"
+        },
+        {
+          "word": "4A",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5D",
+          "guess": "STEAD"
+        },
+        {
+          "word": "7D",
+          "guess": "DMK"
+        },
+        {
+          "word": "8A",
+          "guess": "YADAV"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "3A",
+          "guess": "JAGAN"
+        },
+        {
+          "word": "7D",
+          "guess": "DMK"
+        },
+        {
+          "word": "8A",
+          "guess": "YADAV"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "KASHMERA"
+        },
+        {
+          "word": "7D",
+          "guess": "AAP"
+        },
+        {
+          "word": "8A",
+          "guess": "YADAV"
+        },
+        {
+          "word": "5D",
+          "guess": "COACH"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

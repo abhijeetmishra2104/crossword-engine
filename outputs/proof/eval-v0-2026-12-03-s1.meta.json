@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-03-s1",
+  "news_date": "2026-12-03",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "####C#G##",
+        "####HUANG",
+        "#M##A#N#U",
+        "FAUZI#D#K",
+        "#M##T#H#E",
+        "KIRMANI#S",
+        "#T##N###H",
+        "#H##Y####",
+        "HAMZA####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "CHAITANYA",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "2D",
+          "answer": "GANDHI",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "3A",
+          "answer": "HUANG",
+          "direction": "across",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "4D",
+          "answer": "GUKESH",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "5D",
+          "answer": "MAMITHA",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "6A",
+          "answer": "FAUZI",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "KIRMANI",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "HAMZA",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "CHAITANYA": 4,
+        "GANDHI": 2,
+        "HUANG": 3,
+        "GUKESH": 1,
+        "MAMITHA": 3,
+        "FAUZI": 2,
+        "KIRMANI": 3,
+        "HAMZA": 2
+      },
+      "score": 1.5
+    },
+    "levels": {
+      "CHAITANYA": 2,
+      "GANDHI": 3,
+      "HUANG": 1,
+      "GUKESH": 2,
+      "MAMITHA": 3,
+      "FAUZI": 1,
+      "KIRMANI": 2,
+      "HAMZA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "CHAITANYA",
+        "article_id": "1b5d56e7c2fc",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.4444444444444444
+      },
+      {
+        "word_id": "2D",
+        "answer": "GANDHI",
+        "article_id": "cc878e6602f2",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3A",
+        "answer": "HUANG",
+        "article_id": "30c482ed02b4",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "4D",
+        "answer": "GUKESH",
+        "article_id": "14d3817185e0",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "5D",
+        "answer": "MAMITHA",
+        "article_id": "4db809f1a070",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "6A",
+        "answer": "FAUZI",
+        "article_id": "15dfcc0395ff",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "KIRMANI",
+        "article_id": "74d3173335ca",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "8A",
+        "answer": "HAMZA",
+        "article_id": "bfe932b73ca1",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.1968227940655356,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

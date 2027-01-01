@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v0-2026-11-26-s1",
+  "news_date": "2026-11-26",
+  "grid": [
+    "#########",
+    "#####B###",
+    "###KHARGE",
+    "#K###N#I#",
+    "#IBM#C#L#",
+    "#S#I#R#L#",
+    "#HORROR##",
+    "#A#Z#F###",
+    "INFANTINO"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "BANCROFT",
+      "clue": "Cricketer handed a nine-month ban following the investigation",
+      "topic": "sports",
+      "source": {
+        "title": "‘I am a feather duster. The job is for others’: Former CA CEO James Sutherland on Sandpaper Gate",
+        "url": "https://indianexpress.com/article/sports/cricket/cricket-australia-ceo-sandpapergate-ball-tampering-james-sutherland-10979753/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "KHARGE",
+      "clue": "He advised against making repeated public statements",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Imran Masood’s ‘servant’ jibe, Congress chief’s ‘work on the ground’ message: 5 points",
+        "url": "https://indianexpress.com/article/india/congress-sp-seat-sharing-up-mallikarjun-kharge-imran-masood-servant-row-work-on-the-ground-10979863/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "GILL",
+      "clue": "India captain who missed a century by two runs",
+      "topic": "sports",
+      "source": {
+        "title": "India vs New Zealand 2nd Test Live Streaming: When and Where to Watch IND vs NZ Match Live on TV and Online",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-new-zealand-2nd-test-live-streaming-when-and-where-to-watch-ind-vs-nz-match-live-on-tv-and-online-10979620/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "KISHAN",
+      "clue": "Guest who brought a specific tadka to the gourmet show",
+      "topic": "entertainment",
+      "source": {
+        "title": "Koffee with Karan 9: Karan Johar’s gourmet show could’ve done with more Ravi Kishan tadka",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/koffee-with-karan-season-9-karan-johar-gourmet-show-ravi-kishan-tadka-10979306/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "IBM",
+      "clue": "Employer ending green card support for many foreign workers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IBM ends US visa sponsorship, hundreds of Indians face exit",
+        "url": "https://indianexpress.com/article/world/us-news/ibm-ends-h-1b-green-card-sponsorship-for-most-us-consulting-roles-impact-on-indians-10979852/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "MIRZA",
+      "clue": "Actress starring in the Indian adaptation of House",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dr Hassan trailer: Nawazuddin Siddiqui steps into Hugh Laurie’s shoes for House adaptation",
+        "url": "https://indianexpress.com/article/entertainment/web-series/dr-hassan-trailer-nawazuddin-siddiqui-indian-house-adaptation-watch-trailer-10979747/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "HORROR",
+      "clue": "Genre that the actress describes herself as a fan of",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The Khans are like family’: Larissa Bonesi opens up about her bond with Aryan Khan, Shah Rukh",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/larissa-bonesi-bond-aryan-khan-shah-rukh-khan-my-family-10979317/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "INFANTINO",
+      "clue": "FIFA President facing a cyber attack",
+      "topic": "sports",
+      "source": {
+        "title": "FIFA victim of cyber attack, files related to World Cup stake selloff unaffected",
+        "url": "https://indianexpress.com/article/sports/football/fifa-cyber-attack-files-world-cup-stake-selloff-unaffected-10979810/",
+        "published_date": "2026-11-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BANCROFT"
+        },
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "6D",
+          "guess": "REEMA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MIRZA"
+        },
+        {
+          "word": "7A",
+          "guess": "HORROR"
+        },
+        {
+          "word": "4D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "5A",
+          "guess": "IBM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "5A",
+          "guess": "IBM"
+        },
+        {
+          "word": "4D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

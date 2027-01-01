@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-08-s1",
+  "news_date": "2026-12-08",
+  "grid": [
+    "#####RBI#",
+    "######H##",
+    "##A##PANT",
+    "G#K#G#T##",
+    "O#S#A#I##",
+    "MOHANLAL#",
+    "E#A#D####",
+    "Z#Y#HUDCO",
+    "####I####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "RBI",
+      "clue": "Central bank proposing more transparency for bank loan rates",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI proposes greater transparency in bank loan interest rates",
+        "url": "https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BHATIA",
+      "clue": "Millionaire son-in-law of Lakshmi Mittal",
+      "topic": "sports",
+      "source": {
+        "title": "Amit Bhatia: Businessman leading consortium on Liverpool minority investment",
+        "url": "https://indianexpress.com/article/sports/football/amit-bhatia-1892-holdings-liverpool-minority-investment-10997101/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "AKSHAY",
+      "clue": "Star who has worked with adman Prahlad Kakkar",
+      "topic": "entertainment",
+      "source": {
+        "title": "Akshay Kumar is ‘dead scared’ of wife Twinkle Khanna, says adman Prahlad Kakkar",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/akshay-kumar-dead-scared-of-wife-twinkle-khanna-says-adman-prahlad-kakkar-10996763/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "PANT",
+      "clue": "Delhi captain for the upcoming Vijay Hazare Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare Trophy: Pant to lead Delhi, Aaryavir Sehwag gets maiden senior call",
+        "url": "https://indianexpress.com/article/sports/cricket/vijay-hazare-trophy-rishabh-pant-lead-delhi-aaryavir-sehwag-10996922/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "GOMEZ",
+      "clue": "Actress who solves crimes in the Arconia building",
+      "topic": "entertainment",
+      "source": {
+        "title": "Only Murders In London review: Selena Gomez, Steve Martin, Martin Short, and the plot, go a-wander",
+        "url": "https://indianexpress.com/article/entertainment/web-series/only-murders-in-london-review-selena-gomez-steve-martin-martin-shot-and-the-plot-go-a-wander-10996407/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "GANDHI",
+      "clue": "Politician who met members detained during recent protests",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul Gandhi backs us, says Youth Congress as protests over cross-voting continue",
+        "url": "https://indianexpress.com/article/india/rahul-gandhi-youth-congress-workers-delimitation-bill-protests-10997370/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MOHANLAL",
+      "clue": "Actor who starred in the worldwide hit Drishyam 3",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 5 Malayalam films earned Rs 1,000 cr in 2026, only 6.25% succeeded: ‘Producers lost cars, houses’",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/malayalam-cinema-2026-box-office-crisis-producers-losses-drishyam-3-bethlehem-kudumba-unit-10996316/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "HUDCO",
+      "clue": "Lender providing Rs 5,000 crore for the Dharavi project",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani secures Rs 5,000 crore HUDCO loan for Dharavi redevelopment",
+        "url": "https://indianexpress.com/article/business/adani-hudco-5000-crore-loan-dharavi-redevelopment-10997406/",
+        "published_date": "2026-12-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RBI"
+        },
+        {
+          "word": "2D",
+          "guess": "BHATIA"
+        },
+        {
+          "word": "3D",
+          "guess": "AKSHAY"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "5D",
+          "guess": "REESE"
+        },
+        {
+          "word": "6D",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "8A",
+          "guess": "HUDCO"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RBI"
+        },
+        {
+          "word": "3D",
+          "guess": "AKSHAY"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "5D",
+          "guess": "GOMEZ"
+        },
+        {
+          "word": "6D",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "7A",
+          "guess": "MOHANLAL"
+        },
+        {
+          "word": "8A",
+          "guess": "HUDCO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RBI"
+        },
+        {
+          "word": "3D",
+          "guess": "AKSHAY"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "5D",
+          "guess": "REESE"
+        },
+        {
+          "word": "6D",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "8A",
+          "guess": "HUDCO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

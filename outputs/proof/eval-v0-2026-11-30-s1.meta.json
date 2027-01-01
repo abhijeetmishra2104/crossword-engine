@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-11-30-s1",
+  "news_date": "2026-11-30",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##M######",
+        "#KARAN###",
+        "##L#D####",
+        "##I#V####",
+        "LAKHIA#S#",
+        "#K##S##T#",
+        "MALHOTRA#",
+        "#S##R##R#",
+        "#H##Y#ACE"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "MALIK",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2A",
+          "answer": "KARAN",
+          "direction": "across",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "3D",
+          "answer": "ADVISORY",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "4A",
+          "answer": "LAKHIA",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "AKASH",
+          "direction": "down",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "STARC",
+          "direction": "down",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "id": "7A",
+          "answer": "MALHOTRA",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "ACE",
+          "direction": "across",
+          "row": 9,
+          "col": 7
+        }
+      ],
+      "crossed": {
+        "MALIK": 2,
+        "KARAN": 2,
+        "ADVISORY": 3,
+        "LAKHIA": 3,
+        "AKASH": 2,
+        "STARC": 2,
+        "MALHOTRA": 3,
+        "ACE": 1
+      },
+      "score": 1.5
+    },
+    "levels": {
+      "MALIK": 2,
+      "KARAN": 3,
+      "ADVISORY": 1,
+      "LAKHIA": 2,
+      "AKASH": 3,
+      "STARC": 1,
+      "MALHOTRA": 2,
+      "ACE": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "MALIK",
+        "article_id": "9c09b56b1b9c",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2A",
+        "answer": "KARAN",
+        "article_id": "bf5186d6c034",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "3D",
+        "answer": "ADVISORY",
+        "article_id": "0c7d8fc3adef",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "4A",
+        "answer": "LAKHIA",
+        "article_id": "f010f9ceaa23",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "AKASH",
+        "article_id": "f0ee3abf224c",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6D",
+        "answer": "STARC",
+        "article_id": "bd644db4ef7f",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "MALHOTRA",
+        "article_id": "c57abd7ffe43",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "8A",
+        "answer": "ACE",
+        "article_id": "82b23e670929",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.218155621978253,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-14-s1",
+  "news_date": "2026-12-14",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###KAMAL#",
+        "####M###S",
+        "####BHATI",
+        "KEANE###X",
+        "##A#D#E#E",
+        "##R#K#E#S",
+        "##A#A#T##",
+        "##MARSH##",
+        "######A##"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "KAMAL",
+          "direction": "across",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "AMBEDKAR",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "SIXES",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "4A",
+          "answer": "BHATI",
+          "direction": "across",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "5A",
+          "answer": "KEANE",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "AARAM",
+          "direction": "down",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "7D",
+          "answer": "EETHA",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "8A",
+          "answer": "MARSH",
+          "direction": "across",
+          "row": 8,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "KAMAL": 1,
+        "AMBEDKAR": 4,
+        "SIXES": 1,
+        "BHATI": 2,
+        "KEANE": 2,
+        "AARAM": 2,
+        "EETHA": 1,
+        "MARSH": 3
+      },
+      "score": 1.457143
+    },
+    "levels": {
+      "KAMAL": 2,
+      "AMBEDKAR": 3,
+      "SIXES": 1,
+      "BHATI": 2,
+      "KEANE": 3,
+      "AARAM": 1,
+      "EETHA": 2,
+      "MARSH": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "KAMAL",
+        "article_id": "7c7e283fdd36",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "AMBEDKAR",
+        "article_id": "33ae707a50e2",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "SIXES",
+        "article_id": "5c0c8f3b3679",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4A",
+        "answer": "BHATI",
+        "article_id": "51df73bb1f1b",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "KEANE",
+        "article_id": "015b884b4f63",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6D",
+        "answer": "AARAM",
+        "article_id": "5c84a13a1b07",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7D",
+        "answer": "EETHA",
+        "article_id": "dc47c7b53bac",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "8A",
+        "answer": "MARSH",
+        "article_id": "2f84be0cf572",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2070763463626935,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

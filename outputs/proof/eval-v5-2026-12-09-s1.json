@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-09-s1",
+  "news_date": "2026-12-09",
+  "grid": [
+    "#####BRAR",
+    "###Q##B##",
+    "##CUMMINS",
+    "###O#####",
+    "###T#C##M",
+    "##FARAH#I",
+    "#####K##N",
+    "####PEDDI",
+    "########S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "BRAR",
+      "clue": "Pacer moving to Punjab Kings in an IPL swap",
+      "topic": "sports",
+      "source": {
+        "title": "Brar moves to Punjab Kings, Shedge goes to Gujarat Titans in IPL swap deal",
+        "url": "https://indianexpress.com/article/sports/cricket/gurnoor-brar-punjab-kings-suryansh-shedge-gujarat-titans-ipl-deal-10998461/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RBI",
+      "clue": "Central bank that surveyed financial institutions about quantum technology",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Most banks, fintechs are unaware of quantum technology’s impact: RBI survey",
+        "url": "https://indianexpress.com/article/business/rbi-quantum-threat-survey-only-16-percent-financial-institutions-ready-setu-framework-pqc-10998811/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "QUOTA",
+      "clue": "Ten per cent allocation for the economically weaker sections",
+      "topic": "other",
+      "source": {
+        "title": "Draw 10% quota for poor from unreserved, general category: Supreme Court",
+        "url": "https://indianexpress.com/article/legal-news/supreme-court-10-ews-quota-general-category-10998966/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "CUMMINS",
+      "clue": "Fast bowler who led the side at Perth Stadium",
+      "topic": "sports",
+      "source": {
+        "title": "Pat Cummins booed in Australia’s first home Test after Sandpapergate revelations",
+        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-australia-vs-new-zealand-sandpapergate-ball-tampering-10998494/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "CAKE",
+      "clue": "Sweet item gathered around by the family",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sharmila Tagore celebrates 82nd birthday with Saif Ali Khan, Kareena Kapoor, Soha, grandchildren",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/sharmila-tagore-celebrates-82nd-birthday-with-saif-ali-khan-kareena-kapoor-soha-grandchildren-10998044/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "MINIS",
+      "clue": "New AI agents designed to handle specific team-related duties",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google expands Gemini agent across Workspace globally, with more model choice",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-expands-gemini-agent-workspace-globally-10998669/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "FARAH",
+      "clue": "Filmmaker and choreographer celebrating her 22nd wedding anniversary",
+      "topic": "entertainment",
+      "source": {
+        "title": "Farah Khan celebrates anniversary with Shirish Kunder, answers detractors: ‘Force behind our family’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/farah-khan-celebrates-anniversary-with-shirish-kunder-answers-detractors-force-behind-our-family-10998416/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "PEDDI",
+      "clue": "Role described as the most satisfying of his career",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ram Charan on what keeps father Chiranjeevi going at 71: ‘He treats me like competition’",
+        "url": "https://indianexpress.com/article/entertainment/telugu/ram-charan-on-what-keeps-father-chiranjeevi-going-at-71-he-treats-me-like-competition-10998455/",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "2D",
+          "guess": "RBI"
+        },
+        {
+          "word": "4A",
+          "guess": "CUMMINS"
+        },
+        {
+          "word": "7A",
+          "guess": "FARAH"
+        },
+        {
+          "word": "5D",
+          "guess": "CAKE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "2D",
+          "guess": "RBI"
+        },
+        {
+          "word": "5D",
+          "guess": "CAKE"
+        },
+        {
+          "word": "7A",
+          "guess": "FARAH"
+        },
+        {
+          "word": "8A",
+          "guess": "PEDDI"
+        },
+        {
+          "word": "3D",
+          "guess": "QUOTA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "2D",
+          "guess": "RBI"
+        },
+        {
+          "word": "6D",
+          "guess": "MINIS"
+        },
+        {
+          "word": "7A",
+          "guess": "FARAH"
+        },
+        {
+          "word": "5D",
+          "guess": "CAKE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

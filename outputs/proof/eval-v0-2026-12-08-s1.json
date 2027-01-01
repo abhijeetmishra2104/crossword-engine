@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-08-s1",
+  "news_date": "2026-12-08",
+  "grid": [
+    "###F#####",
+    "IBRAHIM##",
+    "#A#W###C#",
+    "#C#A###U#",
+    "#HUDCO#M#",
+    "#C##H##M#",
+    "BHATIA#I#",
+    "#A##P##N#",
+    "#N##SMASH"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "FAWAD",
+      "clue": "Performer who felt anxious about accepting new roles",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fawad Khan admits he ‘lost the inclination to work’, finds it difficult to pull off romance",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/fawad-khan-admits-he-lost-the-inclination-to-work-finds-it-difficult-to-pull-off-romance-10997150/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "IBRAHIM",
+      "clue": "Brother of an actor who has worked for eight years",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ibrahim Ali Khan responds to ‘pity bait’ criticism, Orry says he’s defending ‘bad acting’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ibrahim-ali-khan-responds-post-he-is-using-disability-to-revive-film-career-orry-defending-bad-acting-10996347/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "BACHCHAN",
+      "clue": "Bollywood actor returning to film the Kalki sequel",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amitabh Bachchan resumes Kalki 2 shoot after break, calls Prabhas ‘stratospheric superstar’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/amitabh-bachchan-resumes-kalki-2-shoot-after-break-prabhas-stratospheric-superstar-10996137/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "CUMMINS",
+      "clue": "Leader of the Australian side reacting to the ball-tampering scandal",
+      "topic": "sports",
+      "source": {
+        "title": "‘Glad he told his story’: Pat Cummins on Bancroft’s Sandpapergate revelations",
+        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-glad-cameron-bancroft-told-his-story-sandpapergate-10996499/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "HUDCO",
+      "clue": "Source of funding for the first phase of Mumbai redevelopment",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani secures Rs 5,000 crore HUDCO loan for Dharavi redevelopment",
+        "url": "https://indianexpress.com/article/business/adani-hudco-5000-crore-loan-dharavi-redevelopment-10997406/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "CHIPS",
+      "clue": "High-powered components at the center of the Nvidia-China row",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia-China row widens: Megaspeed executives allegedly maintained contact with Beijing’s spy agency",
+        "url": "https://indianexpress.com/article/world/megaspeed-executives-contact-china-spy-agency-nvidia-jensen-huang-us-intelligence-alice-huang-10997418/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BHATIA",
+      "clue": "Millionaire son-in-law of Lakshmi Mittal",
+      "topic": "sports",
+      "source": {
+        "title": "Amit Bhatia: Businessman leading consortium on Liverpool minority investment",
+        "url": "https://indianexpress.com/article/sports/football/amit-bhatia-1892-holdings-liverpool-minority-investment-10997101/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "SMASH",
+      "clue": "Powerful stroke once wielded like a marauding mace",
+      "topic": "sports",
+      "source": {
+        "title": "Inside the technical tweak behind PV Sindhu’s stunning 2026 turnaround",
+        "url": "https://indianexpress.com/article/sports/badminton/pv-sindhu-renaissance-run-net-play-waltz-bwf-world-tour-finals-10997199/",
+        "published_date": "2026-12-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BACHCHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "CUMMINS"
+        },
+        {
+          "word": "5A",
+          "guess": "HUDCO"
+        },
+        {
+          "word": "6D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "7A",
+          "guess": "BHATIA"
+        },
+        {
+          "word": "8A",
+          "guess": "SMASH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FAWAD"
+        },
+        {
+          "word": "2A",
+          "guess": "IBRAHIM"
+        },
+        {
+          "word": "3D",
+          "guess": "BACHCHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "CUMMINS"
+        },
+        {
+          "word": "5A",
+          "guess": "HUDCO"
+        },
+        {
+          "word": "6D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BACHCHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "CUMMINS"
+        },
+        {
+          "word": "5A",
+          "guess": "HUDCO"
+        },
+        {
+          "word": "6D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

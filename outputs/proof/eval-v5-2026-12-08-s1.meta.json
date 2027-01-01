@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-08-s1",
+  "news_date": "2026-12-08",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#####RBI#",
+        "######H##",
+        "##A##PANT",
+        "G#K#G#T##",
+        "O#S#A#I##",
+        "MOHANLAL#",
+        "E#A#D####",
+        "Z#Y#HUDCO",
+        "####I####"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "RBI",
+          "direction": "across",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "2D",
+          "answer": "BHATIA",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "3D",
+          "answer": "AKSHAY",
+          "direction": "down",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "4A",
+          "answer": "PANT",
+          "direction": "across",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "5D",
+          "answer": "GOMEZ",
+          "direction": "down",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "GANDHI",
+          "direction": "down",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "MOHANLAL",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "HUDCO",
+          "direction": "across",
+          "row": 8,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "RBI": 1,
+        "BHATIA": 3,
+        "AKSHAY": 1,
+        "PANT": 1,
+        "GOMEZ": 1,
+        "GANDHI": 2,
+        "MOHANLAL": 4,
+        "HUDCO": 1
+      },
+      "score": 1.388889
+    },
+    "levels": {
+      "RBI": 1,
+      "BHATIA": 2,
+      "AKSHAY": 2,
+      "PANT": 1,
+      "GOMEZ": 2,
+      "GANDHI": 2,
+      "MOHANLAL": 2,
+      "HUDCO": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "RBI",
+        "article_id": "b5a5d0b93b35",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2D",
+        "answer": "BHATIA",
+        "article_id": "97680deb4216",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "AKSHAY",
+        "article_id": "6fa16b9a4a02",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "4A",
+        "answer": "PANT",
+        "article_id": "ac40c88e8b16",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "5D",
+        "answer": "GOMEZ",
+        "article_id": "36366775bb52",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "6D",
+        "answer": "GANDHI",
+        "article_id": "35c8e4454ea7",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7A",
+        "answer": "MOHANLAL",
+        "article_id": "472fa1695ad6",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "HUDCO",
+        "article_id": "7efce33e5e81",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.954523684904336,
+      "entertainment_fan": 5.15238259062314,
+      "current_affairs_fan": 5.229992017362954
+    },
+    "band_prob": {
+      "sports_fan": 0.5875038937609999,
+      "entertainment_fan": 0.5783808587894139,
+      "current_affairs_fan": 0.6433755834150285
+    },
+    "objective": -1.3790607387899319,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-11-21-s1",
+  "news_date": "2026-11-21",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###K#B##A",
+        "CASINO##N",
+        "H##S#O##T",
+        "I#DHANUSH",
+        "P##A####R",
+        "SINNER##O",
+        "########P",
+        "####IRANI",
+        "########C"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "KISHAN",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "BOON",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "3D",
+          "answer": "ANTHROPIC",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "4A",
+          "answer": "CASINO",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "CHIPS",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "5A",
+          "answer": "DHANUSH",
+          "direction": "across",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "6A",
+          "answer": "SINNER",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "IRANI",
+          "direction": "across",
+          "row": 8,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "KISHAN": 3,
+        "BOON": 2,
+        "ANTHROPIC": 2,
+        "CASINO": 3,
+        "CHIPS": 2,
+        "DHANUSH": 3,
+        "SINNER": 2,
+        "IRANI": 1
+      },
+      "score": 1.461538
+    },
+    "levels": {
+      "KISHAN": 2,
+      "BOON": 3,
+      "ANTHROPIC": 1,
+      "CASINO": 2,
+      "CHIPS": 3,
+      "DHANUSH": 1,
+      "SINNER": 2,
+      "IRANI": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "KISHAN",
+        "article_id": "d181e9756205",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "BOON",
+        "article_id": "71511b4ef024",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "ANTHROPIC",
+        "article_id": "598af4a67966",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.2222222222222222
+      },
+      {
+        "word_id": "4A",
+        "answer": "CASINO",
+        "article_id": "0d786b992244",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4D",
+        "answer": "CHIPS",
+        "article_id": "f20f012e3e7c",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "DHANUSH",
+        "article_id": "fce67ec39407",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "6A",
+        "answer": "SINNER",
+        "article_id": "1ef4c3be44f8",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7A",
+        "answer": "IRANI",
+        "article_id": "d23b38166ba1",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2113586200899125,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

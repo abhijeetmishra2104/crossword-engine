@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-01-s1",
+  "news_date": "2026-12-01",
+  "grid": [
+    "#IISC####",
+    "####H###B",
+    "##D#O###A",
+    "#NAIK###J",
+    "##S#E###P",
+    "#R##HOODA",
+    "#A##O###Y",
+    "#J##L###E",
+    "#AZAD###E"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "IISC",
+      "clue": "Bengaluru institution that filed a police complaint",
+      "topic": "other",
+      "source": {
+        "title": "Gautam who wrote test wasn’t the Gautam who joined; IISc files police complaint",
+        "url": "https://indianexpress.com/article/cities/bangalore/gautam-who-wrote-test-wasnt-the-gautam-who-joined-iisc-files-police-complaint-10987142/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CHOKEHOLD",
+      "clue": "The position that potentially secured the world title",
+      "topic": "sports",
+      "source": {
+        "title": "Shattered Gukesh comes late to press conference, admits he ‘wasn’t calculating well’",
+        "url": "https://indianexpress.com/article/sports/chess/gukesh-press-conference-late-world-chess-championship-10986279/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BAJPAYEE",
+      "clue": "He faced repeated rejections before his breakthrough in Satya",
+      "topic": "entertainment",
+      "source": {
+        "title": "Manoj Bajpayee recalls flying economy while heroine travelled business; producer fled with his Rs 5 lakh",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/manoj-bajpayee-recalls-flying-economy-while-heroine-travelled-business-producer-fled-with-his-rs-5-lakh-10986401/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "DAS",
+      "clue": "Principal Secretary-2 to Prime Minister discussing manufacturing shifts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India turning a manufacturing page, prudent risks key: Shaktikanta Das",
+        "url": "https://indianexpress.com/article/business/economy/shaktikanta-das-india-manufacturing-prudent-risk-taking-10987203/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "NAIK",
+      "clue": "Islamic preacher branded an economic fugitive",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Zakir Naik now branded as ‘economic fugitive’: What this means for his assets",
+        "url": "https://indianexpress.com/article/india/zakir-naik-economic-fugitive-assets-seizure-10987064/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "RAJA",
+      "clue": "DMK member who now supports the Delimitation Bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Opposed in April, supported Bill this time because DMK concerns addressed: A Raja",
+        "url": "https://indianexpress.com/article/india/opposed-in-april-supported-bill-this-time-because-dmk-concerns-addressed-a-raja-10987182/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "HOODA",
+      "clue": "Cast member who teased Shraddha Kapoor's Lavani performance",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Eye candy’ Randeep Hooda interrupts Ajay-Atul at Eetha’s music launch: ‘Feeling embarrassed’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eye-candy-randeep-hooda-interrupts-ajay-atul-at-eethas-music-launch-feeling-embarrassed-10986829/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "AZAD",
+      "clue": "MP targeted for disqualification by the Trinamool Congress",
+      "topic": "current_affairs",
+      "source": {
+        "title": "TMC sources: Party will move to disqualify Kirti Azad",
+        "url": "https://indianexpress.com/article/india/tmc-sources-party-will-move-to-disqualify-kirti-azad-10987285/",
+        "published_date": "2026-12-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IISC"
+        },
+        {
+          "word": "2D",
+          "guess": "CHOKEHOLD"
+        },
+        {
+          "word": "5A",
+          "guess": "NAIK"
+        },
+        {
+          "word": "4D",
+          "guess": "DAS"
+        },
+        {
+          "word": "6D",
+          "guess": "RAJA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IISC"
+        },
+        {
+          "word": "3D",
+          "guess": "BAJPAYEE"
+        },
+        {
+          "word": "5A",
+          "guess": "NAIK"
+        },
+        {
+          "word": "6D",
+          "guess": "RAJA"
+        },
+        {
+          "word": "7A",
+          "guess": "HOODA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IISC"
+        },
+        {
+          "word": "4D",
+          "guess": "DAS"
+        },
+        {
+          "word": "5A",
+          "guess": "NAIK"
+        },
+        {
+          "word": "6D",
+          "guess": "RAJA"
+        },
+        {
+          "word": "8A",
+          "guess": "AZAD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

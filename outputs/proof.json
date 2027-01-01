@@ -1,0 +1,1641 @@
+{
+  "days": [
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "left_out": {},
+  "before": {
+    "version": 0,
+    "puzzles": 30,
+    "games": 90,
+    "band_share": 0.444,
+    "band_distance": 2.833,
+    "brier": 0.25,
+    "mean_solved": {
+      "sports_fan": 4.567,
+      "entertainment_fan": 4.5,
+      "current_affairs_fan": 4.667
+    },
+    "persona_band_share": {
+      "sports_fan": 0.667,
+      "entertainment_fan": 0.267,
+      "current_affairs_fan": 0.4
+    }
+  },
+  "after": {
+    "version": 5,
+    "puzzles": 30,
+    "games": 90,
+    "band_share": 0.611,
+    "band_distance": 1.433,
+    "brier": 0.148,
+    "mean_solved": {
+      "sports_fan": 5.233,
+      "entertainment_fan": 5.667,
+      "current_affairs_fan": 4.6
+    },
+    "persona_band_share": {
+      "sports_fan": 0.633,
+      "entertainment_fan": 0.633,
+      "current_affairs_fan": 0.567
+    }
+  },
+  "difference": -1.4,
+  "low": -2.367,
+  "high": -0.467,
+  "sign_flip_p": 0.00803,
+  "better": 18,
+  "equal": 7,
+  "worse": 5,
+  "proven": true,
+  "rows": [
+    {
+      "puzzle_id": "eval-v0-2026-11-21-s1",
+      "version": 0,
+      "news_date": "2026-11-21",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 4,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-21-s1",
+      "version": 5,
+      "news_date": "2026-11-21",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.8,
+        "entertainment_fan": 4.7,
+        "current_affairs_fan": 5.2
+      },
+      "band_distance": 0,
+      "brier": 0.112,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-22-s1",
+      "version": 0,
+      "news_date": "2026-11-22",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 3
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 4,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-22-s1",
+      "version": 5,
+      "news_date": "2026-11-22",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.7,
+        "entertainment_fan": 4.9,
+        "current_affairs_fan": 5.3
+      },
+      "band_distance": 2,
+      "brier": 0.113,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-23-s1",
+      "version": 0,
+      "news_date": "2026-11-23",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 1,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-23-s1",
+      "version": 5,
+      "news_date": "2026-11-23",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.7,
+        "entertainment_fan": 5.4,
+        "current_affairs_fan": 5.7
+      },
+      "band_distance": 0,
+      "brier": 0.127,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-24-s1",
+      "version": 0,
+      "news_date": "2026-11-24",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 7
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 2,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-24-s1",
+      "version": 5,
+      "news_date": "2026-11-24",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.1,
+        "entertainment_fan": 4.9,
+        "current_affairs_fan": 5.0
+      },
+      "band_distance": 2,
+      "brier": 0.123,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-25-s1",
+      "version": 0,
+      "news_date": "2026-11-25",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 0,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-25-s1",
+      "version": 5,
+      "news_date": "2026-11-25",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 3
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.1,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 5.2
+      },
+      "band_distance": 4,
+      "brier": 0.17,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-26-s1",
+      "version": 0,
+      "news_date": "2026-11-26",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 2,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-26-s1",
+      "version": 5,
+      "news_date": "2026-11-26",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.3,
+        "entertainment_fan": 4.8,
+        "current_affairs_fan": 5.4
+      },
+      "band_distance": 2,
+      "brier": 0.153,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-27-s1",
+      "version": 0,
+      "news_date": "2026-11-27",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 2,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 3,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-27-s1",
+      "version": 5,
+      "news_date": "2026-11-27",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.3,
+        "entertainment_fan": 5.4,
+        "current_affairs_fan": 5.5
+      },
+      "band_distance": 1,
+      "brier": 0.242,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-28-s1",
+      "version": 0,
+      "news_date": "2026-11-28",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 1,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-28-s1",
+      "version": 5,
+      "news_date": "2026-11-28",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.7,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 5.1
+      },
+      "band_distance": 0,
+      "brier": 0.187,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-29-s1",
+      "version": 0,
+      "news_date": "2026-11-29",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 3,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 3,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-29-s1",
+      "version": 5,
+      "news_date": "2026-11-29",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 3
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.1,
+        "entertainment_fan": 4.7,
+        "current_affairs_fan": 4.9
+      },
+      "band_distance": 4,
+      "brier": 0.193,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-11-30-s1",
+      "version": 0,
+      "news_date": "2026-11-30",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 3,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 3
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 6,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-11-30-s1",
+      "version": 5,
+      "news_date": "2026-11-30",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.1,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 4.7
+      },
+      "band_distance": 1,
+      "brier": 0.115,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-01-s1",
+      "version": 0,
+      "news_date": "2026-12-01",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 3,
+        "entertainment_fan": 2,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 6,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-01-s1",
+      "version": 5,
+      "news_date": "2026-12-01",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.5,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 5.3
+      },
+      "band_distance": 0,
+      "brier": 0.134,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-02-s1",
+      "version": 0,
+      "news_date": "2026-12-02",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 2
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": true
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 5,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-02-s1",
+      "version": 5,
+      "news_date": "2026-12-02",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.7,
+        "entertainment_fan": 5.2,
+        "current_affairs_fan": 5.2
+      },
+      "band_distance": 2,
+      "brier": 0.207,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-03-s1",
+      "version": 0,
+      "news_date": "2026-12-03",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 1,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-03-s1",
+      "version": 5,
+      "news_date": "2026-12-03",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.7,
+        "entertainment_fan": 4.6,
+        "current_affairs_fan": 4.9
+      },
+      "band_distance": 0,
+      "brier": 0.105,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-04-s1",
+      "version": 0,
+      "news_date": "2026-12-04",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 2,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-04-s1",
+      "version": 5,
+      "news_date": "2026-12-04",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 3,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.3,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 5.5
+      },
+      "band_distance": 3,
+      "brier": 0.15,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-05-s1",
+      "version": 0,
+      "news_date": "2026-12-05",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 3,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-05-s1",
+      "version": 5,
+      "news_date": "2026-12-05",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.3,
+        "entertainment_fan": 4.8,
+        "current_affairs_fan": 5.6
+      },
+      "band_distance": 2,
+      "brier": 0.087,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-06-s1",
+      "version": 0,
+      "news_date": "2026-12-06",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 1,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-06-s1",
+      "version": 5,
+      "news_date": "2026-12-06",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.2,
+        "entertainment_fan": 5.3,
+        "current_affairs_fan": 5.1
+      },
+      "band_distance": 1,
+      "brier": 0.145,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-07-s1",
+      "version": 0,
+      "news_date": "2026-12-07",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 2,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-07-s1",
+      "version": 5,
+      "news_date": "2026-12-07",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.4,
+        "entertainment_fan": 5.5,
+        "current_affairs_fan": 5.0
+      },
+      "band_distance": 2,
+      "brier": 0.174,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-08-s1",
+      "version": 0,
+      "news_date": "2026-12-08",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 1,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-08-s1",
+      "version": 5,
+      "news_date": "2026-12-08",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.0,
+        "entertainment_fan": 5.2,
+        "current_affairs_fan": 5.2
+      },
+      "band_distance": 1,
+      "brier": 0.131,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-09-s1",
+      "version": 0,
+      "news_date": "2026-12-09",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 2,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 5,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-09-s1",
+      "version": 5,
+      "news_date": "2026-12-09",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.9,
+        "entertainment_fan": 5.1,
+        "current_affairs_fan": 5.1
+      },
+      "band_distance": 0,
+      "brier": 0.127,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-10-s1",
+      "version": 0,
+      "news_date": "2026-12-10",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 2,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 2
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": true
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 7,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-10-s1",
+      "version": 5,
+      "news_date": "2026-12-10",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 2
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.4,
+        "entertainment_fan": 5.2,
+        "current_affairs_fan": 4.9
+      },
+      "band_distance": 4,
+      "brier": 0.212,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-11-s1",
+      "version": 0,
+      "news_date": "2026-12-11",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 3
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 3,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-11-s1",
+      "version": 5,
+      "news_date": "2026-12-11",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.6,
+        "entertainment_fan": 5.3,
+        "current_affairs_fan": 5.0
+      },
+      "band_distance": 0,
+      "brier": 0.088,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-12-s1",
+      "version": 0,
+      "news_date": "2026-12-12",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 0,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-12-s1",
+      "version": 5,
+      "news_date": "2026-12-12",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 3,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 3
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.7,
+        "entertainment_fan": 5.3,
+        "current_affairs_fan": 5.4
+      },
+      "band_distance": 4,
+      "brier": 0.171,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-13-s1",
+      "version": 0,
+      "news_date": "2026-12-13",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 3,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 4,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-13-s1",
+      "version": 5,
+      "news_date": "2026-12-13",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.2,
+        "entertainment_fan": 5.1,
+        "current_affairs_fan": 5.3
+      },
+      "band_distance": 0,
+      "brier": 0.059,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-14-s1",
+      "version": 0,
+      "news_date": "2026-12-14",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 2
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": true
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 3,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-14-s1",
+      "version": 5,
+      "news_date": "2026-12-14",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.2,
+        "entertainment_fan": 4.7,
+        "current_affairs_fan": 4.6
+      },
+      "band_distance": 1,
+      "brier": 0.178,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-15-s1",
+      "version": 0,
+      "news_date": "2026-12-15",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 1,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-15-s1",
+      "version": 5,
+      "news_date": "2026-12-15",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.9,
+        "entertainment_fan": 5.3,
+        "current_affairs_fan": 5.0
+      },
+      "band_distance": 0,
+      "brier": 0.134,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-16-s1",
+      "version": 0,
+      "news_date": "2026-12-16",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 1,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-16-s1",
+      "version": 5,
+      "news_date": "2026-12-16",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.4,
+        "entertainment_fan": 5.3,
+        "current_affairs_fan": 5.2
+      },
+      "band_distance": 1,
+      "brier": 0.11,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-17-s1",
+      "version": 0,
+      "news_date": "2026-12-17",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 0,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-17-s1",
+      "version": 5,
+      "news_date": "2026-12-17",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.0,
+        "entertainment_fan": 5.0,
+        "current_affairs_fan": 5.1
+      },
+      "band_distance": 1,
+      "brier": 0.124,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-18-s1",
+      "version": 0,
+      "news_date": "2026-12-18",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 0,
+        "entertainment_fan": 2,
+        "current_affairs_fan": 2
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 11,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-18-s1",
+      "version": 5,
+      "news_date": "2026-12-18",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 3
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.8,
+        "entertainment_fan": 4.8,
+        "current_affairs_fan": 5.0
+      },
+      "band_distance": 3,
+      "brier": 0.218,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-19-s1",
+      "version": 0,
+      "news_date": "2026-12-19",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 2,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-19-s1",
+      "version": 5,
+      "news_date": "2026-12-19",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.6,
+        "entertainment_fan": 5.4,
+        "current_affairs_fan": 5.3
+      },
+      "band_distance": 2,
+      "brier": 0.173,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v0-2026-12-20-s1",
+      "version": 0,
+      "news_date": "2026-12-20",
+      "seed": 1,
+      "plan_mode": "default",
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 4.0,
+        "entertainment_fan": 4.0,
+        "current_affairs_fan": 4.0
+      },
+      "band_distance": 1,
+      "brier": 0.25,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    },
+    {
+      "puzzle_id": "eval-v5-2026-12-20-s1",
+      "version": 5,
+      "news_date": "2026-12-20",
+      "seed": 1,
+      "plan_mode": "model",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "gave_up": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "predicted_solved": {
+        "sports_fan": 5.2,
+        "entertainment_fan": 5.1,
+        "current_affairs_fan": 5.0
+      },
+      "band_distance": 0,
+      "brier": 0.173,
+      "open_clue_problems": 0,
+      "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+    }
+  ]
+}

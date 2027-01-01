@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v0-2026-12-07-s1",
+  "news_date": "2026-12-07",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "KNIGHT###",
+        "#I#U#####",
+        "#S#K###B#",
+        "AHMEDABAD",
+        "#A#S#H#D#",
+        "#N#HAASAN",
+        "#T###N#L#",
+        "###BRAR##"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "KNIGHT",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "NISHANT",
+          "direction": "down",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "3D",
+          "answer": "GUKESH",
+          "direction": "down",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "4D",
+          "answer": "BADAL",
+          "direction": "down",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "id": "5A",
+          "answer": "AHMEDABAD",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "AHANA",
+          "direction": "down",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "id": "7A",
+          "answer": "HAASAN",
+          "direction": "across",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "id": "8A",
+          "answer": "BRAR",
+          "direction": "across",
+          "row": 9,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "KNIGHT": 2,
+        "NISHANT": 2,
+        "GUKESH": 3,
+        "BADAL": 2,
+        "AHMEDABAD": 4,
+        "AHANA": 3,
+        "HAASAN": 3,
+        "BRAR": 1
+      },
+      "score": 1.47076
+    },
+    "levels": {
+      "KNIGHT": 2,
+      "NISHANT": 3,
+      "GUKESH": 1,
+      "BADAL": 2,
+      "AHMEDABAD": 3,
+      "AHANA": 1,
+      "HAASAN": 2,
+      "BRAR": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "KNIGHT",
+        "article_id": "796ce8d29c6a",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2D",
+        "answer": "NISHANT",
+        "article_id": "26acd0046d0c",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "3D",
+        "answer": "GUKESH",
+        "article_id": "494f138b8b48",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4D",
+        "answer": "BADAL",
+        "article_id": "5803a6ca049d",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "AHMEDABAD",
+        "article_id": "57ae1e055919",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.4444444444444444
+      },
+      {
+        "word_id": "6D",
+        "answer": "AHANA",
+        "article_id": "809ff8de7891",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "7A",
+        "answer": "HAASAN",
+        "article_id": "3f42833899b7",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "BRAR",
+        "article_id": "b32f9c31f0d0",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.1986142593726186,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "KAMBLI": "it makes a game of someone's misfortune"
+  },
+  "clue_problems": {}
+}

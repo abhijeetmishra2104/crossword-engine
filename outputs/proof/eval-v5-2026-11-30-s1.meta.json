@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-11-30-s1",
+  "news_date": "2026-11-30",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "GROVER###",
+        "#####ACE#",
+        "#T###J###",
+        "#A##DELHI",
+        "#T###N##S",
+        "#AHMED##S",
+        "#####R##A",
+        "#BUMRAH#R",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "GROVER",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "RAJENDRA",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "3A",
+          "answer": "ACE",
+          "direction": "across",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4D",
+          "answer": "TATA",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "DELHI",
+          "direction": "across",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "6D",
+          "answer": "ISSAR",
+          "direction": "down",
+          "row": 4,
+          "col": 9
+        },
+        {
+          "id": "7A",
+          "answer": "AHMED",
+          "direction": "across",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "id": "8A",
+          "answer": "BUMRAH",
+          "direction": "across",
+          "row": 8,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "GROVER": 1,
+        "RAJENDRA": 5,
+        "ACE": 1,
+        "TATA": 1,
+        "DELHI": 2,
+        "ISSAR": 1,
+        "AHMED": 2,
+        "BUMRAH": 1
+      },
+      "score": 1.219444
+    },
+    "levels": {
+      "GROVER": 2,
+      "RAJENDRA": 2,
+      "ACE": 1,
+      "TATA": 1,
+      "DELHI": 1,
+      "ISSAR": 2,
+      "AHMED": 1,
+      "BUMRAH": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "GROVER",
+        "article_id": "15073ecb8239",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "2D",
+        "answer": "RAJENDRA",
+        "article_id": "2d914af95d31",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.625
+      },
+      {
+        "word_id": "3A",
+        "answer": "ACE",
+        "article_id": "82b23e670929",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4D",
+        "answer": "TATA",
+        "article_id": "a321130174dd",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "5A",
+        "answer": "DELHI",
+        "article_id": "b1bb45913535",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6D",
+        "answer": "ISSAR",
+        "article_id": "2a342612ea95",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "7A",
+        "answer": "AHMED",
+        "article_id": "ee05fdfd5098",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "8A",
+        "answer": "BUMRAH",
+        "article_id": "f0ee3abf224c",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.100400813627696,
+      "entertainment_fan": 4.993097088697249,
+      "current_affairs_fan": 4.690927752695104
+    },
+    "band_prob": {
+      "sports_fan": 0.6118590435824964,
+      "entertainment_fan": 0.5521908785433935,
+      "current_affairs_fan": 0.5153173762117222
+    },
+    "objective": -1.640473349409782,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

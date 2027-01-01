@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-11-26-s1",
+  "news_date": "2026-11-26",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###S##P##",
+        "##MIRZA##",
+        "###R##N##",
+        "#KHAN#T##",
+        "#H#J#####",
+        "#A###IBM#",
+        "#R####A##",
+        "#GANGULY#",
+        "#E####I##"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "SIRAJ",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "PANT",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "3A",
+          "answer": "MIRZA",
+          "direction": "across",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "4A",
+          "answer": "KHAN",
+          "direction": "across",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "4D",
+          "answer": "KHARGE",
+          "direction": "down",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "IBM",
+          "direction": "across",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "id": "6D",
+          "answer": "BALI",
+          "direction": "down",
+          "row": 6,
+          "col": 7
+        },
+        {
+          "id": "7A",
+          "answer": "GANGULY",
+          "direction": "across",
+          "row": 8,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "SIRAJ": 2,
+        "PANT": 1,
+        "MIRZA": 2,
+        "KHAN": 2,
+        "KHARGE": 2,
+        "IBM": 1,
+        "BALI": 2,
+        "GANGULY": 2
+      },
+      "score": 1.340502
+    },
+    "levels": {
+      "SIRAJ": 1,
+      "PANT": 1,
+      "MIRZA": 2,
+      "KHAN": 1,
+      "KHARGE": 2,
+      "IBM": 1,
+      "BALI": 2,
+      "GANGULY": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "SIRAJ",
+        "article_id": "69e469fccc42",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2D",
+        "answer": "PANT",
+        "article_id": "3f0da83afaa4",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3A",
+        "answer": "MIRZA",
+        "article_id": "5ab564eea99c",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "KHAN",
+        "article_id": "a5c96edc14cc",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4D",
+        "answer": "KHARGE",
+        "article_id": "837bc88e1fbd",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5A",
+        "answer": "IBM",
+        "article_id": "04033bbac855",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "6D",
+        "answer": "BALI",
+        "article_id": "bae11faa9009",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "GANGULY",
+        "article_id": "cc1938133652",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.319896370692824,
+      "entertainment_fan": 4.754392918506977,
+      "current_affairs_fan": 5.434314396335994
+    },
+    "band_prob": {
+      "sports_fan": 0.7059209283810526,
+      "entertainment_fan": 0.5496246215106,
+      "current_affairs_fan": 0.6366439214484344
+    },
+    "objective": -1.2713574059261563,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

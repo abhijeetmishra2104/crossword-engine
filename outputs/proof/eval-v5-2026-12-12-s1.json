@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "eval-v5-2026-12-12-s1",
+  "news_date": "2026-12-12",
+  "grid": [
+    "#H#######",
+    "#I####L#G",
+    "#PASCAL#O",
+    "###H##O#Y",
+    "AMCA##R#A",
+    "#I#H#GILL",
+    "#R####S##",
+    "#Z#######",
+    "#A#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "HIP",
+      "clue": "Body part fractured during his eight-month recovery",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arjun Kanungo recalls being bedridden for 8 months, gaining 30 kg after injury: ‘I was miserable’",
+        "url": "https://indianexpress.com/article/entertainment/music/arjun-kanungo-recalls-being-bedridden-for-8-months-gaining-30-kg-after-injury-i-was-miserable-11002771/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "LLORIS",
+      "clue": "Goalkeeper finishing his career in Major League Soccer",
+      "topic": "sports",
+      "source": {
+        "title": "France’s World Cup-winning former captain Hugo Lloris announces retirement",
+        "url": "https://indianexpress.com/article/sports/football/frances-world-cup-winning-former-captain-hugo-lloris-announces-retirement-11002585/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "GOYAL",
+      "clue": "Chemical engineer from IIT BHU who joined the IAF",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Women make up 21% of IAF’s latest 252 cadets, 3 commissioned as fighter pilots",
+        "url": "https://indianexpress.com/article/india/women-make-up-21-of-iafs-latest-252-cadets-3-commissioned-as-fighter-pilots-11003099/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "PASCAL",
+      "clue": "Actor who built a genuine camaraderie with Robert Downey Jr",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Downey Jr calls playing Doctor Doom in Avengers Doomsday a ‘polar expedition’",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/robert-downey-jr-doctor-doom-avengers-doomsday-polar-expedition-11002657/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "SHAH",
+      "clue": "Union Home Minister targeting the Congress over its recent remarks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress’s Jinnah faux pas gives Amit Shah ammo to target Rahul: ‘Your leaders still thank him’",
+        "url": "https://indianexpress.com/article/india/congress-jinnah-amit-shah-darbhanga-rally-target-rahul-gandhi-mathura-rayyam-madhubani-sugar-mills-11002869/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AMCA",
+      "clue": "Indigenous fifth-generation fighter aircraft being developed for India",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AMCA: Why Bharat Forge-led group’s fifth-gen fighter jet deal matters for India",
+        "url": "https://indianexpress.com/article/explained/amca-india-fifth-generation-fighter-jet-bharat-forge-consortium-11002915/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "MIRZA",
+      "clue": "Hindi film industry celebrity with strong opinions",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dia Mirza recalls ‘shaking like a leaf’ while filming a dance number: ‘Had to strip down’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/dia-mirza-shaking-like-a-leaf-filming-mujhe-tumse-mohabbat-hai-had-to-strip-down-11002529/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Controversial contestant from Bigg Boss 20",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Gill reveals why she won’t watch Bigg Boss 20, recalls battling anxiety after eviction",
+        "url": "https://indianexpress.com/article/entertainment/television/love-gill-speaks-on-dealing-with-anxiety-after-bigg-boss-20-exit-11002841/",
+        "published_date": "2026-12-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "LLORIS"
+        },
+        {
+          "word": "6A",
+          "guess": "AMCA"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HIP"
+        },
+        {
+          "word": "4A",
+          "guess": "PASCAL"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "AMCA"
+        },
+        {
+          "word": "7D",
+          "guess": "MIRZA"
+        },
+        {
+          "word": "8A",
+          "guess": "LOVE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "AMCA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

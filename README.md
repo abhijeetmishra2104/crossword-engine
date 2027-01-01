@@ -17,6 +17,21 @@ creator state ----------> planner: 8 words, grid, clue levels --> puzzle
 
 ## Results
 
+**Training helped.** On 30 news days never used before, one puzzle per creator per day:
+
+| Measure | untrained (v0) | trained (v5) | Better is |
+|---|---|---|---|
+| Words off target per puzzle | 2.833 | 1.433 | lower |
+| Games on 5 or 6 | 44.4% | 61.1% | higher |
+| Prediction error (Brier) | 0.25 | 0.148 | lower |
+
+The difference is -1.4 words with a 95% interval from -2.367 to -0.467. The trained creator was closer
+on 18 days, level on 7 and worse on 5. The current affairs fan did not gain (4.667 words solved before,
+4.6 after). The [rules](specs/11-proof.md) were committed before any of those days was downloaded, and
+the test was run once. Every day is listed in [outputs/proof.md](outputs/proof.md).
+
+The first, smaller test used three days and could not settle it. Its results, and the training rounds, are below.
+
 Copied here by `xword pack` from `outputs/eval.md` and `outputs/improvement_log.json`.
 
 <!-- results:start -->
@@ -75,6 +90,7 @@ uv run xword train --fresh       # the 5 rounds in one command; --fresh replaces
 make final                       # 3 puzzles for the three days before today
 make eval                        # untrained against trained creator
 make all                         # all of the above, keeping training rounds that are already done
+uv run xword prove               # the thirty-day test, about two and a half hours, mostly slow downloads
 make llm-down                    # stop the Modal server
 ```
 
@@ -120,7 +136,7 @@ player's reasoning and never tries a puzzle on the player first.
 | Grid | seeded random search with backtracking | hundreds of legal grids in seconds | asking the model to draw a grid |
 | Player's lookup | BM25 | repeatable, nothing to download | embeddings |
 | News | Indian Express daily sitemap | dated, sectioned, free to read | news APIs: they need sign-up or lack full text |
-| Proof | A/B on unseen days, same seeds | five training rounds are too few and too noisy to prove anything | quoting the training rounds alone |
+| Proof | A/B on 30 unseen days, same seeds, rules fixed first | five training rounds are too few and too noisy to prove anything | quoting the training rounds alone |
 
 ## Where things are
 
@@ -131,6 +147,7 @@ player's reasoning and never tries a puzzle on the player first.
 | `outputs/rounds/`, `outputs/state/` | the five training puzzles, and the creator before and after each |
 | `outputs/improvement_log.md` | what changed after each round, written by the code |
 | `outputs/eval.md`, `outputs/eval/` | the before and after comparison, and its puzzles |
+| `outputs/proof.md`, `outputs/proof/` | the thirty-day test, and its puzzles |
 | `docs/one_page.md` | the one-page write-up |
 | `specs/` | the design, and a handoff note for each part |
 

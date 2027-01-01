@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-11-27-s1",
+  "news_date": "2026-11-27",
+  "grid": [
+    "######B##",
+    "###M##R##",
+    "##MANMAD#",
+    "###L##R##",
+    "#ALI#####",
+    "###KHAN#Z",
+    "#####C##A",
+    "###SINNER",
+    "#####E##A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BRAR",
+      "clue": "Bowler who delivered two harmless balls on Day 1",
+      "topic": "sports",
+      "source": {
+        "title": "Gurnoor Brar, New Zealand election results and a ‘Super Over’ to decide a ‘Tied Test’ (in Kiwi politics)",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-new-zealand-nz-election-results-2nd-test-gurnoor-brar-10980865/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "MALIK",
+      "clue": "Performer known for roles in Panchayat and Thamma",
+      "topic": "entertainment",
+      "source": {
+        "title": "Faisal Malik hits back at critics calling Ramayana’s Kumbhkaran VFX ‘AI’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/faisal-malik-hits-back-at-critics-calling-ramayanas-kumbhkaran-vfx-ai-10981147/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "MANMAD",
+      "clue": "Place where the Railway Board approved a new halt for the express",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mumbai-Sainagar Shirdi Vande Bharat Express gets new stop at Manmad; check timings",
+        "url": "https://indianexpress.com/article/india/mumbai-sainagar-shirdi-vande-bharat-manmad-stop-timings-10981433/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "ALI",
+      "clue": "Collaborator on Rockstar and Tamasha",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imtiaz Ali on Ranbir Kapoor’s Ramayana: ‘I think playing Lord Rama will help him a lot in life’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/imtiaz-ali-talks-about-ranbir-kapoor-playing-lord-rama-in-ramayana-10980822/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "KHAN",
+      "clue": "Actor who spoke of his kingdom of love",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Don’t have fandom, I have kingdom of love’: Shah Rukh Khan at King song ‘Daddy Cool’ launch",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/what-shah-rukh-khan-said-at-king-song-daddy-cool-launch-10981543/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "ACNE",
+      "clue": "Skin concern that contributed to her growing insecurities",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sai Pallavi reveals the real reason she chooses minimal makeup for her movie roles",
+        "url": "https://indianexpress.com/article/entertainment/sai-pallavi-reveals-the-real-reason-she-chooses-minimal-makeup-for-her-movie-roles-10980920/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "ZARA",
+      "clue": "Fashion brand shifting garment orders to India",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why Zara, H&M, Marks & Spencer are moving garment orders from Bangladesh to India",
+        "url": "https://indianexpress.com/article/world/zara-hm-ms-shift-254-million-garment-orders-bangladesh-india-textile-stocks-gain-10981629/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "SINNER",
+      "clue": "Athlete who will be absent from Melbourne Park in January",
+      "topic": "sports",
+      "source": {
+        "title": "Jannik Sinner to miss Australian Open 2027 after surgery",
+        "url": "https://indianexpress.com/article/sports/tennis/jannik-sinner-to-miss-australian-open-2027-after-surgery-10980589/",
+        "published_date": "2026-11-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BRAR"
+        },
+        {
+          "word": "3A",
+          "guess": "MANMAD"
+        },
+        {
+          "word": "5A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7D",
+          "guess": "ZARA"
+        },
+        {
+          "word": "8A",
+          "guess": "SINNER"
+        },
+        {
+          "word": "6D",
+          "guess": "ACNE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MANMAD"
+        },
+        {
+          "word": "2D",
+          "guess": "MALIK"
+        },
+        {
+          "word": "4A",
+          "guess": "ALI"
+        },
+        {
+          "word": "5A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ACNE"
+        },
+        {
+          "word": "7D",
+          "guess": "ZARA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MANMAD"
+        },
+        {
+          "word": "5A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7D",
+          "guess": "ZARA"
+        },
+        {
+          "word": "6D",
+          "guess": "ACNE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

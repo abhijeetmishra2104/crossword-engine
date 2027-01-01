@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-15-s1",
+  "news_date": "2026-12-15",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##GADKARI",
+        "###V#A###",
+        "##DASS###",
+        "###T#H###",
+        "###A#M#B#",
+        "CLARKE#U#",
+        "##L##R#S#",
+        "BRISBANE#",
+        "##A####S#"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "GADKARI",
+          "direction": "across",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "AVATAR",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "KASHMERA",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "DASS",
+          "direction": "across",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "5D",
+          "answer": "BUSES",
+          "direction": "down",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "id": "6A",
+          "answer": "CLARKE",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "7D",
+          "answer": "ALIA",
+          "direction": "down",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "8A",
+          "answer": "BRISBANE",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "GADKARI": 2,
+        "AVATAR": 3,
+        "KASHMERA": 4,
+        "DASS": 2,
+        "BUSES": 1,
+        "CLARKE": 3,
+        "ALIA": 2,
+        "BRISBANE": 3
+      },
+      "score": 1.526316
+    },
+    "levels": {
+      "GADKARI": 2,
+      "AVATAR": 3,
+      "KASHMERA": 1,
+      "DASS": 2,
+      "BUSES": 3,
+      "CLARKE": 1,
+      "ALIA": 2,
+      "BRISBANE": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "GADKARI",
+        "article_id": "fe48a82e4753",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "2D",
+        "answer": "AVATAR",
+        "article_id": "30e79a2a2982",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "KASHMERA",
+        "article_id": "e3e56f5d3685",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4A",
+        "answer": "DASS",
+        "article_id": "250d3b1a87d3",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "BUSES",
+        "article_id": "a003735bc48b",
+        "topic": "other",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "6A",
+        "answer": "CLARKE",
+        "article_id": "ce5c60229271",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7D",
+        "answer": "ALIA",
+        "article_id": "39046610ff7d",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "BRISBANE",
+        "article_id": "793f39773759",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2061977940655355,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

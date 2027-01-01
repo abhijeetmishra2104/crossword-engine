@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v5-2026-12-17-s1",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#########",
+    "P#T##G###",
+    "A#AAMIR##",
+    "T#N##L###",
+    "ABDULLAH#",
+    "N#O###N#A",
+    "I#N###N#Z",
+    "####SWARA",
+    "########D"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "PATANI",
+      "clue": "Star who wants to be seen as more than a pretty face",
+      "topic": "entertainment",
+      "source": {
+        "title": "Disha Patani’s Koffee with Karan Rapid Fire shows she’s much more than a ‘lesbian with no ribs’",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/disha-patani-koffee-with-karan-rapid-fire-shows-she-is-much-more-than-a-lesbian-with-no-ribs-11010311/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "TANDON",
+      "clue": "Opening rubber winner who defeated Nicolas Mueller",
+      "topic": "sports",
+      "source": {
+        "title": "Indian men seal historic World Squash Team Championships medal",
+        "url": "https://indianexpress.com/article/sports/india-men-world-squash-team-championships-medal-confirm-11010462/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Batter seeking a defining ODI series win",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill, 14 months in, still waiting for his defining ODI series win",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-14-months-still-waiting-defining-odi-series-win-11010132/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "AAMIR",
+      "clue": "Star who appeared visibly frustrated during a selfie request",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘You are disturbing me, you have to wait’: Aamir Khan snaps at fan outside airport, watch",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/you-are-disturbing-me-you-have-to-wait-aamir-khan-snaps-at-fan-outside-airport-watch-11009848/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ABDULLAH",
+      "clue": "Leader who slammed the Lieutenant Governor's recent nomination move",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why Omar Abdullah Is suddenly confident the nominated MLAs won’t topple him",
+        "url": "https://indianexpress.com/article/india/day-lieutenant-governor-move-omar-abdullah-optimistic-mehbooba-mufti-new-jammu-kashmir-assembly-members-11010436/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "ANNA",
+      "clue": "Pseudonymous founder of the shadow library site",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anna’s Archive shuts down for good? What to know about controversial shadow library site",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "AZAD",
+      "clue": "TMC MP who attacked a party colleague",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra",
+        "url": "https://indianexpress.com/article/india/tmc-mp-kirti-azad-slams-mahua-moitra-national-security-lipstick-traitor-remark-delimitation-vote-parliament-11010109/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "SWARA",
+      "clue": "Musical element sung by Raj and Sheetal to the baby",
+      "topic": "entertainment",
+      "source": {
+        "title": "Samantha Ruth Prabhu shares glimpse of Raj Nidimoru and Sheetal singing to baby Dev, watch",
+        "url": "https://indianexpress.com/article/entertainment/telugu/samantha-ruth-prabhu-shares-glimpse-of-raj-nidimoru-and-sheetal-singing-to-baby-dev-watch-11009681/",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "6D",
+          "guess": "ANNA"
+        },
+        {
+          "word": "7D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "1D",
+          "guess": "PATANI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PATANI"
+        },
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "AAMIR"
+        },
+        {
+          "word": "6D",
+          "guess": "ANNA"
+        },
+        {
+          "word": "7D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "8A",
+          "guess": "SWARA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PATANI"
+        },
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5A",
+          "guess": "ABDULLAH"
+        },
+        {
+          "word": "6D",
+          "guess": "ANNA"
+        },
+        {
+          "word": "7D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

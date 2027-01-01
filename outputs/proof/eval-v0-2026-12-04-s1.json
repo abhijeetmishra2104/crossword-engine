@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-04-s1",
+  "news_date": "2026-12-04",
+  "grid": [
+    "##D####K#",
+    "##O##C#H#",
+    "##O##H#A#",
+    "##METEOR#",
+    "#####N#G#",
+    "ELBA#NOEL",
+    "###X#A###",
+    "#SHAKIB##",
+    "###R#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DOOM",
+      "clue": "Threat encompassing universes in the upcoming film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday unveils exclusive footage: Doom traps Thor on destroyed land, Watch",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-unveil-exclusive-footage-doom-traps-thor-on-destroyed-land-watch-10991993/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "KHARGE",
+      "clue": "He told the MLA to meet party workers before deciding",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kharge’s advice to Rohit Pawar on joining Congress: ‘Hit the ground, meet people, check support’",
+        "url": "https://indianexpress.com/article/political-pulse/mallikarjun-kharge-advice-meeting-ncp-sp-rohit-pawar-congress-10991894/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "CHENNAI",
+      "clue": "Indian city hosting the 2026/27 Big Bash League opener",
+      "topic": "sports",
+      "source": {
+        "title": "BBL heads to Chennai with a bigger game plan beyond cricket",
+        "url": "https://indianexpress.com/article/sports/cricket/big-bash-league-bbl-chennai-phil-rigby-game-plan-beyond-cricket-10992200/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "METEOR",
+      "clue": "Shower of space rocks that takes Allie down",
+      "topic": "entertainment",
+      "source": {
+        "title": "Above the Below movie review: Idris Elba fronts a taut survival thriller",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/above-the-below-movie-review-idris-elba-fronts-a-taut-survival-thriller-10991488/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ELBA",
+      "clue": "He maintains a steady hand when things go big and unsteady",
+      "topic": "entertainment",
+      "source": {
+        "title": "Above the Below movie review: Idris Elba fronts a taut survival thriller",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/above-the-below-movie-review-idris-elba-fronts-a-taut-survival-thriller-10991488/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "AXAR",
+      "clue": "Dependable all-rounder mentioned in the selection debate",
+      "topic": "sports",
+      "source": {
+        "title": "Why picking Jadeja over Axar doesn’t make sense with the World Cup a year away",
+        "url": "https://indianexpress.com/article/sports/cricket/ravindra-jadeja-over-axar-patel-india-team-no-sense-world-cup-year-10992001/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "NOEL",
+      "clue": "Leader of the trusts who wants to preserve the group's legacy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Listing improves governance, resilience of NBFCs: RBI Governor amid Tata Sons debate",
+        "url": "https://indianexpress.com/article/business/tata-sons-listing-governance-financial-resilience-rbi-governor-10991615/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "SHAKIB",
+      "clue": "Former captain from Bangladesh",
+      "topic": "sports",
+      "source": {
+        "title": "Bangladesh’s Aliss Al Islam suspended from bowling in international cricket",
+        "url": "https://indianexpress.com/article/sports/cricket/bangladesh-aliss-al-islam-suspended-from-bowling-illegal-actions-10992122/",
+        "published_date": "2026-12-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "3D",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "4A",
+          "guess": "METEOR"
+        },
+        {
+          "word": "5A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "6D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "8A",
+          "guess": "SHAKIB"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DOOM"
+        },
+        {
+          "word": "2D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "4A",
+          "guess": "METEOR"
+        },
+        {
+          "word": "5A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "8A",
+          "guess": "MASLUD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "7A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "4A",
+          "guess": "METEOR"
+        },
+        {
+          "word": "1D",
+          "guess": "DOOM"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

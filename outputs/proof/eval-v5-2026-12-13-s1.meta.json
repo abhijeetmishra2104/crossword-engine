@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-13-s1",
+  "news_date": "2026-12-13",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##GACHA##",
+        "####H#D##",
+        "##JHA#O##",
+        "##O##YOGI",
+        "GILL##R##",
+        "O#I######",
+        "A#E######",
+        "L########",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "GACHA",
+          "direction": "across",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "CHA",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "ADOOR",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "4A",
+          "answer": "JHA",
+          "direction": "across",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "4D",
+          "answer": "JOLIE",
+          "direction": "down",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "5A",
+          "answer": "YOGI",
+          "direction": "across",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "id": "6A",
+          "answer": "GILL",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "GOAL",
+          "direction": "down",
+          "row": 5,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "GACHA": 2,
+        "CHA": 2,
+        "ADOOR": 2,
+        "JHA": 2,
+        "JOLIE": 2,
+        "YOGI": 1,
+        "GILL": 2,
+        "GOAL": 1
+      },
+      "score": 1.482906
+    },
+    "levels": {
+      "GACHA": 2,
+      "CHA": 2,
+      "ADOOR": 2,
+      "JHA": 1,
+      "JOLIE": 1,
+      "YOGI": 1,
+      "GILL": 3,
+      "GOAL": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "GACHA",
+        "article_id": "18486af9f709",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2D",
+        "answer": "CHA",
+        "article_id": "49279a06d448",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "3D",
+        "answer": "ADOOR",
+        "article_id": "3d8116534d88",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "JHA",
+        "article_id": "57b08d4f6966",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "4D",
+        "answer": "JOLIE",
+        "article_id": "6eb7f7b288fd",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "YOGI",
+        "article_id": "e6f6d5c3f142",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6A",
+        "answer": "GILL",
+        "article_id": "9a77cc1b7721",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "GOAL",
+        "article_id": "57b08d4f6966",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.231338065334877,
+      "entertainment_fan": 5.112821958804354,
+      "current_affairs_fan": 5.291749913042922
+    },
+    "band_prob": {
+      "sports_fan": 0.6064203921775753,
+      "entertainment_fan": 0.6610858600529032,
+      "current_affairs_fan": 0.6565707618029972
+    },
+    "objective": -1.1974141333794246,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

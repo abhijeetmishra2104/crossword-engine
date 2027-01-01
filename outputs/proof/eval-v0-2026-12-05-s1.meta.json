@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-05-s1",
+  "news_date": "2026-12-05",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###S#K###",
+        "##JAGAN##",
+        "###L#S###",
+        "#GAMBHIR#",
+        "S##A#M###",
+        "THANDEL##",
+        "E#A##R###",
+        "A#P#YADAV",
+        "D########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "SALMAN",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "KASHMERA",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "3A",
+          "answer": "JAGAN",
+          "direction": "across",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "4A",
+          "answer": "GAMBHIR",
+          "direction": "across",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "5D",
+          "answer": "STEAD",
+          "direction": "down",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "6A",
+          "answer": "THANDEL",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "7D",
+          "answer": "AAP",
+          "direction": "down",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "8A",
+          "answer": "YADAV",
+          "direction": "across",
+          "row": 8,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "SALMAN": 3,
+        "KASHMERA": 4,
+        "JAGAN": 2,
+        "GAMBHIR": 2,
+        "STEAD": 1,
+        "THANDEL": 4,
+        "AAP": 1,
+        "YADAV": 1
+      },
+      "score": 1.486486
+    },
+    "levels": {
+      "SALMAN": 2,
+      "KASHMERA": 3,
+      "JAGAN": 1,
+      "GAMBHIR": 2,
+      "STEAD": 3,
+      "THANDEL": 1,
+      "AAP": 2,
+      "YADAV": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "SALMAN",
+        "article_id": "42c880747f86",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "KASHMERA",
+        "article_id": "4107b6aa750c",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "JAGAN",
+        "article_id": "8bb261d7dc81",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "GAMBHIR",
+        "article_id": "a9ef3e013162",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "5D",
+        "answer": "STEAD",
+        "article_id": "6bb27597956f",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "6A",
+        "answer": "THANDEL",
+        "article_id": "96b8ef43d207",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.5714285714285714
+      },
+      {
+        "word_id": "7D",
+        "answer": "AAP",
+        "article_id": "108aa57ab755",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "8A",
+        "answer": "YADAV",
+        "article_id": "dd10a341fa75",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.203531478905291,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

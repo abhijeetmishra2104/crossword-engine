@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "eval-v5-2026-12-13-s1",
+  "news_date": "2026-12-13",
+  "grid": [
+    "##GACHA##",
+    "####H#D##",
+    "##JHA#O##",
+    "##O##YOGI",
+    "GILL##R##",
+    "O#I######",
+    "A#E######",
+    "L########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GACHA",
+      "clue": "Moniker for the strategic player in the reality show",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss Malayalam 8 Winner Poll Results: Neha, Shijin, Komban, Azif or Noby – who leads?",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/bigg-boss-malayalam-8-winner-prediction-poll-results-neha-fathima-shijin-kadal-komban-azif-noby-11003490/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CHA",
+      "clue": "Partner of the groom at The Shilla Seoul wedding",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ha Jung Woo and Cha Jung Won tie the knot; Yoo Jae Suk, Park Chan Wook attend wedding",
+        "url": "https://indianexpress.com/article/entertainment/korean/ha-jung-woo-and-cha-jung-won-tie-the-knot-yoo-jae-suk-park-chan-wook-attend-wedding-11003930/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ADOOR",
+      "clue": "Director of the social drama Padayaatra",
+      "topic": "entertainment",
+      "source": {
+        "title": "Adoor Gopalakrishnan calls IFFK delegates ‘street crowd’ over applause for Mammootty",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/adoor-gopalakrishnan-calls-iffk-delegates-street-crowd-over-applause-for-mammootty-11003639/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "JHA",
+      "clue": "New JD(U) chief succeeding Nitish Kumar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sanjay Jha is new JD(U) chief, says will work to fill Nitish’s ‘big legacy’",
+        "url": "https://indianexpress.com/article/india/now-he-will-run-party-sanjay-jha-succeeds-nitish-kumar-as-jdu-national-president-11004052/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "JOLIE",
+      "clue": "Actor appearing on the Time100 red carpet",
+      "topic": "other",
+      "source": {
+        "title": "Angelina Jolie, Nita Ambani and Alia Bhatt add sparkle to Time100 red carpet",
+        "url": "https://indianexpress.com/article/lifestyle/fashion/angelina-jolie-nita-ambani-alia-bhatt-add-sparkle-time100-gala-11003642/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "YOGI",
+      "clue": "Chief Minister who unveiled four boosters before polls",
+      "topic": "other",
+      "source": {
+        "title": "Free scooty for girls, tabs: UP CM Yogi Adityanath unveils ‘4 boosters’ before polls",
+        "url": "https://indianexpress.com/article/cities/lucknow/yogi-adityanath-rani-lakshmibai-scooty-scheme-women-empowerment-up-polls-2027-11004298/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "GILL",
+      "clue": "He chose the batting order for the match in Visakhapatnam",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka 1st ODI live streaming guide for 1st ODI in Visakhapatnam",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-1st-odi-live-streaming-telecast-when-where-to-watch-visakhapatnam-11003291/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "GOAL",
+      "clue": "Achievement scored by the BJP in its recent campaign",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sanjay Jha is new JD(U) chief, says will work to fill Nitish’s ‘big legacy’",
+        "url": "https://indianexpress.com/article/india/now-he-will-run-party-sanjay-jha-succeeds-nitish-kumar-as-jdu-national-president-11004052/",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "WON"
+        },
+        {
+          "word": "3D",
+          "guess": "ADOOR"
+        },
+        {
+          "word": "4A",
+          "guess": "JHA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHA"
+        },
+        {
+          "word": "5A",
+          "guess": "YOGI"
+        },
+        {
+          "word": "6A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GACHA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHA"
+        },
+        {
+          "word": "3D",
+          "guess": "ADOOR"
+        },
+        {
+          "word": "4A",
+          "guess": "JHA"
+        },
+        {
+          "word": "4D",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "5A",
+          "guess": "YOGI"
+        },
+        {
+          "word": "6D",
+          "guess": "WINS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "WON"
+        },
+        {
+          "word": "3D",
+          "guess": "ADOOR"
+        },
+        {
+          "word": "4A",
+          "guess": "JHA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHA"
+        },
+        {
+          "word": "4D",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "5A",
+          "guess": "YOGI"
+        },
+        {
+          "word": "6D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

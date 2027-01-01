@@ -1,0 +1,206 @@
+{
+  "puzzle_id": "eval-v5-2026-11-21-s1",
+  "news_date": "2026-11-21",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#####B###",
+        "D####T#B#",
+        "H##KISHAN",
+        "A###R##N#",
+        "MITHAL#C#",
+        "I###N##R#",
+        "#BALI##O#",
+        "#######F#",
+        "##SAWANT#"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "BTS",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "2D",
+          "answer": "DHAMI",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3D",
+          "answer": "BANCROFT",
+          "direction": "down",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "id": "4A",
+          "answer": "KISHAN",
+          "direction": "across",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "5D",
+          "answer": "IRANI",
+          "direction": "down",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "6A",
+          "answer": "MITHAL",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "BALI",
+          "direction": "across",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "8A",
+          "answer": "SAWANT",
+          "direction": "across",
+          "row": 9,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "BTS": 1,
+        "DHAMI": 1,
+        "BANCROFT": 2,
+        "KISHAN": 3,
+        "IRANI": 3,
+        "MITHAL": 2,
+        "BALI": 1,
+        "SAWANT": 1
+      },
+      "score": 1.388889
+    },
+    "levels": {
+      "BTS": 1,
+      "DHAMI": 1,
+      "BANCROFT": 2,
+      "KISHAN": 2,
+      "IRANI": 1,
+      "MITHAL": 2,
+      "BALI": 1,
+      "SAWANT": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "BTS",
+        "article_id": "fdaeeee7845a",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2D",
+        "answer": "DHAMI",
+        "article_id": "641446859cfb",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "3D",
+        "answer": "BANCROFT",
+        "article_id": "5d1c250abbaa",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4A",
+        "answer": "KISHAN",
+        "article_id": "d181e9756205",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "IRANI",
+        "article_id": "d23b38166ba1",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "6A",
+        "answer": "MITHAL",
+        "article_id": "3129d94203e6",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7A",
+        "answer": "BALI",
+        "article_id": "42cd1c0ab2fe",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "8A",
+        "answer": "SAWANT",
+        "article_id": "af47b88c1398",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.843099605383206,
+      "entertainment_fan": 4.741416426851855,
+      "current_affairs_fan": 5.175577228527399
+    },
+    "band_prob": {
+      "sports_fan": 0.5418026754022689,
+      "entertainment_fan": 0.5442454428305972,
+      "current_affairs_fan": 0.7339829621358265
+    },
+    "objective": -1.3935672863769735,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "KHAN": "The answer is ambiguous as both Shah Rukh Khan and Salman Khan are mentioned in the article, and 'KHAN' could refer to either.",
+    "BATTER": "The answer 'BATTER' describes Sarfaraz Khan's role, but the clue describes the person (Sarfaraz Khan) rather than the role, and 'Sarfaraz' would be a more unique answer for the person described."
+  },
+  "clue_problems": {}
+}

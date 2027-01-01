@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-06-s1",
+  "news_date": "2026-12-06",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "CLAT#####",
+        "#A###B###",
+        "THANGARAJ",
+        "#O#V#N#R#",
+        "#R#I#A#I#",
+        "#E#DAR#N#",
+        "###I#A###",
+        "##SAMSON#",
+        "#####I###"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "CLAT",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "LAHORE",
+          "direction": "down",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "3D",
+          "answer": "BANARASI",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "THANGARAJ",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "NVIDIA",
+          "direction": "down",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "6D",
+          "answer": "ARIN",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "7A",
+          "answer": "DAR",
+          "direction": "across",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "id": "8A",
+          "answer": "SAMSON",
+          "direction": "across",
+          "row": 8,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "CLAT": 1,
+        "LAHORE": 2,
+        "BANARASI": 3,
+        "THANGARAJ": 4,
+        "NVIDIA": 3,
+        "ARIN": 1,
+        "DAR": 2,
+        "SAMSON": 2
+      },
+      "score": 1.486486
+    },
+    "levels": {
+      "CLAT": 2,
+      "LAHORE": 3,
+      "BANARASI": 1,
+      "THANGARAJ": 2,
+      "NVIDIA": 3,
+      "ARIN": 1,
+      "DAR": 2,
+      "SAMSON": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "CLAT",
+        "article_id": "9a1ee3f1561a",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "LAHORE",
+        "article_id": "a091021e5ec3",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "BANARASI",
+        "article_id": "896d9183d811",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "4A",
+        "answer": "THANGARAJ",
+        "article_id": "18c84590ef0e",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.4444444444444444
+      },
+      {
+        "word_id": "5D",
+        "answer": "NVIDIA",
+        "article_id": "c17fcbf59267",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "ARIN",
+        "article_id": "4fbd7c42ec07",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "DAR",
+        "article_id": "89991b5ffdb7",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "8A",
+        "answer": "SAMSON",
+        "article_id": "3d49609bca75",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.1986977940655352,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-02-s1",
+  "news_date": "2026-12-02",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "C#####A##",
+        "ACCENTURE",
+        "I#####D#R",
+        "N###A#I#G",
+        "E###B#T#O",
+        "#GAMBHIR#",
+        "##Z#A#O##",
+        "##A#S#N##",
+        "MODI#####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "CAINE",
+          "direction": "down",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "AUDITION",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "3A",
+          "answer": "ACCENTURE",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "ERGO",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "5D",
+          "answer": "ABBAS",
+          "direction": "down",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "6A",
+          "answer": "GAMBHIR",
+          "direction": "across",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "id": "7D",
+          "answer": "AZAD",
+          "direction": "down",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "8A",
+          "answer": "MODI",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "CAINE": 1,
+        "AUDITION": 2,
+        "ACCENTURE": 3,
+        "ERGO": 1,
+        "ABBAS": 1,
+        "GAMBHIR": 3,
+        "AZAD": 2,
+        "MODI": 1
+      },
+      "score": 1.233974
+    },
+    "levels": {
+      "CAINE": 2,
+      "AUDITION": 2,
+      "ACCENTURE": 2,
+      "ERGO": 1,
+      "ABBAS": 2,
+      "GAMBHIR": 2,
+      "AZAD": 1,
+      "MODI": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "CAINE",
+        "article_id": "806110196430",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "AUDITION",
+        "article_id": "b80c2144911d",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3A",
+        "answer": "ACCENTURE",
+        "article_id": "a9f904af0e24",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4D",
+        "answer": "ERGO",
+        "article_id": "1a38e25dec91",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "5D",
+        "answer": "ABBAS",
+        "article_id": "84fd408c2be0",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "6A",
+        "answer": "GAMBHIR",
+        "article_id": "81b5fbd1b066",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "7D",
+        "answer": "AZAD",
+        "article_id": "cd94cd84a159",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "MODI",
+        "article_id": "2f9364e1794b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.671333419955255,
+      "entertainment_fan": 5.166657118441744,
+      "current_affairs_fan": 5.182552331114362
+    },
+    "band_prob": {
+      "sports_fan": 0.52924616800851,
+      "entertainment_fan": 0.6425029858719733,
+      "current_affairs_fan": 0.6295484674370506
+    },
+    "objective": -1.4271679189785458,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

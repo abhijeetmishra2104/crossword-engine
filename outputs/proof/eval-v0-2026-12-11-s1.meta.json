@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-11-s1",
+  "news_date": "2026-12-11",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "####DUNGO",
+        "#######A#",
+        "##K####T#",
+        "##A#S##E#",
+        "BARRIERS#",
+        "##A#N#I##",
+        "##NADAL##",
+        "####H####",
+        "SUKHU####"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "DUNGO",
+          "direction": "across",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "2D",
+          "answer": "GATES",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "3D",
+          "answer": "KARAN",
+          "direction": "down",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "4D",
+          "answer": "SINDHU",
+          "direction": "down",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "5A",
+          "answer": "BARRIERS",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "RIL",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "7A",
+          "answer": "NADAL",
+          "direction": "across",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "id": "8A",
+          "answer": "SUKHU",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "DUNGO": 1,
+        "GATES": 2,
+        "KARAN": 2,
+        "SINDHU": 3,
+        "BARRIERS": 4,
+        "RIL": 2,
+        "NADAL": 3,
+        "SUKHU": 1
+      },
+      "score": 1.545455
+    },
+    "levels": {
+      "DUNGO": 2,
+      "GATES": 3,
+      "KARAN": 1,
+      "SINDHU": 2,
+      "BARRIERS": 3,
+      "RIL": 1,
+      "NADAL": 2,
+      "SUKHU": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "DUNGO",
+        "article_id": "75e8038f7561",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "GATES",
+        "article_id": "e8ba993c3ade",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "3D",
+        "answer": "KARAN",
+        "article_id": "9b239e1fb26c",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4D",
+        "answer": "SINDHU",
+        "article_id": "20949eaa04c3",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "BARRIERS",
+        "article_id": "e8ba993c3ade",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "RIL",
+        "article_id": "ae74ba9b54ce",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "7A",
+        "answer": "NADAL",
+        "article_id": "050a88b7b2be",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "8A",
+        "answer": "SUKHU",
+        "article_id": "1a57768bcaaa",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.1986977940655352,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

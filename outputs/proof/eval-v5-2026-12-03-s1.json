@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-03-s1",
+  "news_date": "2026-12-03",
+  "grid": [
+    "ARENA#M##",
+    "Z###SHAH#",
+    "A###H#M##",
+    "D#G#W#I##",
+    "#MODI#T##",
+    "##A#N#H##",
+    "GILL##A##",
+    "#########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ARENA",
+      "clue": "City Walk location for the December 2 performance",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mohanlal dances to Jailer 2’s ‘Ala Bolelo’, Paradise’s Aya Sher; performs with Manju Warrier",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/mohanlal-dances-to-jailer-2s-ala-bolelo-paradises-aya-sher-performs-with-manju-warrier-10989694/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "AZAD",
+      "clue": "Politician who likely crossed over to vote with the BJP",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mahua Moitra recounts the hour before Kirti Azad voted with the BJP",
+        "url": "https://indianexpress.com/article/india/mahua-moitra-kirti-azad-cross-voting-delimitation-bill-lok-sabha-10990035/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ASHWIN",
+      "clue": "Ex-spinner who said management is running a lorry over Siraj",
+      "topic": "sports",
+      "source": {
+        "title": "‘Why talk about patriotism?’: Ashwin slams Gambhir over Christchurch outburst",
+        "url": "https://indianexpress.com/article/sports/cricket/ashwin-slams-gautam-gambhir-new-zealand-test-press-conference-10989292/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MAMITHA",
+      "clue": "Star of the highest-grossing Malayalam film of all time",
+      "topic": "entertainment",
+      "source": {
+        "title": "After Bethlehem Kudumba Unit’s Rs 331 cr success, Nivin Pauly aims for Rs 1,000 cr Malayalam hit",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/after-bethlehm-kudumba-units-rs-331-cr-success-nivin-pauly-aims-for-rs-1000-cr-malayalam-hit-10989994/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "SHAH",
+      "clue": "Government supporter who rejected allegations of buying a majority",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A sea(t) change: 50% more MPs, 33% women, India’s political map to be redrawn",
+        "url": "https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "GOAL",
+      "clue": "Single scoring unit recorded by the Premier League giants",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s never-ending misery: 5 damning stats that sum up Premier League giants’ woes",
+        "url": "https://indianexpress.com/article/sports/football/manchester-united-premier-league-records-newcastle-relegation-mauricio-pochettino-10990068/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MODI",
+      "clue": "Prime Minister visiting Madurai to seek blessings",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Parliament win, PM Modi announces Madurai visit to site of temple lamp row",
+        "url": "https://indianexpress.com/article/india/pm-narendra-modi-madurai-visit-to-site-of-deepathoon-temple-lamp-row-10990309/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "GILL",
+      "clue": "Shark Tank India 6 judge who built OZiva",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shark Tank India 6 judge Aarti Gill: Rejected by 30 banks, built OZiva, sold to HUL for Rs 1,088 cr",
+        "url": "https://indianexpress.com/article/entertainment/television/shark-tank-india-6-judge-aarti-gill-rejected-by-30-banks-built-oziva-sold-to-hul-for-rs-1088-cr-10988328/",
+        "published_date": "2026-12-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "2D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "5D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ARENA"
+        },
+        {
+          "word": "1D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "5D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "4A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "5D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

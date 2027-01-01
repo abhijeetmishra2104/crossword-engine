@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-11-27-s1",
+  "news_date": "2026-11-27",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###K#####",
+        "###R#J###",
+        "###AKASH#",
+        "###U#I###",
+        "###SINGH#",
+        "KNEE##I##",
+        "H#####L##",
+        "ALI###L##",
+        "N########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "KRAUSE",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "JAIN",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "3A",
+          "answer": "AKASH",
+          "direction": "across",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "4A",
+          "answer": "SINGH",
+          "direction": "across",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "5D",
+          "answer": "GILL",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "6A",
+          "answer": "KNEE",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "KHAN",
+          "direction": "down",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "ALI",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "KRAUSE": 3,
+        "JAIN": 2,
+        "AKASH": 2,
+        "SINGH": 3,
+        "GILL": 1,
+        "KNEE": 2,
+        "KHAN": 2,
+        "ALI": 1
+      },
+      "score": 1.537037
+    },
+    "levels": {
+      "KRAUSE": 2,
+      "JAIN": 3,
+      "AKASH": 1,
+      "SINGH": 2,
+      "GILL": 3,
+      "KNEE": 1,
+      "KHAN": 1,
+      "ALI": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "KRAUSE",
+        "article_id": "e54801a81b04",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "JAIN",
+        "article_id": "62276071fc0f",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "AKASH",
+        "article_id": "b22835ddc4e7",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "SINGH",
+        "article_id": "3dfd3868e9d1",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "5D",
+        "answer": "GILL",
+        "article_id": "24143ba0e7c1",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6A",
+        "answer": "KNEE",
+        "article_id": "eba4601cf12a",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "KHAN",
+        "article_id": "a50060b1c5a8",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "ALI",
+        "article_id": "1f4022613201",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.201459553256446,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,215 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "2D",
+        "guess": "BOON",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "ANTHROPIC",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_________",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "CASINO",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____O",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "KISHAN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_I____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "DHANUSH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_H_N__H",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "SINNER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___N__",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "CHIPS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "C___S",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "IRANI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____I",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 17,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "3D",
+        "guess": "ANTHROPIC",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_________",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "CASINO",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "KISHAN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_I____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "DHANUSH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_H____H",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "SINNER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___N__",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "CHIPS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "C___S",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "IRANI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____I",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_O_N",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 17,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "3D",
+        "guess": "ANTHROPIC",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_________",
+        "attempt_no": 1
+      },
+      {
+        "word": "4A",
+        "guess": "CASINO",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "KISHAN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_I____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "CHIPS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "C____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "DHANUSH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_H____H",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "SINNER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "S__N__",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "IRANI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____I",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_O_N",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 17,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

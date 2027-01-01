@@ -1,0 +1,206 @@
+{
+  "puzzle_id": "eval-v0-2026-11-22-s1",
+  "news_date": "2026-11-22",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "####G##C#",
+        "####AHMAD",
+        "####R##R#",
+        "B###GILL#",
+        "U######S#",
+        "M#GREECE#",
+        "R###P##N#",
+        "A###F####",
+        "HARMONY##"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "GARG",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "2D",
+          "answer": "CARLSEN",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "3A",
+          "answer": "AHMAD",
+          "direction": "across",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "4D",
+          "answer": "BUMRAH",
+          "direction": "down",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "5A",
+          "answer": "GILL",
+          "direction": "across",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "6A",
+          "answer": "GREECE",
+          "direction": "across",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "7D",
+          "answer": "EPFO",
+          "direction": "down",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "id": "8A",
+          "answer": "HARMONY",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "GARG": 2,
+        "CARLSEN": 3,
+        "AHMAD": 2,
+        "BUMRAH": 1,
+        "GILL": 2,
+        "GREECE": 2,
+        "EPFO": 2,
+        "HARMONY": 2
+      },
+      "score": 1.457143
+    },
+    "levels": {
+      "GARG": 2,
+      "CARLSEN": 3,
+      "AHMAD": 1,
+      "BUMRAH": 2,
+      "GILL": 3,
+      "GREECE": 1,
+      "EPFO": 2,
+      "HARMONY": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "GARG",
+        "article_id": "352f2b69ee3a",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "CARLSEN",
+        "article_id": "ee3ad0fbb971",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "3A",
+        "answer": "AHMAD",
+        "article_id": "487112af84a2",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4D",
+        "answer": "BUMRAH",
+        "article_id": "3fc9d18d6476",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "5A",
+        "answer": "GILL",
+        "article_id": "923e0e0359db",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "GREECE",
+        "article_id": "8218512dda47",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7D",
+        "answer": "EPFO",
+        "article_id": "27af9995f9a4",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "HARMONY",
+        "article_id": "2a0a47bfc277",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2117157874029596,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "DEVIKA": "The answer names a victim of a terrorist attack.",
+    "ARYA": "the clue gives away 6D"
+  },
+  "clue_problems": {}
+}

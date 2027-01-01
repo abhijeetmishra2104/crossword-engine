@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "eval-v5-2026-12-04-s1",
+  "news_date": "2026-12-04",
+  "grid": [
+    "#########",
+    "#######B#",
+    "JAIN#DOOM",
+    "I#Y####K#",
+    "T#ELBA#S#",
+    "E#R##X#H#",
+    "S##KHARI#",
+    "H####R###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "BOKSHI",
+      "clue": "Cinema arrival for those devouring witchy tales",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bokshi movie review: Bhargav Saikia’s horror film finds magic in Himalayan folklore",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/bokshi-movie-review-bhargav-saikias-horror-film-finds-magic-in-himalayan-folklore-10991235/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JAIN",
+      "clue": "He aims to facilitate prompt action against wire thieves",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways eyes smart monitoring system to prevent overhead wire theft",
+        "url": "https://indianexpress.com/article/india/railways-eyes-smart-monitoring-system-to-prevent-overhead-wire-theft-10991448/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "JITESH",
+      "clue": "He removed his helmet near the middle of the pitch",
+      "topic": "sports",
+      "source": {
+        "title": "Jitesh delivers under pressure, hits 3rd fifty in row to help Baroda reach final",
+        "url": "https://indianexpress.com/article/sports/cricket/jitesh-sharma-3rd-50-in-row-baroda-final-syed-mushtaq-ali-10992036/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "IYER",
+      "clue": "ODI vice-captain who lost his leadership role",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer loses India ODI vice-captaincy. Is his World Cup spot at risk?",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-loses-india-odi-vice-captaincy-world-cup-spot-risk-10992186/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "DOOM",
+      "clue": "Threat encompassing universes in the upcoming film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday unveils exclusive footage: Doom traps Thor on destroyed land, Watch",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-unveil-exclusive-footage-doom-traps-thor-on-destroyed-land-watch-10991993/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "ELBA",
+      "clue": "Co-director who keeps the film small and steady",
+      "topic": "entertainment",
+      "source": {
+        "title": "Above the Below movie review: Idris Elba fronts a taut survival thriller",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/above-the-below-movie-review-idris-elba-fronts-a-taut-survival-thriller-10991488/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "AXAR",
+      "clue": "Dependable all-rounder mentioned in the World Cup selection debate",
+      "topic": "sports",
+      "source": {
+        "title": "Why picking Jadeja over Axar doesn’t make sense with the World Cup a year away",
+        "url": "https://indianexpress.com/article/sports/cricket/ravindra-jadeja-over-axar-patel-india-team-no-sense-world-cup-year-10992001/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "KHARI",
+      "clue": "UP river bridge receiving major infrastructure upgrades",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways upgrades 137-year-old Khari River Bridge in UP, paving way for faster trains on Delhi-Chennai route",
+        "url": "https://indianexpress.com/article/india/railways-upgrades-137-year-old-khari-river-bridge-in-up-paving-way-for-faster-trains-on-delhi-chennai-route-10991860/",
+        "published_date": "2026-12-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JITESH"
+        },
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BOKSHI"
+        },
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "5A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "6D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "2A",
+          "guess": "JAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "KHARI"
+        },
+        {
+          "word": "6D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

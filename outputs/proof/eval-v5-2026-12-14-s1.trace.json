@@ -1,0 +1,207 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "JAISWAL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "FEIGE",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "MARSH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "RAHUL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__H__",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "I_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____R",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____L",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 13,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "JAISWAL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "FEIGE",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "JOHAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "EETHA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "E___A",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "RAHUL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "R____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "MARSH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____H",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "I_____T_",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____L",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 15,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "JAISWAL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "FEIGE",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "MARSH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "KAMAL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "RAHUL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__H_L",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "I_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____R",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "E____",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 13,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

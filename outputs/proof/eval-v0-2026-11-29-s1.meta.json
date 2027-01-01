@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v0-2026-11-29-s1",
+  "news_date": "2026-11-29",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "SAWANT###",
+        "###S#####",
+        "###T#####",
+        "###R#Y##S",
+        "##GOGOL#C",
+        "###N#R##A",
+        "#DHANKHAR",
+        "#A#U#E##P",
+        "#S#T#RANA"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "SAWANT",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "ASTRONAUT",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "YORKER",
+          "direction": "down",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "id": "4D",
+          "answer": "SCARPA",
+          "direction": "down",
+          "row": 4,
+          "col": 9
+        },
+        {
+          "id": "5A",
+          "answer": "GOGOL",
+          "direction": "across",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "6A",
+          "answer": "DHANKHAR",
+          "direction": "across",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "DAS",
+          "direction": "down",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "7A",
+          "answer": "RANA",
+          "direction": "across",
+          "row": 9,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "SAWANT": 1,
+        "ASTRONAUT": 3,
+        "YORKER": 3,
+        "SCARPA": 2,
+        "GOGOL": 2,
+        "DHANKHAR": 4,
+        "DAS": 1,
+        "RANA": 2
+      },
+      "score": 1.473684
+    },
+    "levels": {
+      "SAWANT": 2,
+      "ASTRONAUT": 3,
+      "YORKER": 1,
+      "SCARPA": 2,
+      "GOGOL": 3,
+      "DHANKHAR": 1,
+      "DAS": 2,
+      "RANA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "SAWANT",
+        "article_id": "3724e4a01ee4",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "2D",
+        "answer": "ASTRONAUT",
+        "article_id": "99dea0642982",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "YORKER",
+        "article_id": "f40fe64e56e7",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4D",
+        "answer": "SCARPA",
+        "article_id": "0d621c4dff8e",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5A",
+        "answer": "GOGOL",
+        "article_id": "b6919890b769",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "DHANKHAR",
+        "article_id": "8973393e9b1e",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "DAS",
+        "article_id": "4f7a7cb1b1c6",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "7A",
+        "answer": "RANA",
+        "article_id": "20e82fcc74a1",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2094771735361136,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "BHUVAN": "The answer names a person accused of a crime."
+  },
+  "clue_problems": {}
+}

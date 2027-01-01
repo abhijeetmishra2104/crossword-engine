@@ -1,0 +1,215 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "2D",
+        "guess": "GATES",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "SINDHU",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "RIL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "NADAL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "__D_L",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "SUKHU",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____U",
+        "attempt_no": 1
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___G_",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____N",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____I_RS",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "DUNGO",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "GATES",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "G____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "KARAN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "RIL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "__R___RS",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "N___L",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "2D",
+        "guess": "GATES",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "BARRIERS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______S",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "RIL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "R__",
+        "attempt_no": 1
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___G_",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "__R__",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_I____",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____L",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

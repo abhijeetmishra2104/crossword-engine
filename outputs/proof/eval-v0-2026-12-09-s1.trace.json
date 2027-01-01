@@ -1,0 +1,183 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "GUKESH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "GILL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "SPIRIT",
+        "correct": false,
+        "confidence": 30.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_U___I",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 12,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "GUKESH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "PEEVES",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "GILL",
+        "correct": true,
+        "confidence": 90.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_U___I",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____E",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____S",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 13,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "GUKESH",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "GILL",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "GUMANI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_U___I",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "HARP",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "MINIS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "PICHAI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "P__H_I",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_A__E",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____S",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-08-s1",
+  "news_date": "2026-12-08",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###F#####",
+        "IBRAHIM##",
+        "#A#W###C#",
+        "#C#A###U#",
+        "#HUDCO#M#",
+        "#C##H##M#",
+        "BHATIA#I#",
+        "#A##P##N#",
+        "#N##SMASH"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "FAWAD",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2A",
+          "answer": "IBRAHIM",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3D",
+          "answer": "BACHCHAN",
+          "direction": "down",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "4D",
+          "answer": "CUMMINS",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "5A",
+          "answer": "HUDCO",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "CHIPS",
+          "direction": "down",
+          "row": 5,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "BHATIA",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "SMASH",
+          "direction": "across",
+          "row": 9,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "FAWAD": 2,
+        "IBRAHIM": 2,
+        "BACHCHAN": 3,
+        "CUMMINS": 1,
+        "HUDCO": 3,
+        "CHIPS": 3,
+        "BHATIA": 2,
+        "SMASH": 2
+      },
+      "score": 1.461538
+    },
+    "levels": {
+      "FAWAD": 2,
+      "IBRAHIM": 3,
+      "BACHCHAN": 1,
+      "CUMMINS": 2,
+      "HUDCO": 3,
+      "CHIPS": 1,
+      "BHATIA": 2,
+      "SMASH": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "FAWAD",
+        "article_id": "d4b3365494ce",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2A",
+        "answer": "IBRAHIM",
+        "article_id": "c57e0ed50ebc",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "3D",
+        "answer": "BACHCHAN",
+        "article_id": "002f8e74c8e9",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "4D",
+        "answer": "CUMMINS",
+        "article_id": "337b0ba5cabb",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      },
+      {
+        "word_id": "5A",
+        "answer": "HUDCO",
+        "article_id": "7efce33e5e81",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "6D",
+        "answer": "CHIPS",
+        "article_id": "ab398bee29de",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "7A",
+        "answer": "BHATIA",
+        "article_id": "97680deb4216",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "8A",
+        "answer": "SMASH",
+        "article_id": "7a48958cf1f9",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2005727940655353,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

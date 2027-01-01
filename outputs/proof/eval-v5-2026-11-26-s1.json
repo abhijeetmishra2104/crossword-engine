@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v5-2026-11-26-s1",
+  "news_date": "2026-11-26",
+  "grid": [
+    "###S##P##",
+    "##MIRZA##",
+    "###R##N##",
+    "#KHAN#T##",
+    "#H#J#####",
+    "#A###IBM#",
+    "#R####A##",
+    "#GANGULY#",
+    "#E####I##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SIRAJ",
+      "clue": "Fast bowler omitted from the second Test playing XI",
+      "topic": "sports",
+      "source": {
+        "title": "India vs New Zealand 2nd Test Playing 11: Will Mohammed Siraj and Ravindra Jadeja play?",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-new-zealand-2nd-test-playing-11-will-mohammed-siraj-and-ravindra-jadeja-play-10979889/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PANT",
+      "clue": "Indian superstar playing club cricket",
+      "topic": "sports",
+      "source": {
+        "title": "Who’s Stan Stan? Rishabh Pant plays club cricket before operating F1 simulator",
+        "url": "https://indianexpress.com/article/sports/cricket/rishabh-pant-new-zealand-club-cricket-stan-stan-f1-10979834/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "MIRZA",
+      "clue": "Co-star of Nawazuddin Siddiqui in the new medical drama",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dr Hassan trailer: Nawazuddin Siddiqui steps into Hugh Laurie’s shoes for House adaptation",
+        "url": "https://indianexpress.com/article/entertainment/web-series/dr-hassan-trailer-nawazuddin-siddiqui-indian-house-adaptation-watch-trailer-10979747/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "KHAN",
+      "clue": "Pillion rider who caught a ball to win a prize",
+      "topic": "other",
+      "source": {
+        "title": "Pakistan pillion rider catches cricket ball one-handed, wins Rs 10,000 prize",
+        "url": "https://indianexpress.com/article/trending/trending-globally/pakistan-pillion-rider-catches-cricket-ball-one-handed-wins-rs-10000-prize-10980092/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "KHARGE",
+      "clue": "Leader urging collective work during seat-sharing negotiations",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Imran Masood’s ‘servant’ jibe, Congress chief’s ‘work on the ground’ message: 5 points",
+        "url": "https://indianexpress.com/article/india/congress-sp-seat-sharing-up-mallikarjun-kharge-imran-masood-servant-row-work-on-the-ground-10979863/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "IBM",
+      "clue": "American technology major ending US visa sponsorship",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IBM ends US visa sponsorship, hundreds of Indians face exit",
+        "url": "https://indianexpress.com/article/world/us-news/ibm-ends-h-1b-green-card-sponsorship-for-most-us-consulting-roles-impact-on-indians-10979852/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "BALI",
+      "clue": "Former marketing professional making headlines for a playful selfie",
+      "topic": "entertainment",
+      "source": {
+        "title": "Who is Sahiba Bali? Her Gurpurab post with Arjun Kapoor sparks dating rumours",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/who-is-sahiba-bali-her-gurpurab-post-with-arjun-kapoor-sparks-dating-rumours-10979452/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GANGULY",
+      "clue": "Ex-cricketer who cautioned against comparing the teenager to legends",
+      "topic": "sports",
+      "source": {
+        "title": "‘Don’t make comparisons and all’: Ganguly on Sooryavanshi",
+        "url": "https://indianexpress.com/article/sports/cricket/dont-make-comparisons-and-all-ganguly-on-sooryavanshi-10979071/",
+        "published_date": "2026-11-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "5A",
+          "guess": "IBM"
+        },
+        {
+          "word": "7A",
+          "guess": "GANGULY"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "3A",
+          "guess": "MIRZA"
+        },
+        {
+          "word": "5A",
+          "guess": "IBM"
+        },
+        {
+          "word": "6D",
+          "guess": "BALI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "4D",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "5A",
+          "guess": "IBM"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

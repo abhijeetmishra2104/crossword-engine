@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-11-s1",
+  "news_date": "2026-12-11",
+  "grid": [
+    "####DUNGO",
+    "#######A#",
+    "##K####T#",
+    "##A#S##E#",
+    "BARRIERS#",
+    "##A#N#I##",
+    "##NADAL##",
+    "####H####",
+    "SUKHU####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "DUNGO",
+      "clue": "Artist who created the award-winning graphic novel",
+      "topic": "entertainment",
+      "source": {
+        "title": "In Waves movie review: Riding the waves of love, grief and loss",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/in-waves-movie-review-riding-the-waves-of-love-grief-and-loss-11000838/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "GATES",
+      "clue": "He warns that AI will grant hackers unprecedented technological power",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Something happening every week’: Bill Gates warns of cyberattack surge",
+        "url": "https://indianexpress.com/article/world/something-happening-every-week-bill-gates-cyberattack-surge-artificial-intelligence-regulation-security-threat-us-congress-anthropic-openai-11002015/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "KARAN",
+      "clue": "Talk show host considering a change in cosmetic plans",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar on getting Botox after Ibrahim Ali Khan’s cheeky remark: ‘Might rethink’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-on-getting-botox-after-ibrahim-ali-khans-cheeky-remark-11001364/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "SINDHU",
+      "clue": "Athlete who finished third in her group on Friday",
+      "topic": "sports",
+      "source": {
+        "title": "Sindhu’s last 21-point match ends in 21-12, 21-9 win",
+        "url": "https://indianexpress.com/article/sports/badminton/pv-sindhu-21-12-21-9-win-pornpawee-chochuwong-bwf-world-tour-finals-last-21-point-match-11001503/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BARRIERS",
+      "clue": "What currently possesses low levels according to a warning about AI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Something happening every week’: Bill Gates warns of cyberattack surge",
+        "url": "https://indianexpress.com/article/world/something-happening-every-week-bill-gates-cyberattack-surge-artificial-intelligence-regulation-security-threat-us-congress-anthropic-openai-11002015/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "RIL",
+      "clue": "Private sector giant involved in a long gas dispute",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Explained: RIL’s 13-year gas dispute, and its Rs 16,371-cr settlement with government",
+        "url": "https://indianexpress.com/article/explained/explained-economics/how-ril-government-reached-a-truce-and-16371-crores-settlement-11001424/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "NADAL",
+      "clue": "Spaniard who said his words regarding the Serbian were misrepresented",
+      "topic": "sports",
+      "source": {
+        "title": "Rafael Nadal clarifies Novak Djokovic 25th Grand Slam remarks: ‘Context matters’",
+        "url": "https://indianexpress.com/article/sports/tennis/rafael-nadal-clarifies-novak-djokovic-25th-grand-slam-remarks-context-matters-11000577/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SUKHU",
+      "clue": "Chief Minister with new loan limits for ministers and Speaker",
+      "topic": "other",
+      "source": {
+        "title": "Himachal doubles house, vehicle loan ceiling for ministers, Speaker to Rs 1 crore",
+        "url": "https://indianexpress.com/article/cities/chandigarh/himachal-pradesh-ministers-house-vehicle-loan-limit-rs-1-crore-11001975/",
+        "published_date": "2026-12-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GATES"
+        },
+        {
+          "word": "4D",
+          "guess": "SINDHU"
+        },
+        {
+          "word": "6D",
+          "guess": "RIL"
+        },
+        {
+          "word": "7A",
+          "guess": "NADAL"
+        },
+        {
+          "word": "8A",
+          "guess": "SUKHU"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DUNGO"
+        },
+        {
+          "word": "2D",
+          "guess": "GATES"
+        },
+        {
+          "word": "3D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "6D",
+          "guess": "RIL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GATES"
+        },
+        {
+          "word": "5A",
+          "guess": "BARRIERS"
+        },
+        {
+          "word": "6D",
+          "guess": "RIL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

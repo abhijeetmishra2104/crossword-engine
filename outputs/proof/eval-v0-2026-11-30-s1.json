@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v0-2026-11-30-s1",
+  "news_date": "2026-11-30",
+  "grid": [
+    "##M######",
+    "#KARAN###",
+    "##L#D####",
+    "##I#V####",
+    "LAKHIA#S#",
+    "#K##S##T#",
+    "MALHOTRA#",
+    "#S##R##R#",
+    "#H##Y#ACE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MALIK",
+      "clue": "Pakistani official whose wife used the land route last week",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pak minister’s wife crosses Attari-Wagah border: Who is allowed to use the land route?",
+        "url": "https://indianexpress.com/article/explained/explained-global/attari-wagah-india-pakistan-border-crossing-rules-10984789/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "KARAN",
+      "clue": "He invested in a painting that is now worth eight crore",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar was ridiculed by dad Yash for buying Rs 5 lakh painting; it’s worth Rs 8 cr now",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-ridiculed-rs-5-lakh-raza-painting-dad-yash-johar-worth-rs-8-cr-now-10984564/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ADVISORY",
+      "clue": "May 8 directive issued by the Indian I&B Ministry",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pakistan urges Netflix to suspend Indian content over Jo Bachay Hain Sang Samait Lo row",
+        "url": "https://indianexpress.com/article/entertainment/web-series/pakistan-urges-netflix-to-suspend-indian-content-over-jo-bachay-hain-sang-samait-lo-row-10985240/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "LAKHIA",
+      "clue": "Filmmaker who heard warnings about the lead actor's refusal",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan braved Ladakh’s harsh conditions for Maatrubhumi: ‘He won’t do this’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-braved-ladakhs-harsh-conditions-for-maatrubhumi-10985354/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "AKASH",
+      "clue": "He took five wickets as New Zealand scored 356",
+      "topic": "sports",
+      "source": {
+        "title": "‘Far better than anyone else in modern game’: Hadlee’s high praise for Bumrah",
+        "url": "https://indianexpress.com/article/sports/cricket/richard-hadlee-high-praise-jasprit-bumrah-india-new-zealand-10985074/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "STARC",
+      "clue": "Cricketer who previously walked away from the IPL",
+      "topic": "sports",
+      "source": {
+        "title": "Marco Jansen walks away from the IPL, and he may not be the last",
+        "url": "https://indianexpress.com/article/sports/cricket/marco-jansen-walks-away-ipl-retirement-may-not-be-last-10985488/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MALHOTRA",
+      "clue": "He will announce the six rate-setters' decision at 10am on Friday",
+      "topic": "current_affairs",
+      "source": {
+        "title": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
+        "url": "https://indianexpress.com/article/business/economy/gdp-growth-rate-indian-economy-grows-7-9-in-july-september-quarter-beats-rbi-forecast-10984906/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 7,
+      "answer": "ACE",
+      "clue": "Winning shot that closed out the deciding doubles match",
+      "topic": "sports",
+      "source": {
+        "title": "‘This one hurts a lot’: Alcaraz on the Davis Cup final that got away",
+        "url": "https://indianexpress.com/article/sports/tennis/carlos-alcaraz-davis-cup-final-spain-italy-hurts-a-lot-10984852/",
+        "published_date": "2026-11-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "5D",
+          "guess": "AKASH"
+        },
+        {
+          "word": "6D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "8A",
+          "guess": "ACE"
+        },
+        {
+          "word": "3D",
+          "guess": "ADVISORY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KARAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ADVISORY"
+        },
+        {
+          "word": "8A",
+          "guess": "ACE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MALIK"
+        },
+        {
+          "word": "7A",
+          "guess": "MALHOTRA"
+        },
+        {
+          "word": "8A",
+          "guess": "ACE"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

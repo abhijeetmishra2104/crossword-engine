@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-13-s1",
+  "news_date": "2026-12-13",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "YOGI#####",
+        "##O##M###",
+        "#GACHA##G",
+        "##L##N##I",
+        "#####D##L",
+        "##MEGHWAL",
+        "#####A#Z#",
+        "###MENDIS",
+        "#####A#F#"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "YOGI",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "GOAL",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "3D",
+          "answer": "MANDHANA",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "GACHA",
+          "direction": "across",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "5D",
+          "answer": "GILL",
+          "direction": "down",
+          "row": 3,
+          "col": 9
+        },
+        {
+          "id": "6A",
+          "answer": "MEGHWAL",
+          "direction": "across",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "7D",
+          "answer": "AZIF",
+          "direction": "down",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "id": "8A",
+          "answer": "MENDIS",
+          "direction": "across",
+          "row": 8,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "YOGI": 1,
+        "GOAL": 2,
+        "MANDHANA": 3,
+        "GACHA": 2,
+        "GILL": 1,
+        "MEGHWAL": 3,
+        "AZIF": 2,
+        "MENDIS": 2
+      },
+      "score": 1.470588
+    },
+    "levels": {
+      "YOGI": 2,
+      "GOAL": 3,
+      "MANDHANA": 1,
+      "GACHA": 2,
+      "GILL": 3,
+      "MEGHWAL": 1,
+      "AZIF": 2,
+      "MENDIS": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "YOGI",
+        "article_id": "e6f6d5c3f142",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "GOAL",
+        "article_id": "57b08d4f6966",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "MANDHANA",
+        "article_id": "d8584fef5f77",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "4A",
+        "answer": "GACHA",
+        "article_id": "18486af9f709",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5D",
+        "answer": "GILL",
+        "article_id": "9a77cc1b7721",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6A",
+        "answer": "MEGHWAL",
+        "article_id": "f7d26ce5429a",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "7D",
+        "answer": "AZIF",
+        "article_id": "18486af9f709",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "MENDIS",
+        "article_id": "54a809aa0a57",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2087179740077043,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

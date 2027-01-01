@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-20-s1",
+  "news_date": "2026-12-20",
+  "grid": [
+    "##BAVUMA#",
+    "######O##",
+    "######D##",
+    "###BCCI##",
+    "###U###K#",
+    "###D#J#U#",
+    "###GTA#M#",
+    "###E#I#A#",
+    "JEETENDRA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "BAVUMA",
+      "clue": "Leader of the Proteas during their 218-run defeat",
+      "topic": "sports",
+      "source": {
+        "title": "‘Quite a timid showing by us’: Bavuma after South Africa’s loss to England",
+        "url": "https://indianexpress.com/article/sports/cricket/temba-bavuma-timid-showing-south-africa-loss-england-1st-test-11014066/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MODI",
+      "clue": "He encouraged households to take advantage of recent trade agreements",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi urges BJP workers to pitch trade pacts door-to-door, cites Rs 15 lakh crore push",
+        "url": "https://indianexpress.com/article/india/pm-narendra-modi-bjp-national-executive-trade-deals-outreach-us-canada-eu-11014071/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "BCCI",
+      "clue": "Cricket governing body targeted in a cyberattack",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BCCI targeted, money routed via 57 accounts: Inside the Rs 92.5-crore Bank of Maharashtra cyberattack",
+        "url": "https://indianexpress.com/article/explained/bcci-targeted-inside-bank-of-maharashtra-cyberattack-11013560/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "BUDGET",
+      "clue": "Disagreement over this amount between Chopra and Hrithik",
+      "topic": "entertainment",
+      "source": {
+        "title": "Only Hrithik Roshan could direct Krrish 4, says Rakesh Roshan: ‘Krrish is in his DNA’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/only-hrithik-roshan-could-direct-krrish-4-says-rakesh-roshan-11013563/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "KUMAR",
+      "clue": "He confirmed that criminals compromised the one-time password system",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI says funds are secure after cyber-attack on Bank of Maharashtra",
+        "url": "https://indianexpress.com/article/sports/cricket/bcci-cyber-attack-bank-of-maharashtra-pune-3-92-crore-reversed-11013634/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "JAIN",
+      "clue": "Gynaecologist explaining differences in sanitary pad types",
+      "topic": "other",
+      "source": {
+        "title": "Organic vs inorganic sanitary pads: Gynaecologist explains differences in comfort, absorbency, cost and health",
+        "url": "https://indianexpress.com/article/lifestyle/health/switch-to-organic-pads-during-period-9838980/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "GTA",
+      "clue": "Title facing restrictions due to nudity and violence",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From Iran to Iraq: Why countries are banning GTA 6 despite its record-breaking launch",
+        "url": "https://indianexpress.com/article/world/iran-bans-gta-6-grand-theft-auto-vi-violence-nudity-iraq-tajikistan-jordan-11014131/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "JEETENDRA",
+      "clue": "Actor who decided to give up alcohol 27 years ago",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I wouldn’t have survived another two months’: Jeetendra recalls quitting alcohol 27 years ago",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/jeetendra-alcohol-addiction-sobriety-27-years-not-survived-2-months-doctor-11013493/",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "3A",
+          "guess": "BCCI"
+        },
+        {
+          "word": "7A",
+          "guess": "JEETENDRA"
+        },
+        {
+          "word": "4D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "3A",
+          "guess": "BCCI"
+        },
+        {
+          "word": "3D",
+          "guess": "BUDGET"
+        },
+        {
+          "word": "7A",
+          "guess": "JEETENDRA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "3A",
+          "guess": "BCCI"
+        },
+        {
+          "word": "6A",
+          "guess": "GTA"
+        },
+        {
+          "word": "7A",
+          "guess": "JEETENDRA"
+        },
+        {
+          "word": "4D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

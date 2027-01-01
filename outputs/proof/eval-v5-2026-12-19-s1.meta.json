@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-19-s1",
+  "news_date": "2026-12-19",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#######N#",
+        "#H##AKRAM",
+        "FOG##O#V#",
+        "#W###H#Y#",
+        "#AKMAL#A#",
+        "#R#I#I###",
+        "#D#R#####",
+        "###Z#####",
+        "#KHAN####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "NAVYA",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "2D",
+          "answer": "HOWARD",
+          "direction": "down",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "3A",
+          "answer": "AKRAM",
+          "direction": "across",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "4D",
+          "answer": "KOHLI",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "5A",
+          "answer": "FOG",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "6A",
+          "answer": "AKMAL",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "7D",
+          "answer": "MIRZA",
+          "direction": "down",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "8A",
+          "answer": "KHAN",
+          "direction": "across",
+          "row": 9,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "NAVYA": 1,
+        "HOWARD": 2,
+        "AKRAM": 2,
+        "KOHLI": 2,
+        "FOG": 1,
+        "AKMAL": 3,
+        "MIRZA": 2,
+        "KHAN": 1
+      },
+      "score": 1.451613
+    },
+    "levels": {
+      "NAVYA": 2,
+      "HOWARD": 2,
+      "AKRAM": 2,
+      "KOHLI": 2,
+      "FOG": 3,
+      "AKMAL": 2,
+      "MIRZA": 2,
+      "KHAN": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "NAVYA",
+        "article_id": "d602e4320485",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "HOWARD",
+        "article_id": "bf6c458fd5c9",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3A",
+        "answer": "AKRAM",
+        "article_id": "ca146e5d1c0b",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4D",
+        "answer": "KOHLI",
+        "article_id": "1d3c6369b2c4",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "FOG",
+        "article_id": "119202497327",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "6A",
+        "answer": "AKMAL",
+        "article_id": "b24ff9ed2427",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "7D",
+        "answer": "MIRZA",
+        "article_id": "0686c9ec859d",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "8A",
+        "answer": "KHAN",
+        "article_id": "fa6e333750bb",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.584632352097589,
+      "entertainment_fan": 5.384580198639821,
+      "current_affairs_fan": 5.342200663987663
+    },
+    "band_prob": {
+      "sports_fan": 0.6309066778674426,
+      "entertainment_fan": 0.66059588785515,
+      "current_affairs_fan": 0.5626094189932344
+    },
+    "objective": -1.3112258706531819,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

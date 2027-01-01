@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-11-22-s1",
+  "news_date": "2026-11-22",
+  "grid": [
+    "#########",
+    "##E######",
+    "##P#DIPKE",
+    "##F#Y####",
+    "#GOWN#S##",
+    "####AHMAD",
+    "#ALAM#I##",
+    "#P##O#T##",
+    "#L####H##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "EPFO",
+      "clue": "Organisation planning a tech revamp and a February launch",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EPFO 3.0 likely in February; set for tech revamp, plans PF net for gig workers",
+        "url": "https://indianexpress.com/article/business/epfo-3-0-february-tech-revamp-plans-pf-net-gig-workers-10974019/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "DIPKE",
+      "clue": "Accuser of the leader selling the coastal state to outsiders",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Goa, CJP’s Dipke slams CM: ‘You are the one selling state to friends from outside’",
+        "url": "https://indianexpress.com/article/india/cockroach-janta-party-abhijeet-dipke-targets-pramod-sawant-goa-section-39a-townships-10974045/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "DYNAMO",
+      "clue": "Label for a man who smokes 80 cigarettes a day",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘He is a human dynamo’: Raza Murad is baffled by Shah Rukh Khan’s energy on set",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/raza-murad-is-baffled-by-shah-rukh-khans-energy-on-set-10973579/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "GOWN",
+      "clue": "White piece of clothing worn during the exchange of vows",
+      "topic": "entertainment",
+      "source": {
+        "title": "Miley Cyrus ties the knot with Maxx Morando, see first pictures",
+        "url": "https://indianexpress.com/article/entertainment/music/miley-cyrus-ties-the-knot-with-maxx-morando-see-first-pictures-10973647/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "SMITH",
+      "clue": "Leader who failed to halt the idea raised by Warner",
+      "topic": "sports",
+      "source": {
+        "title": "Geoffrey Boycott tears into Australia over Sandpapergate: ‘A whole team cheating’",
+        "url": "https://indianexpress.com/article/sports/cricket/geoffrey-boycott-tears-into-australia-over-sandpapergate-a-whole-team-cheating-10973419/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "AHMAD",
+      "clue": "Afghanistan cricketer who will miss Dhoni's finishing abilities",
+      "topic": "sports",
+      "source": {
+        "title": "Noor Ahmad says he will miss MS Dhoni’s ‘stumping’ and ‘finishing abilities’",
+        "url": "https://indianexpress.com/article/sports/cricket/noor-ahmad-says-he-will-miss-ms-dhonis-stumping-and-finishing-abilities-10973669/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ALAM",
+      "clue": "Railways pacer who made his domestic debut",
+      "topic": "sports",
+      "source": {
+        "title": "Jamshed Alam fled home at 13. Then he picked 4 wickets in 4 balls on debut",
+        "url": "https://indianexpress.com/article/sports/cricket/jamshed-alam-four-wickets-four-balls-railways-debut-journey-10973930/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "APL",
+      "clue": "Company acquiring two businesses from Tata Steel",
+      "topic": "current_affairs",
+      "source": {
+        "title": "APL Apollo Tubes to acquire two Tata Steel businesses for Rs 28,000 crore",
+        "url": "https://indianexpress.com/article/business/companies/apl-apollo-two-tata-steel-businesses-acquisition-10974047/",
+        "published_date": "2026-11-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EPFO"
+        },
+        {
+          "word": "2A",
+          "guess": "DIPKE"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "5A",
+          "guess": "AHMAD"
+        },
+        {
+          "word": "6A",
+          "guess": "ALAM"
+        },
+        {
+          "word": "6D",
+          "guess": "APL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EPFO"
+        },
+        {
+          "word": "2A",
+          "guess": "DIPKE"
+        },
+        {
+          "word": "3A",
+          "guess": "GOWN"
+        },
+        {
+          "word": "6A",
+          "guess": "ALAM"
+        },
+        {
+          "word": "2D",
+          "guess": "DYNAMO"
+        },
+        {
+          "word": "5A",
+          "guess": "AHMAD"
+        },
+        {
+          "word": "6D",
+          "guess": "APL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EPFO"
+        },
+        {
+          "word": "2A",
+          "guess": "DIPKE"
+        },
+        {
+          "word": "6A",
+          "guess": "ALAM"
+        },
+        {
+          "word": "6D",
+          "guess": "APL"
+        },
+        {
+          "word": "4D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

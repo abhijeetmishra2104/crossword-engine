@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v5-2026-12-09-s1",
+  "news_date": "2026-12-09",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#####BRAR",
+        "###Q##B##",
+        "##CUMMINS",
+        "###O#####",
+        "###T#C##M",
+        "##FARAH#I",
+        "#####K##N",
+        "####PEDDI",
+        "########S"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "BRAR",
+          "direction": "across",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "2D",
+          "answer": "RBI",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "3D",
+          "answer": "QUOTA",
+          "direction": "down",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "4A",
+          "answer": "CUMMINS",
+          "direction": "across",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "5D",
+          "answer": "CAKE",
+          "direction": "down",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "id": "6D",
+          "answer": "MINIS",
+          "direction": "down",
+          "row": 5,
+          "col": 9
+        },
+        {
+          "id": "7A",
+          "answer": "FARAH",
+          "direction": "across",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "8A",
+          "answer": "PEDDI",
+          "direction": "across",
+          "row": 8,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "BRAR": 1,
+        "RBI": 2,
+        "QUOTA": 2,
+        "CUMMINS": 2,
+        "CAKE": 2,
+        "MINIS": 1,
+        "FARAH": 2,
+        "PEDDI": 2
+      },
+      "score": 1.340502
+    },
+    "levels": {
+      "BRAR": 1,
+      "RBI": 1,
+      "QUOTA": 1,
+      "CUMMINS": 2,
+      "CAKE": 2,
+      "MINIS": 2,
+      "FARAH": 1,
+      "PEDDI": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "BRAR",
+        "article_id": "b955af594df5",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "RBI",
+        "article_id": "8cfe3c9df227",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "3D",
+        "answer": "QUOTA",
+        "article_id": "76c9d5f9bad8",
+        "topic": "other",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "CUMMINS",
+        "article_id": "9d5ba2052f68",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "5D",
+        "answer": "CAKE",
+        "article_id": "c66dc6eb76a9",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "MINIS",
+        "article_id": "0d87c5016af5",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "7A",
+        "answer": "FARAH",
+        "article_id": "6d2a2caafedf",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "8A",
+        "answer": "PEDDI",
+        "article_id": "d05799fd022a",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.926323344452914,
+      "entertainment_fan": 5.106262745168165,
+      "current_affairs_fan": 5.146613527175996
+    },
+    "band_prob": {
+      "sports_fan": 0.5941398200556549,
+      "entertainment_fan": 0.623523500269552,
+      "current_affairs_fan": 0.6194975242690264
+    },
+    "objective": -1.3508358763851938,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "HARP": "The clue makes a game of a real person's illness/medical history."
+  },
+  "clue_problems": {}
+}

@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "eval-v0-2026-12-10-s1",
+  "news_date": "2026-12-10",
+  "grid": [
+    "###M###P#",
+    "##KAUSHAL",
+    "#G#H#O#T#",
+    "SHAH#L#T#",
+    "#O#I#D#I#",
+    "#S###I#N#",
+    "KHARGE#S#",
+    "#####R#O#",
+    "#####SEN#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MAHHI",
+      "clue": "Reality star who discussed her readiness to leave the house",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Other contestants seen on Bigg Boss 20 only because of Qazi Touqeer’: Mahhi Vij",
+        "url": "https://indianexpress.com/article/entertainment/television/other-contestants-seen-on-bigg-boss-20-only-because-of-qazi-touqeer-mahhi-vij-10999982/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "PATTINSON",
+      "clue": "Future stealthy assassin in a forthcoming James Bond film",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Collapses under its own weight’: Dune 3 receives mixed early reviews from critics",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/timothee-chalamet-zendaya-dune-3-receives-mixed-early-reviews-from-critics-10999666/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "KAUSHAL",
+      "clue": "Actor starring in the upcoming film Love & War",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vicky Kaushal on Love & War: ‘Still can’t believe I’m in a Sanjay Leela Bhansali film’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/vicky-kaushal-on-love-war-still-cant-believe-im-in-a-sanjay-leela-bhansali-film-10999812/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "SOLDIERS",
+      "clue": "Those shown drinking and dancing in the film's song",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Salman Khan was so excited about Madirapan’: Maatrubhumi choreographer recalls amid legal battle",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-was-so-excited-about-madirapan-maatrubhumi-choreographer-11000327/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "GHOSH",
+      "clue": "Partner who upped the scoring rate once settled",
+      "topic": "sports",
+      "source": {
+        "title": "Harmanpreet Kaur, unburdened, hits maiden Test hundred to put India in charge",
+        "url": "https://indianexpress.com/article/sports/cricket/harmanpreet-kaur-unburdened-captain-maiden-test-century-india-11000469/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SHAH",
+      "clue": "Union Home Minister announcing operations to make cyberspace safe",
+      "topic": "current_affairs",
+      "source": {
+        "title": "26,268 complaints, Rs 133 crore lost: How fake government apps emptied bank accounts",
+        "url": "https://indianexpress.com/article/india/apk-apps-cyber-scams-mha-alert-133-crore-losses-2026-11000252/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "KHARGE",
+      "clue": "Home Minister who is piloting the first Bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Target RSS? Inside Karnataka’s Bills mandating nod for gatherings, registration for groups",
+        "url": "https://indianexpress.com/article/explained/explained-law/target-rss-karnatakas-bills-nod-gatherings-registration-11000221/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "SEN",
+      "clue": "Badminton player who won his match in Hangzhou",
+      "topic": "sports",
+      "source": {
+        "title": "Lakshya Sen downs Anders Antonsen despite frittering usual lead – this time 11-1",
+        "url": "https://indianexpress.com/article/sports/badminton/lakshya-sen-downs-anders-antonsen-frittering-lead-11000268/",
+        "published_date": "2026-12-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KAUSHAL"
+        },
+        {
+          "word": "8A",
+          "guess": "SEN"
+        },
+        {
+          "word": "6A",
+          "guess": "AMIT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MAHHI"
+        },
+        {
+          "word": "2D",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "3A",
+          "guess": "KAUSHAL"
+        },
+        {
+          "word": "4D",
+          "guess": "SOLDIERS"
+        },
+        {
+          "word": "5D",
+          "guess": "KITTY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KAUSHAL"
+        },
+        {
+          "word": "7A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "8A",
+          "guess": "LEE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

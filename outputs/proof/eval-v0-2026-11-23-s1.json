@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "eval-v0-2026-11-23-s1",
+  "news_date": "2026-11-23",
+  "grid": [
+    "######H##",
+    "##G#DRAWS",
+    "##I#H#A##",
+    "#ULVA#S##",
+    "##L#N#A##",
+    "###HUANG#",
+    "####S##O#",
+    "MITCHELL#",
+    "#######D#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "HAASAN",
+      "clue": "Performer who described her early career procedure as painful",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shruti Haasan opens up about getting nose job: ‘If I lied, it would have been embarrassing’",
+        "url": "https://indianexpress.com/article/entertainment/tamil/shruti-haasan-opens-up-about-getting-nose-job-suhasini-10975101/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "GILL",
+      "clue": "Leader who found the pitch lacked enough movement for victory",
+      "topic": "sports",
+      "source": {
+        "title": "‘Not a great Test wicket’: Shubman Gill complains after India’s bid for victory foiled in 1st Test",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-vs-new-zealand-ind-vs-nz-1st-test-wicket-wellington-pitch-10974947/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "DRAWS",
+      "clue": "Outcomes that were more common before the WTC",
+      "topic": "sports",
+      "source": {
+        "title": "‘Not a great Test wicket’: Shubman Gill complains after India’s bid for victory foiled in 1st Test",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-vs-new-zealand-ind-vs-nz-1st-test-wicket-wellington-pitch-10974947/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "DHANUSH",
+      "clue": "Star of the actioner that entered the 100 crore club",
+      "topic": "entertainment",
+      "source": {
+        "title": "OM worldwide box office collection: Dhanush-Mammootty actioner earns Rs 101.7 crore",
+        "url": "https://indianexpress.com/article/entertainment/tamil/om-worldwide-box-office-collection-dhanush-mammootty-actioner-rs-107-cr-10974993/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ULVA",
+      "clue": "He hit the final boundary to secure victory against Pakistan",
+      "topic": "sports",
+      "source": {
+        "title": "Quote Hanger: From Mikel Arteta Exclusive to U19 hero Ulva’s last ball 4 & Gukesh’s Rook memory",
+        "url": "https://indianexpress.com/article/sports/indian-express-quotes-week-arteta-gukesh-sindarov-ulva-manvanth-10974040/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "HUANG",
+      "clue": "CEO whose return caused shares to jump 33 per cent",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia shares jump 33% on Jensen Huang’s surprise return",
+        "url": "https://indianexpress.com/article/world/nvidia-shares-jump-premarket-trading-board-reinstates-jensen-huang-as-ceo-10975334/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "GOLD",
+      "clue": "Commodity that rose by Rs 2,899 in futures trade on Monday",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gold Rate Today, 23 November 2026: Gold prices spike to Rs 1,24,677 per 10 grams after hitting 14-month low",
+        "url": "https://indianexpress.com/article/business/market/gold-rate-today-23-november-2026-gold-prices-spike-to-rs-124677-per-10-grams-after-hitting-14-month-low-10974713/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "MITCHELL",
+      "clue": "Resolute batter who denied a Wellington victory",
+      "topic": "sports",
+      "source": {
+        "title": "India’s WTC final hopes on edge as Mitchell, Phillips deny Wellington victory",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-new-zealand-1st-test-draw-wellington-wtc-final-chances-10974277/",
+        "published_date": "2026-11-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "3A",
+          "guess": "DRAWS"
+        },
+        {
+          "word": "3D",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "4A",
+          "guess": "ULVA"
+        },
+        {
+          "word": "5A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "6D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SHRUTI"
+        },
+        {
+          "word": "3D",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "5A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "1D",
+          "guess": "HAASAN"
+        },
+        {
+          "word": "7A",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "6D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "3A",
+          "guess": "DRAWS"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "5A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "6D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "7A",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "3A",
+          "guess": "DRAWS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

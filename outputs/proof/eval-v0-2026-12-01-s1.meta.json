@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-01-s1",
+  "news_date": "2026-12-01",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###C#####",
+        "##BHAT###",
+        "#D#O##E##",
+        "BAJPAYEE#",
+        "#S#R##T##",
+        "##GAMBHIR",
+        "######A#A",
+        "########J",
+        "####ALEXA"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "CHOPRA",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2A",
+          "answer": "BHAT",
+          "direction": "across",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "3D",
+          "answer": "DAS",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "4D",
+          "answer": "EETHA",
+          "direction": "down",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "id": "5A",
+          "answer": "BAJPAYEE",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "6A",
+          "answer": "GAMBHIR",
+          "direction": "across",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "7D",
+          "answer": "RAJA",
+          "direction": "down",
+          "row": 6,
+          "col": 9
+        },
+        {
+          "id": "8A",
+          "answer": "ALEXA",
+          "direction": "across",
+          "row": 9,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "CHOPRA": 3,
+        "BHAT": 1,
+        "DAS": 1,
+        "EETHA": 2,
+        "BAJPAYEE": 3,
+        "GAMBHIR": 3,
+        "RAJA": 2,
+        "ALEXA": 1
+      },
+      "score": 1.470588
+    },
+    "levels": {
+      "CHOPRA": 2,
+      "BHAT": 3,
+      "DAS": 1,
+      "EETHA": 2,
+      "BAJPAYEE": 3,
+      "GAMBHIR": 1,
+      "RAJA": 2,
+      "ALEXA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "CHOPRA",
+        "article_id": "a3bfddc9570a",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2A",
+        "answer": "BHAT",
+        "article_id": "1d3585a86cea",
+        "topic": "other",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3D",
+        "answer": "DAS",
+        "article_id": "d908be04d2b8",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4D",
+        "answer": "EETHA",
+        "article_id": "98b6e40af841",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "BAJPAYEE",
+        "article_id": "0bb9b723d9bc",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "6A",
+        "answer": "GAMBHIR",
+        "article_id": "404ba5f4999d",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "7D",
+        "answer": "RAJA",
+        "article_id": "9ae2d0e0fefe",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "ALEXA",
+        "article_id": "4aaa4996bfcb",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.211500767017362,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

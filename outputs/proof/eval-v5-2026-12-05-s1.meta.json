@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-05-s1",
+  "news_date": "2026-12-05",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "#####IYER",
+        "##C#E###O",
+        "#GREEN##N",
+        "##O#T###A",
+        "##S#H###L",
+        "##S#ANAND",
+        "######A#O",
+        "###CHIP##"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "IYER",
+          "direction": "across",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "2D",
+          "answer": "RONALDO",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "3D",
+          "answer": "CROSS",
+          "direction": "down",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "4D",
+          "answer": "EETHA",
+          "direction": "down",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "5A",
+          "answer": "GREEN",
+          "direction": "across",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "6A",
+          "answer": "ANAND",
+          "direction": "across",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "id": "7D",
+          "answer": "AAP",
+          "direction": "down",
+          "row": 7,
+          "col": 7
+        },
+        {
+          "id": "8A",
+          "answer": "CHIP",
+          "direction": "across",
+          "row": 9,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "IYER": 1,
+        "RONALDO": 2,
+        "CROSS": 1,
+        "EETHA": 2,
+        "GREEN": 2,
+        "ANAND": 3,
+        "AAP": 2,
+        "CHIP": 1
+      },
+      "score": 1.346675
+    },
+    "levels": {
+      "IYER": 1,
+      "RONALDO": 2,
+      "CROSS": 1,
+      "EETHA": 2,
+      "GREEN": 2,
+      "ANAND": 1,
+      "AAP": 1,
+      "CHIP": 3
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "IYER",
+        "article_id": "6af8b3fccc0e",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "RONALDO",
+        "article_id": "867ea660dc87",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "3D",
+        "answer": "CROSS",
+        "article_id": "46a67cc0d325",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4D",
+        "answer": "EETHA",
+        "article_id": "aefad6e4dd5b",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "GREEN",
+        "article_id": "e14f4bdf2aae",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "ANAND",
+        "article_id": "4b143675dc75",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "7D",
+        "answer": "AAP",
+        "article_id": "108aa57ab755",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "8A",
+        "answer": "CHIP",
+        "article_id": "2fb6477658ed",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.3222784259006595,
+      "entertainment_fan": 4.8328214663268625,
+      "current_affairs_fan": 5.55233722703235
+    },
+    "band_prob": {
+      "sports_fan": 0.6794934047521084,
+      "entertainment_fan": 0.5643925922051832,
+      "current_affairs_fan": 0.6469885496410569
+    },
+    "objective": -1.2691732505252427,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

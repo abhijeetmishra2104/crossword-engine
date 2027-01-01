@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "eval-v0-2026-11-29-s1",
+  "news_date": "2026-11-29",
+  "grid": [
+    "SAWANT###",
+    "###S#####",
+    "###T#####",
+    "###R#Y##S",
+    "##GOGOL#C",
+    "###N#R##A",
+    "#DHANKHAR",
+    "#A#U#E##P",
+    "#S#T#RANA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SAWANT",
+      "clue": "Lawmaker asserting the Speaker has not ruled on the move's legality",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Uddhav Sena whips six MPs who joined Shinde over delimitation, says they’re still ours",
+        "url": "https://indianexpress.com/article/india/shiv-sena-ubt-three-line-whip-six-mps-shinde-delimitation-bill-special-session-10983409/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ASTRONAUT",
+      "clue": "Career goal supported by a husband in the story",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pushpa director pays Rs 1 lakh to Allu Aravind after losing Aakasamlo Oka Tara challenge",
+        "url": "https://indianexpress.com/article/entertainment/telugu/sukumar-pays-rs-1-lakh-to-allu-aravind-aakasamlo-oka-tara-challenge-10983285/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "YORKER",
+      "clue": "Effective delivery for the end overs in white-ball cricket",
+      "topic": "sports",
+      "source": {
+        "title": "Weight of ball behind loss of swing in white-ball cricket, claims Deepak Chahar",
+        "url": "https://indianexpress.com/article/sports/cricket/deepak-chahar-weight-of-ball-white-ball-loss-of-swing-10983713/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "SCARPA",
+      "clue": "Athlete who introduced South American youngsters to Leo Tolstoy",
+      "topic": "sports",
+      "source": {
+        "title": "How a footballer made youngsters in South America fall in love with Leo Tolstoy",
+        "url": "https://indianexpress.com/article/sports/football/gustavo-scarpa-leo-tolstoy-book-review-gen-z-south-america-10983695/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "GOGOL",
+      "clue": "Man who suffered a breakdown before his death in 1852",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/russian-ai-model-fills-void-in-unfinished-gogol-novel-not-everyone-is-happy-10983010/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "DHANKHAR",
+      "clue": "Former Vice President moving into a private flat on December 1",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dhankhar yet to get government residence, to move into private flat on Dec 1",
+        "url": "https://indianexpress.com/article/india/jagdeep-dhankhar-govt-residence-private-flat-tilak-marg-dec-1-10983512/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "DAS",
+      "clue": "Press Club of India speaker citing Assam and Jammu and Kashmir",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SIR, delimitation, simultaneous polls can finish Indian democracy: CJP",
+        "url": "https://indianexpress.com/article/india/delimitation-bill-cjp-bjp-gerrymandering-allegations-10983582/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "RANA",
+      "clue": "Actor appearing with Manoj Bajpayee on a Netflix comedy show",
+      "topic": "entertainment",
+      "source": {
+        "title": "Manoj Bajpayee on why he keeps working despite wife Neha asking for more family time",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/manoj-bajpayee-on-why-he-keeps-working-despite-wife-neha-asking-for-more-family-time-10983286/",
+        "published_date": "2026-11-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "YORKER"
+        },
+        {
+          "word": "4D",
+          "guess": "SCARPA"
+        },
+        {
+          "word": "6A",
+          "guess": "DHANKHAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ASTRONAUT"
+        },
+        {
+          "word": "6A",
+          "guess": "DHANKHAR"
+        },
+        {
+          "word": "3D",
+          "guess": "YORKER"
+        },
+        {
+          "word": "7A",
+          "guess": "RANA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAWANT"
+        },
+        {
+          "word": "5A",
+          "guess": "GOGOL"
+        },
+        {
+          "word": "3D",
+          "guess": "YORKER"
+        },
+        {
+          "word": "6A",
+          "guess": "DHANKHAR"
+        },
+        {
+          "word": "6D",
+          "guess": "DAS"
+        },
+        {
+          "word": "7A",
+          "guess": "RAVI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

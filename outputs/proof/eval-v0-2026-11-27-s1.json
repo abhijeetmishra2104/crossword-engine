@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "eval-v0-2026-11-27-s1",
+  "news_date": "2026-11-27",
+  "grid": [
+    "###K#####",
+    "###R#J###",
+    "###AKASH#",
+    "###U#I###",
+    "###SINGH#",
+    "KNEE##I##",
+    "H#####L##",
+    "ALI###L##",
+    "N########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "KRAUSE",
+      "clue": "Leader of Germany's bid who has held office for six months",
+      "topic": "sports",
+      "source": {
+        "title": "Munich 2036 Olympics bid: ‘Strong competition, but nothing to be ashamed of with our bid,’ says Mayor",
+        "url": "https://indianexpress.com/article/sports/munich-2036-olympics-bid-strong-competition-but-nothing-to-be-ashamed-of-with-our-bid-says-mayor-10980973/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "JAIN",
+      "clue": "He and his wife provided the largest ever individual donation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chennai couple donates Rs 208-crore gold, diamonds to Tirupati temple trust",
+        "url": "https://indianexpress.com/article/india/chennai-couple-gold-ornaments-diamonds-tirupati-temple-trust-10980763/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "AKASH",
+      "clue": "Pacer who powered India's post-Lunch burst on Day 1",
+      "topic": "sports",
+      "source": {
+        "title": "‘Bowling in good area, play with patience’: Akash Deep on how post-Lunch burst came on Day 1 of IND vs NZ 2nd Test",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-new-zealand-2nd-test-akash-deep-post-lunch-spell-10981111/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "SINGH",
+      "clue": "Executive who noted the potential for 30,000 daily flights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Have asked Centre to let us invest in airlines, facilitate their development: Adani Group CFO",
+        "url": "https://indianexpress.com/article/business/adani-group-cfo-jugeshinder-robbie-singh-confirms-government-request-invest-in-airlines-omda-cross-holding-rules-10981682/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "GILL",
+      "clue": "Leader who cited the short gap between games",
+      "topic": "sports",
+      "source": {
+        "title": "Was decision to take draw in first IND vs NZ Test right call?",
+        "url": "https://indianexpress.com/article/sports/cricket/was-decision-to-take-draw-in-first-ind-vs-nz-test-right-call-10980468/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KNEE",
+      "clue": "Body part requiring surgery for the Australian Open champion",
+      "topic": "sports",
+      "source": {
+        "title": "Jannik Sinner to miss Australian Open 2027 after surgery",
+        "url": "https://indianexpress.com/article/sports/tennis/jannik-sinner-to-miss-australian-open-2027-after-surgery-10980589/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "KHAN",
+      "clue": "Superstar who spoke about his kingdom of love",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Don’t have fandom, I have kingdom of love’: Shah Rukh Khan at King song ‘Daddy Cool’ launch",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/what-shah-rukh-khan-said-at-king-song-daddy-cool-launch-10981543/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ALI",
+      "clue": "Collaborator who believes the new role will help the actor in life",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imtiaz Ali on Ranbir Kapoor’s Ramayana: ‘I think playing Lord Rama will help him a lot in life’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/imtiaz-ali-talks-about-ranbir-kapoor-playing-lord-rama-in-ramayana-10980822/",
+        "published_date": "2026-11-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KRAUSE"
+        },
+        {
+          "word": "3A",
+          "guess": "AKASH"
+        },
+        {
+          "word": "6A",
+          "guess": "KNEE"
+        },
+        {
+          "word": "6D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "ALI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AKASH"
+        },
+        {
+          "word": "7A",
+          "guess": "ALI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JAIN"
+        },
+        {
+          "word": "3A",
+          "guess": "AKASH"
+        },
+        {
+          "word": "4A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "6D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "ALI"
+        },
+        {
+          "word": "6A",
+          "guess": "KNEE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

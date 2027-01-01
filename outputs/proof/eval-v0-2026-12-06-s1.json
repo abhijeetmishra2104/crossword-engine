@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-06-s1",
+  "news_date": "2026-12-06",
+  "grid": [
+    "CLAT#####",
+    "#A###B###",
+    "THANGARAJ",
+    "#O#V#N#R#",
+    "#R#I#A#I#",
+    "#E#DAR#N#",
+    "###I#A###",
+    "##SAMSON#",
+    "#####I###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CLAT",
+      "clue": "Test conducted on December 6 for law school entry",
+      "topic": "other",
+      "source": {
+        "title": "CLAT 2027 exam analysis: Easy paper overall, Quantitative Techniques slightly tougher",
+        "url": "https://indianexpress.com/article/education/clat-2027-exam-analysis-section-wise-difficulty-level-expected-cut-off-10994315/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "LAHORE",
+      "clue": "Station served by the track where prayers were offered",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why Pakistan is offering black goat ‘sacrifice’ on railway tracks",
+        "url": "https://indianexpress.com/article/world/pakistan-railways-sacrifices-black-goats-lahore-tracks-prevent-train-accidents-10994156/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "BANARASI",
+      "clue": "Traditional red saree worn by the actress for her wedding",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mimi Chakraborty reveals identity of husband, marine engineer Siddhartha; shares wedding pics",
+        "url": "https://indianexpress.com/article/entertainment/regional/mimi-chakraborty-reveals-identity-of-husband-marine-engineer-siddhartha-shares-wedding-pics-10993691/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "THANGARAJ",
+      "clue": "Former minister who believes ideology matters more than the party",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DMK expels ex-minister over delimitation dissent, he says ‘ideology more important than party’",
+        "url": "https://indianexpress.com/article/india/dmk-expels-former-minister-mano-thangaraj-delimitation-bill-row-10994161/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "NVIDIA",
+      "clue": "Business under scrutiny that faces no criminal evidence",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia, Jensen Huang committed a crime? No evidence, says US Justice Department",
+        "url": "https://indianexpress.com/article/world/us-doj-no-evidence-crime-nvidia-ceo-jensen-huang-china-chips-todd-blanche-10994223/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "ARIN",
+      "clue": "Apple employee and son of Madhuri Dixit and Dr Nene",
+      "topic": "entertainment",
+      "source": {
+        "title": "No Bollywood, Madhuri Dixit-Dr Nene’s son Arin is building AI at Apple, Ryan has a Y Combinator-backed startup",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/madhuri-dixit-dr-nene-son-arin-building-ai-apple-ryan-y-combinator-backed-startup-10993608/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "DAR",
+      "clue": "Player who powered Baroda past Andhra in Nagpur",
+      "topic": "sports",
+      "source": {
+        "title": "Rasikh Dar’s all-round show fires Baroda to record-equalling third SMAT title",
+        "url": "https://indianexpress.com/article/sports/cricket/baroda-defeat-andhra-win-third-smat-title-2026-final-rasikh-dar-10994192/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "SAMSON",
+      "clue": "Kerala batter left out of the T20I squad",
+      "topic": "sports",
+      "source": {
+        "title": "‘India could have dropped Abhishek for Sanju, but…’: Former opener on T20I squad",
+        "url": "https://indianexpress.com/article/sports/cricket/former-cricketer-says-it-is-abhishek-who-should-have-been-axed-not-samson-10993820/",
+        "published_date": "2026-12-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARIN"
+        },
+        {
+          "word": "7A",
+          "guess": "DAR"
+        },
+        {
+          "word": "8A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "1A",
+          "guess": "CLAT"
+        },
+        {
+          "word": "3D",
+          "guess": "BANARASI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BANARASI"
+        },
+        {
+          "word": "5D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARIN"
+        },
+        {
+          "word": "7A",
+          "guess": "DAR"
+        },
+        {
+          "word": "1A",
+          "guess": "LSAT"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CLAT"
+        },
+        {
+          "word": "2D",
+          "guess": "LAHORE"
+        },
+        {
+          "word": "5D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARIN"
+        },
+        {
+          "word": "7A",
+          "guess": "DAR"
+        },
+        {
+          "word": "3D",
+          "guess": "BANARASI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

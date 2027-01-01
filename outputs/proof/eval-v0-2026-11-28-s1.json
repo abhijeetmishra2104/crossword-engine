@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-11-28-s1",
+  "news_date": "2026-11-28",
+  "grid": [
+    "###F#####",
+    "#C#U##L##",
+    "#HALDEA##",
+    "#H##E#V##",
+    "DAS#E#A##",
+    "#T##PANT#",
+    "#H##I#I##",
+    "####K####",
+    "###HASHMI"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "FUL",
+      "clue": "Dish made with boiled fava beans, onions, lemon and spices",
+      "topic": "other",
+      "source": {
+        "title": "How this 46-yr-old eatery was built on warmth, generosity and a taste of home for foreign students",
+        "url": "https://indianexpress.com/article/cities/pune/hite-bar-camp-pune-46-year-legacy-burgers-shawarmas-abbas-mohammad-ali-sabuni-student-hospitality-10982735/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "CHHATH",
+      "clue": "Occasion followed by over 1 crore travelers returning home",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Chhath Puja, East Central Railway carries over 1 crore passengers in 10 days, earns Rs 238 crore",
+        "url": "https://indianexpress.com/article/india/east-central-railway-passengers-chhath-puja-2026-10982655/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "LAVANI",
+      "clue": "Folk dance style featured in Shraddha Kapoor's longest film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor’s Eetha is her longest film yet at 2 hours 52 minutes, gets UA 16+ certificate",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shraddha-kapoors-eetha-is-her-longest-film-yet-at-2-hours-52-minutes-gets-ua-16-certificate-10982453/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "HALDEA",
+      "clue": "Expert who noted that non-institutional investors held 11%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "98% of company resolutions pass despite institutional investor dissent: Report",
+        "url": "https://indianexpress.com/article/business/98-percent-resolutions-pass-despite-institutional-dissent-high-promoter-shareholding-prime-database-investors-10981931/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "DEEPIKA",
+      "clue": "Tournament leader with 12 goals scored",
+      "topic": "sports",
+      "source": {
+        "title": "No stopping Marijne’s girls: India beat China 3-1 to win ACT Hockey",
+        "url": "https://indianexpress.com/article/sports/hockey/india-beat-china-women-asian-champions-trophy-final-fourth-title-10982792/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DAS",
+      "clue": "CJP co-convener whose birth name was kept secret",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Is CJP’s Saurav Das actually Yogesh Sharma? What he said",
+        "url": "https://indianexpress.com/article/india/saurav-das-cjp-passport-name-yogesh-sharma-row-foreign-funding-delimitation-bill-10982720/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "PANT",
+      "clue": "Batter who surpassed Ben Stokes for a six-hitting record",
+      "topic": "sports",
+      "source": {
+        "title": "Rishabh Pant becomes highest six-hitter in WTC history, surpasses Ben Stokes",
+        "url": "https://indianexpress.com/article/sports/cricket/rishabh-pant-most-sixes-wtc-history-india-vs-new-zealand-stokes-record-10981994/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "HASHMI",
+      "clue": "Actor starring in the new film Gunmaaster G9",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gunmaaster G9 box office: Emraan Hashmi’s latest makes 1/6th of Awarapan 2, earns Rs 4.3 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/gunmaaster-g9-box-office-collection-day-1-emraan-hashmi-film-earns-rs-4-crore-cant-beat-awarapan-2-10981954/",
+        "published_date": "2026-11-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHHATH"
+        },
+        {
+          "word": "5D",
+          "guess": "DEEPIKA"
+        },
+        {
+          "word": "6A",
+          "guess": "DAS"
+        },
+        {
+          "word": "7A",
+          "guess": "PANT"
+        },
+        {
+          "word": "8A",
+          "guess": "HASHMI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FUL"
+        },
+        {
+          "word": "2D",
+          "guess": "CHHATH"
+        },
+        {
+          "word": "3D",
+          "guess": "LAVANI"
+        },
+        {
+          "word": "6A",
+          "guess": "DAS"
+        },
+        {
+          "word": "7A",
+          "guess": "PANT"
+        },
+        {
+          "word": "8A",
+          "guess": "HASHMI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHHATH"
+        },
+        {
+          "word": "4A",
+          "guess": "HALDEA"
+        },
+        {
+          "word": "6A",
+          "guess": "DAS"
+        },
+        {
+          "word": "7A",
+          "guess": "PANT"
+        },
+        {
+          "word": "8A",
+          "guess": "EMRAAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

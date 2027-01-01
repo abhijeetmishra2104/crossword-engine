@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-07-s1",
+  "news_date": "2026-12-07",
+  "grid": [
+    "#########",
+    "M#######G",
+    "O#A#####O",
+    "DORFMAN#K",
+    "I#T##H##U",
+    "##E#KAPIL",
+    "##T##N###",
+    "BRAR#ASIF",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Prime Minister visiting the Czech Republic and Belgium this December",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi to visit US, Canada as part of four-nation tour, attend G20 summit in Miami",
+        "url": "https://indianexpress.com/article/india/pm-modi-four-nation-visit-czech-republic-canada-us-g20-belgium-10995541/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "GOKUL",
+      "clue": "Malayalam actor marrying his longtime girlfriend",
+      "topic": "entertainment",
+      "source": {
+        "title": "Suresh Gopi’s son Gokul Suresh to marry longtime girlfriend; Amit Shah likely to attend: reports",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/suresh-gopi-son-gokul-suresh-to-marry-longtime-girlfriend-amit-shah-reports-10994943/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "ARTETA",
+      "clue": "Coach who praised his team's recent performances",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’",
+        "url": "https://indianexpress.com/article/sports/cricket/arsenal-manager-mikel-arteta-after-draw-against-spurs-put-the-boots-on-and-go-there-10994935/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "DORFMAN",
+      "clue": "Legal professional involved in a high-profile national security case",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Ring actor David Dorfman grills Nvidia’s Jensen Huang over affair with ‘Chinese spy’",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/the-ring-actor-david-dorfman-grills-nvidias-jensen-huang-over-affair-with-chinese-spy-10995555/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "AHANA",
+      "clue": "Esha Deol's sister who works as a counselor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Esha Deol reveals sister Ahana is mental health, addiction counselor: ‘Shies away from limelight’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/esha-deol-reveals-sister-ahana-mental-health-counselor-hema-malini-dharmendra-daughter-shy-away-from-limelight-10995081/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "KAPIL",
+      "clue": "Delhi resident who is India's second-youngest International Master",
+      "topic": "sports",
+      "source": {
+        "title": "11-year-old Aarit Kapil becomes India’s second-youngest International Master",
+        "url": "https://indianexpress.com/article/sports/chess/aarit-kapil-11-india-second-youngest-international-master-pragg-10995777/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "BRAR",
+      "clue": "Shooter who secured silver at the ISSF World Cup Final",
+      "topic": "sports",
+      "source": {
+        "title": "Simranpreet Brar ends 2026 season with silver medal at ISSF World Cup Final",
+        "url": "https://indianexpress.com/article/sports/simranpreet-brar-2026-season-silver-medal-issf-world-cup-final-10995788/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "ASIF",
+      "clue": "Up-and-coming star who recalled the director's reaction",
+      "topic": "entertainment",
+      "source": {
+        "title": "Late director Rajesh Pillai broke down when Amitabh Bachchan called him after watching Traffic",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/late-director-rajesh-pillai-broke-down-when-amitabh-bachchan-called-him-after-watching-traffic-10995038/",
+        "published_date": "2026-12-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOKUL"
+        },
+        {
+          "word": "3D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5D",
+          "guess": "AHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "AMIT"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOKUL"
+        },
+        {
+          "word": "5D",
+          "guess": "AHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIF"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4A",
+          "guess": "DORFMAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "GOKUL"
+        },
+        {
+          "word": "5D",
+          "guess": "AHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "8A",
+          "guess": "AMIT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

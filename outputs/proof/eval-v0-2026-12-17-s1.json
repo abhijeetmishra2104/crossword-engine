@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-17-s1",
+  "news_date": "2026-12-17",
+  "grid": [
+    "########N",
+    "###MELONI",
+    "#S##S###S",
+    "#W##S#T#H",
+    "PATHIRANA",
+    "#R##E#N#D",
+    "#AZAD#D##",
+    "####U#O##",
+    "#####ANNA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NISHAD",
+      "clue": "Leader whose agitation ended after senior BJP leaders intervened",
+      "topic": "other",
+      "source": {
+        "title": "Sanjay Nishad ends showdown with Yogi government after senior leaders intervene",
+        "url": "https://indianexpress.com/article/cities/lucknow/sanjay-nishad-withdraws-up-assembly-protest-bjp-intervention-committee-assurance-11010429/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "MELONI",
+      "clue": "She appeared in a widely shared photo with the Indian leader",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modi-Meloni selfie, Trump’s ‘sexist’ joke: 5 viral moments from G20 summit",
+        "url": "https://indianexpress.com/article/world/g20-summit-miami-viral-moments-donald-trump-narendra-modi-carpet-giorgia-meloni-selfie-tayyip-erdogan-melania-trump-11010199/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ESSIEDU",
+      "clue": "Actor praised for his portrayal of Professor Snape",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter series first reactions: Critics praise young cast, faithful adaptation of the book",
+        "url": "https://indianexpress.com/article/entertainment/web-series/harry-potter-series-first-reactions-critics-praise-young-cast-faithful-adaptation-11010335/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "SWARA",
+      "clue": "Melodic sequence sung by Raj and Sheetal to the baby",
+      "topic": "entertainment",
+      "source": {
+        "title": "Samantha Ruth Prabhu shares glimpse of Raj Nidimoru and Sheetal singing to baby Dev, watch",
+        "url": "https://indianexpress.com/article/entertainment/telugu/samantha-ruth-prabhu-shares-glimpse-of-raj-nidimoru-and-sheetal-singing-to-baby-dev-watch-11009681/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "TANDON",
+      "clue": "He brushed aside the fourth seeds' representative in Cheongju",
+      "topic": "sports",
+      "source": {
+        "title": "Indian men seal historic World Squash Team Championships medal",
+        "url": "https://indianexpress.com/article/sports/india-men-world-squash-team-championships-medal-confirm-11010462/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PATHIRANA",
+      "clue": "Sri Lankan cricketer bought for 28 crores in the auction",
+      "topic": "sports",
+      "source": {
+        "title": "‘Has gone for Rs 28 crore, can even bowl 28 balls in the IPL this season!’: Former selector takes dig at Pathirana",
+        "url": "https://indianexpress.com/article/sports/cricket/has-gone-for-rs-28-crore-can-even-bowl-28-balls-in-the-ipl-this-season-former-selector-takes-dig-on-pathirana-11009822/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "AZAD",
+      "clue": "Colleague of Mahua Moitra who criticized her recent actions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra",
+        "url": "https://indianexpress.com/article/india/tmc-mp-kirti-azad-slams-mahua-moitra-national-security-lipstick-traitor-remark-delimitation-vote-parliament-11010109/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "ANNA",
+      "clue": "Pseudonymous founder of the shadow library site",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anna’s Archive shuts down for good? What to know about controversial shadow library site",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NISHAD"
+        },
+        {
+          "word": "5D",
+          "guess": "TANDON"
+        },
+        {
+          "word": "6A",
+          "guess": "PATHIRANA"
+        },
+        {
+          "word": "7A",
+          "guess": "AZAD"
+        },
+        {
+          "word": "8A",
+          "guess": "ANNA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NISHAD"
+        },
+        {
+          "word": "3D",
+          "guess": "ESSIEDU"
+        },
+        {
+          "word": "4D",
+          "guess": "SWARA"
+        },
+        {
+          "word": "6A",
+          "guess": "PATHIRANA"
+        },
+        {
+          "word": "7A",
+          "guess": "AZAD"
+        },
+        {
+          "word": "8A",
+          "guess": "ANNA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NISHAD"
+        },
+        {
+          "word": "2A",
+          "guess": "MELONI"
+        },
+        {
+          "word": "6A",
+          "guess": "PATHIRANA"
+        },
+        {
+          "word": "7A",
+          "guess": "AZAD"
+        },
+        {
+          "word": "8A",
+          "guess": "ANNA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

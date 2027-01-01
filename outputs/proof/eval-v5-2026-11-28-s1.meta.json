@@ -1,0 +1,207 @@
+{
+  "puzzle_id": "eval-v5-2026-11-28-s1",
+  "news_date": "2026-11-28",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "####K##B#",
+        "####H##U#",
+        "###TAMIM#",
+        "####N##R#",
+        "PANT#H#A#",
+        "A###EETHA",
+        "W####N###",
+        "AKHTAR###",
+        "R####Y###"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "KHAN",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "2D",
+          "answer": "BUMRAH",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "3A",
+          "answer": "TAMIM",
+          "direction": "across",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "4A",
+          "answer": "PANT",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "PAWAR",
+          "direction": "down",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "HENRY",
+          "direction": "down",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "id": "6A",
+          "answer": "EETHA",
+          "direction": "across",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "AKHTAR",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "KHAN": 1,
+        "BUMRAH": 2,
+        "TAMIM": 2,
+        "PANT": 1,
+        "PAWAR": 2,
+        "HENRY": 2,
+        "EETHA": 2,
+        "AKHTAR": 2
+      },
+      "score": 1.424242
+    },
+    "levels": {
+      "KHAN": 2,
+      "BUMRAH": 1,
+      "TAMIM": 1,
+      "PANT": 1,
+      "PAWAR": 2,
+      "HENRY": 1,
+      "EETHA": 2,
+      "AKHTAR": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "KHAN",
+        "article_id": "85dc05b3c00f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "BUMRAH",
+        "article_id": "8c26e9169563",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3A",
+        "answer": "TAMIM",
+        "article_id": "35536230b282",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "PANT",
+        "article_id": "9d7dc1278616",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4D",
+        "answer": "PAWAR",
+        "article_id": "c03532b438f2",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5D",
+        "answer": "HENRY",
+        "article_id": "c3a7ab615fa5",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "EETHA",
+        "article_id": "c025192c53e7",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "AKHTAR",
+        "article_id": "408ddda9587f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.7358859085043905,
+      "entertainment_fan": 5.036839970603392,
+      "current_affairs_fan": 5.127098682735982
+    },
+    "band_prob": {
+      "sports_fan": 0.5700601046629483,
+      "entertainment_fan": 0.5974864364249033,
+      "current_affairs_fan": 0.5729227078391215
+    },
+    "objective": -1.4962055203870117,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "NINO": "The answer 'NINO' is a misspelling of 'EL NINO' or 'NINO' is not a standard term; the article refers to 'El Niño'.",
+    "GAUTAM": "The answer 'GAUTAM' is her surname, but 'YAMI' is a more unique and direct answer for the clue.",
+    "HATTI": "The court ruling dismissed the challenge to the inclusion, rather than being the mechanism that included them."
+  },
+  "clue_problems": {}
+}

@@ -1,0 +1,215 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "BAVUMA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "MODI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "M___",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "BCCI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___I",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "JEETENDRA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_________",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "KUMAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____R",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "B____T",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___N",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "2D",
+        "guess": "MODI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "BCCI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___I",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "BUDGET",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "B_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "JEETENDRA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___T_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____M_",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____R",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___N",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "G__",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 15,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "2D",
+        "guess": "MODI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "BCCI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___I",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "GTA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "JEETENDRA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_________",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "KUMAR",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____R",
+        "attempt_no": 1
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____M_",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "B__G_T",
+        "attempt_no": 1
+      },
+      {
+        "word": "5D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_A_N",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

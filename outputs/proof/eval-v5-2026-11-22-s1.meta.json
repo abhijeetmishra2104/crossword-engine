@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-11-22-s1",
+  "news_date": "2026-11-22",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "##E######",
+        "##P#DIPKE",
+        "##F#Y####",
+        "#GOWN#S##",
+        "####AHMAD",
+        "#ALAM#I##",
+        "#P##O#T##",
+        "#L####H##"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "EPFO",
+          "direction": "down",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "2A",
+          "answer": "DIPKE",
+          "direction": "across",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "2D",
+          "answer": "DYNAMO",
+          "direction": "down",
+          "row": 3,
+          "col": 5
+        },
+        {
+          "id": "3A",
+          "answer": "GOWN",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "4D",
+          "answer": "SMITH",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "5A",
+          "answer": "AHMAD",
+          "direction": "across",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "id": "6A",
+          "answer": "ALAM",
+          "direction": "across",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "APL",
+          "direction": "down",
+          "row": 7,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "EPFO": 1,
+        "DIPKE": 1,
+        "DYNAMO": 4,
+        "GOWN": 2,
+        "SMITH": 1,
+        "AHMAD": 2,
+        "ALAM": 2,
+        "APL": 1
+      },
+      "score": 1.37782
+    },
+    "levels": {
+      "EPFO": 1,
+      "DIPKE": 2,
+      "DYNAMO": 2,
+      "GOWN": 3,
+      "SMITH": 3,
+      "AHMAD": 1,
+      "ALAM": 1,
+      "APL": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "EPFO",
+        "article_id": "27af9995f9a4",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2A",
+        "answer": "DIPKE",
+        "article_id": "fa277e09e5df",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2D",
+        "answer": "DYNAMO",
+        "article_id": "16fb0bcc163f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "3A",
+        "answer": "GOWN",
+        "article_id": "0ed7fa0d968a",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4D",
+        "answer": "SMITH",
+        "article_id": "b8f193879422",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "5A",
+        "answer": "AHMAD",
+        "article_id": "487112af84a2",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "ALAM",
+        "article_id": "cdc82dfe572e",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "APL",
+        "article_id": "778f868c8179",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.717767966790432,
+      "entertainment_fan": 4.9445596591251455,
+      "current_affairs_fan": 5.342877546529563
+    },
+    "band_prob": {
+      "sports_fan": 0.6117793279530948,
+      "entertainment_fan": 0.5839062220683695,
+      "current_affairs_fan": 0.6976088216114137
+    },
+    "objective": -1.2599103768040738,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

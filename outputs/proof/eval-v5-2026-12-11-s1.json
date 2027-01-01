@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-11-s1",
+  "news_date": "2026-12-11",
+  "grid": [
+    "##K#####N",
+    "STARC###A",
+    "##A###SEN",
+    "##N#H#U#I",
+    "#RIVALRY#",
+    "#I##W#F##",
+    "#L##K#I##",
+    "####E#N##",
+    "######G##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KAANI",
+      "clue": "Storm that swerved away from another after a 600 km separation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why Cyclone Kaani crossing Maldives is a ‘rarest-of-the rare’ phenomenon",
+        "url": "https://indianexpress.com/article/explained/explained-climate/cyclone-kaani-maldives-twin-cyclones-bertrand-11001752/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NANI",
+      "clue": "Actor collaborating with the maker of 96 and Meiyazhagan",
+      "topic": "entertainment",
+      "source": {
+        "title": "C Prem Kumar confirms next Telugu film with Nani; opens up about Meiyazhagan’s runtime",
+        "url": "https://indianexpress.com/article/entertainment/tamil/director-c-prem-kumar-confirms-next-telugu-film-with-nani-11001051/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "STARC",
+      "clue": "Fast bowler who fired back at a heckler",
+      "topic": "sports",
+      "source": {
+        "title": "Mitchell Starc fires back at heckler before latter gets kicked out of Perth Stadium during 1st AUS vs NZ Test",
+        "url": "https://indianexpress.com/article/sports/cricket/mitchell-starc-fires-back-at-heckler-before-he-is-kicked-out-of-perth-stadium-during-1st-aus-vs-nz-test-11001647/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "answer": "SEN",
+      "clue": "Badminton player who defeated World Champion Lanier",
+      "topic": "sports",
+      "source": {
+        "title": "Lakshya Sen blitzes & scorches to savage World Champion Lanier’s defence; waltzes into WTF semis",
+        "url": "https://indianexpress.com/article/sports/badminton/lakshya-sen-vs-alex-lanier-world-champion-world-tour-finals-semis-11001554/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "SURFING",
+      "clue": "Sport used by AJ to find solace from his emotions",
+      "topic": "entertainment",
+      "source": {
+        "title": "In Waves movie review: Riding the waves of love, grief and loss",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/in-waves-movie-review-riding-the-waves-of-love-grief-and-loss-11000838/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "HAWKE",
+      "clue": "Star playing Samuel Murphy in this film",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Weight movie review: Ethan Hawke carries the burden of a familiar story",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/the-weight-review-ethan-hawke-carries-burden-of-familiar-story-11001876/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "RIVALRY",
+      "clue": "Force that pushed three players to higher levels",
+      "topic": "sports",
+      "source": {
+        "title": "Rafael Nadal clarifies Novak Djokovic 25th Grand Slam remarks: ‘Context matters’",
+        "url": "https://indianexpress.com/article/sports/tennis/rafael-nadal-clarifies-novak-djokovic-25th-grand-slam-remarks-context-matters-11000577/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "RIL",
+      "clue": "Private sector giant involved in a 13-year gas dispute",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Explained: RIL’s 13-year gas dispute, and its Rs 16,371-cr settlement with government",
+        "url": "https://indianexpress.com/article/explained/explained-economics/how-ril-government-reached-a-truce-and-16371-crores-settlement-11001424/",
+        "published_date": "2026-12-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NANI"
+        },
+        {
+          "word": "3A",
+          "guess": "STARC"
+        },
+        {
+          "word": "4A",
+          "guess": "SEN"
+        },
+        {
+          "word": "6A",
+          "guess": "RIVALRY"
+        },
+        {
+          "word": "6D",
+          "guess": "RIL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NANI"
+        },
+        {
+          "word": "3A",
+          "guess": "STARC"
+        },
+        {
+          "word": "4A",
+          "guess": "SEN"
+        },
+        {
+          "word": "4D",
+          "guess": "SURFING"
+        },
+        {
+          "word": "5D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "6D",
+          "guess": "RIL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KAANI"
+        },
+        {
+          "word": "2D",
+          "guess": "NANI"
+        },
+        {
+          "word": "3A",
+          "guess": "STARC"
+        },
+        {
+          "word": "4A",
+          "guess": "SEN"
+        },
+        {
+          "word": "6D",
+          "guess": "RIL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

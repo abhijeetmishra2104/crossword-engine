@@ -1,0 +1,215 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "IYER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "RONALDO",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "R______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "CROSS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "EETHA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "ANAND",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A___D",
+        "attempt_no": 1
+      },
+      {
+        "word": "7D",
+        "guess": "AAP",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A__",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_R_E_",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___P",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 15,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "IYER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "CROSS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "EETHA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "ANAND",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A____",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "RONALDO",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "R____D_",
+        "attempt_no": 1
+      },
+      {
+        "word": "7D",
+        "guess": "AAP",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A__",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "CHIP",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___P",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_R_E_",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 15,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "1A",
+        "guess": "IYER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "CROSS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "EETHA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "GREEN",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_R_E_",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "ANAND",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A____",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "RONALDO",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "R____D_",
+        "attempt_no": 1
+      },
+      {
+        "word": "7D",
+        "guess": "AAP",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "A__",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___P",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 15,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]
