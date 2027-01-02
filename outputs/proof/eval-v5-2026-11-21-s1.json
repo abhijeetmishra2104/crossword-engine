@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-11-21-s1",
+  "news_date": "2026-11-21",
+  "grid": [
+    "#####B###",
+    "D####T#B#",
+    "H##KISHAN",
+    "A###R##N#",
+    "MITHAL#C#",
+    "I###N##R#",
+    "#BALI##O#",
+    "#######F#",
+    "##SAWANT#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "BTS",
+      "clue": "K-pop group taking top honour at the MAMA Awards",
+      "topic": "entertainment",
+      "source": {
+        "title": "MAMA Awards 2026 Winners: BTS, Cortis take top honour; Bigbang, Hwasa win big",
+        "url": "https://indianexpress.com/article/entertainment/korean/mama-awards-2026-winners-full-list-categories-day-2-chapter-2-bts-cortis-bigbang-10972759/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DHAMI",
+      "clue": "Uttarakhand Chief Minister seeking relief from borrowing caps",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dhami meets PM Modi, seeks relief for Uttarakhand from Centre’s borrowing cap",
+        "url": "https://indianexpress.com/article/india/pushkar-singh-dhami-meets-narendra-modi-seeks-relief-for-state-from-centres-borrowing-cap-10972101/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "BANCROFT",
+      "clue": "Player seen using sandpaper on the ball during the Test",
+      "topic": "sports",
+      "source": {
+        "title": "“S**** you. I’m off. I’ll go play franchise cricket…”: Former Aussie cricketer fears Cummins and Co leaving Aussie team over Sandpaper Gate",
+        "url": "https://indianexpress.com/article/sports/cricket/sandpaper-gate-australia-cricketer-cummins-10972666/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "KISHAN",
+      "clue": "Co-guest appearing alongside Akshay Kumar",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ravi Kishan makes Koffee With Karan debut, joins Akshay Kumar on the couch. Watch promo",
+        "url": "https://indianexpress.com/article/entertainment/web-series/ravi-kishan-koffee-with-karan-debut-joins-akshay-kumar-watch-promo-10972721/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "IRANI",
+      "clue": "Politician who recalls her father selling books on Delhi pavements",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘I am the bookseller’s daughter’: Smriti Irani recalls father selling books on Delhi pavements; childhood promise",
+        "url": "https://indianexpress.com/article/india/smriti-irani-buys-house-dhaula-kuan-street-father-sold-books-screen-expresso-10972801/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MITHAL",
+      "clue": "Max Healthcare Group leader noting a shift in chronic disease burden",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘40% of Indian adults overweight or obese, diabetes rising in cities’: Dr Ambrish Mithal",
+        "url": "https://indianexpress.com/article/india/dr-ambrish-mithal-obesity-india-40-percent-adults-overweight-diabetes-smriti-irani-10972880/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "BALI",
+      "clue": "Island destination for the upcoming Odisha Parab",
+      "topic": "current_affairs",
+      "source": {
+        "title": "A thousand years after the voyage, Odisha takes its maritime legacy back to Bali",
+        "url": "https://indianexpress.com/article/india/odisha-parab-bali-maritime-heritage-tourism-10973040/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SAWANT",
+      "clue": "Leader who inaugurated the 57th edition of IFFI",
+      "topic": "entertainment",
+      "source": {
+        "title": "IFFI 2026: In a bid to move from destination to den, Goa unveils film city plan to boost production",
+        "url": "https://indianexpress.com/article/entertainment/iffi-2026-in-a-bid-to-move-from-destination-to-den-goa-unveils-film-city-plan-to-boost-production-10972110/",
+        "published_date": "2026-11-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BTS"
+        },
+        {
+          "word": "2D",
+          "guess": "DHAMI"
+        },
+        {
+          "word": "3D",
+          "guess": "BANCROFT"
+        },
+        {
+          "word": "4A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "IRANI"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BTS"
+        },
+        {
+          "word": "2D",
+          "guess": "DHAMI"
+        },
+        {
+          "word": "5D",
+          "guess": "IRANI"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI"
+        },
+        {
+          "word": "8A",
+          "guess": "SAWANT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BTS"
+        },
+        {
+          "word": "2D",
+          "guess": "DHAMI"
+        },
+        {
+          "word": "4A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "IRANI"
+        },
+        {
+          "word": "6A",
+          "guess": "MITHAL"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

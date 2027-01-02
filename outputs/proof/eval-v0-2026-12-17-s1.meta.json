@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v0-2026-12-17-s1",
+  "news_date": "2026-12-17",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "########N",
+        "###MELONI",
+        "#S##S###S",
+        "#W##S#T#H",
+        "PATHIRANA",
+        "#R##E#N#D",
+        "#AZAD#D##",
+        "####U#O##",
+        "#####ANNA"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "NISHAD",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "2A",
+          "answer": "MELONI",
+          "direction": "across",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "ESSIEDU",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "4D",
+          "answer": "SWARA",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "5D",
+          "answer": "TANDON",
+          "direction": "down",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "id": "6A",
+          "answer": "PATHIRANA",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "AZAD",
+          "direction": "across",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "8A",
+          "answer": "ANNA",
+          "direction": "across",
+          "row": 9,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "NISHAD": 2,
+        "MELONI": 2,
+        "ESSIEDU": 3,
+        "SWARA": 2,
+        "TANDON": 2,
+        "PATHIRANA": 4,
+        "AZAD": 2,
+        "ANNA": 1
+      },
+      "score": 1.473684
+    },
+    "levels": {
+      "NISHAD": 2,
+      "MELONI": 3,
+      "ESSIEDU": 1,
+      "SWARA": 2,
+      "TANDON": 3,
+      "PATHIRANA": 1,
+      "AZAD": 2,
+      "ANNA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "NISHAD",
+        "article_id": "db967d5c6123",
+        "topic": "other",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2A",
+        "answer": "MELONI",
+        "article_id": "5833b60242da",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "ESSIEDU",
+        "article_id": "fb0e4681ab0d",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "4D",
+        "answer": "SWARA",
+        "article_id": "c86633228800",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5D",
+        "answer": "TANDON",
+        "article_id": "79729e4d14e1",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "6A",
+        "answer": "PATHIRANA",
+        "article_id": "a100c74f4484",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.4444444444444444
+      },
+      {
+        "word_id": "7A",
+        "answer": "AZAD",
+        "article_id": "e5c722cdecc7",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "ANNA",
+        "article_id": "d2a20f4148a5",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.200355988434898,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "JASLEEN": "The clue makes a game of the artist's mental health struggle (panic attack/medication)."
+  },
+  "clue_problems": {}
+}

@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v0-2026-11-22-s1",
+  "news_date": "2026-11-22",
+  "grid": [
+    "####G##C#",
+    "####AHMAD",
+    "####R##R#",
+    "B###GILL#",
+    "U######S#",
+    "M#GREECE#",
+    "R###P##N#",
+    "A###F####",
+    "HARMONY##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "GARG",
+      "clue": "Commission agent at Shri Krishna Trading Company",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why basmati farmers have reasons to be happy despite drought across much of India",
+        "url": "https://indianexpress.com/article/india/el-nino-dry-weather-blessing-basmati-rice-farmers-punjab-haryana-higher-yields-prices-2026-10973939/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "CARLSEN",
+      "clue": "He forfeited games while a 17th-place match remained undecided",
+      "topic": "sports",
+      "source": {
+        "title": "Total Chess Chief Arbiter Anastasia Sorokina hits back at FIDE, demands retraction and public apology",
+        "url": "https://indianexpress.com/article/sports/chess/chief-arbiter-sorokina-slams-fide-apology-budapest-forfeits-10973452/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "AHMAD",
+      "clue": "Afghanistan cricketer who will miss Dhoni's finishing abilities",
+      "topic": "sports",
+      "source": {
+        "title": "Noor Ahmad says he will miss MS Dhoni’s ‘stumping’ and ‘finishing abilities’",
+        "url": "https://indianexpress.com/article/sports/cricket/noor-ahmad-says-he-will-miss-ms-dhonis-stumping-and-finishing-abilities-10973669/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "BUMRAH",
+      "clue": "Bowler who dismissed Latham with a duck on the third ball",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs NZ 1st Test: India’s plan to bowl out New Zealand on a flat pitch",
+        "url": "https://indianexpress.com/article/sports/cricket/ind-vs-nz-1st-test-indias-plan-to-bowl-out-new-zealand-on-a-flat-pitch-10973521/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "He saw his performances grow exponentially after taking the captaincy",
+      "topic": "sports",
+      "source": {
+        "title": "Who is the batter that ‘looked immovable and impregnable’ to Gavaskar in Wellington Test",
+        "url": "https://indianexpress.com/article/sports/cricket/who-is-the-batter-that-looked-immovable-and-impregnable-to-gavaskar-in-wellington-test-10973542/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "GREECE",
+      "clue": "Country where Anirudh and Kavya tied the knot",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vijay, Rajinikanth unite at Anirudh-Kavya Maran reception; Sangeetha makes rare public appearance",
+        "url": "https://indianexpress.com/article/entertainment/tamil/anirudh-ravichander-kavya-maran-chennai-reception-vijay-sangeetha-rajinikanth-10973359/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "EPFO",
+      "clue": "Body aiming to provide net benefits for gig workers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EPFO 3.0 likely in February; set for tech revamp, plans PF net for gig workers",
+        "url": "https://indianexpress.com/article/business/epfo-3-0-february-tech-revamp-plans-pf-net-gig-workers-10974019/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HARMONY",
+      "clue": "State of living together that the actor hopes to see",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Choose conversation over violence’: Shah Rukh Khan roots for humanity at Global Peace Honours",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-roots-for-love-harmony-at-global-peace-honours-2026-10973448/",
+        "published_date": "2026-11-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "3A",
+          "guess": "AHMAD"
+        },
+        {
+          "word": "4D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "5A",
+          "guess": "GILL"
+        },
+        {
+          "word": "7D",
+          "guess": "EPFO"
+        },
+        {
+          "word": "8A",
+          "guess": "HARMONY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "GREECE"
+        },
+        {
+          "word": "7D",
+          "guess": "EPFO"
+        },
+        {
+          "word": "8A",
+          "guess": "HARMONY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GARG"
+        },
+        {
+          "word": "3A",
+          "guess": "AHMAD"
+        },
+        {
+          "word": "7D",
+          "guess": "EPFO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

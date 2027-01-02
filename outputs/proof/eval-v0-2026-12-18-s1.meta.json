@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-18-s1",
+  "news_date": "2026-12-18",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###J###M#",
+        "#G#AVATAR",
+        "#A#D###L#",
+        "MULE###H#",
+        "#R#J#M#O#",
+        "NILAKANTA",
+        "#####J#R#",
+        "#DRISHYAM",
+        "#####I###"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "JADEJA",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "MALHOTRA",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "3D",
+          "answer": "GAURI",
+          "direction": "down",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "4A",
+          "answer": "AVATAR",
+          "direction": "across",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "5A",
+          "answer": "MULE",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "MAJHI",
+          "direction": "down",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "id": "7A",
+          "answer": "NILAKANTA",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "DRISHYAM",
+          "direction": "across",
+          "row": 8,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "JADEJA": 3,
+        "MALHOTRA": 3,
+        "GAURI": 2,
+        "AVATAR": 2,
+        "MULE": 2,
+        "MAJHI": 2,
+        "NILAKANTA": 4,
+        "DRISHYAM": 2
+      },
+      "score": 1.487805
+    },
+    "levels": {
+      "JADEJA": 2,
+      "MALHOTRA": 3,
+      "GAURI": 1,
+      "AVATAR": 2,
+      "MULE": 3,
+      "MAJHI": 1,
+      "NILAKANTA": 2,
+      "DRISHYAM": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "JADEJA",
+        "article_id": "87a8225190e6",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "MALHOTRA",
+        "article_id": "2fc6ebec4a02",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "3D",
+        "answer": "GAURI",
+        "article_id": "515e992ca4ad",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "4A",
+        "answer": "AVATAR",
+        "article_id": "d057e9188b94",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5A",
+        "answer": "MULE",
+        "article_id": "a2616fa5d3b0",
+        "topic": "other",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "MAJHI",
+        "article_id": "e92ad43ce045",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "NILAKANTA",
+        "article_id": "9ffa4f77b4f0",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.4444444444444444
+      },
+      {
+        "word_id": "8A",
+        "answer": "DRISHYAM",
+        "article_id": "3af0f0e0ce47",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2059411601726686,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

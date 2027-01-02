@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-11-21-s1",
+  "news_date": "2026-11-21",
+  "grid": [
+    "###K#B##A",
+    "CASINO##N",
+    "H##S#O##T",
+    "I#DHANUSH",
+    "P##A####R",
+    "SINNER##O",
+    "########P",
+    "####IRANI",
+    "########C"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "KISHAN",
+      "clue": "New guest joining Akshay Kumar for this show's latest episode",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ravi Kishan makes Koffee With Karan debut, joins Akshay Kumar on the couch. Watch promo",
+        "url": "https://indianexpress.com/article/entertainment/web-series/ravi-kishan-koffee-with-karan-debut-joins-akshay-kumar-watch-promo-10972721/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "BOON",
+      "clue": "He spoke after the meeting to express determination",
+      "topic": "sports",
+      "source": {
+        "title": "Cricket Australia extends unanimous support to captain Pat Cummins",
+        "url": "https://indianexpress.com/article/sports/cricket/cricket-australia-extends-unanimous-support-to-captain-pat-cummins-10972354/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ANTHROPIC",
+      "clue": "AI tech firm whose IPO debut failed to reassure markets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic stock loses flight as AI tech sell-off deepens, Nvidia plunges further",
+        "url": "https://indianexpress.com/article/business/world-market/nthropic-stock-falls-erases-ipo-surge-nasdaq-drop-nvidia-probe-10972267/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "CASINO",
+      "clue": "Place where the agent plays baccarat",
+      "topic": "entertainment",
+      "source": {
+        "title": "Before Robert Pattinson, James Bonds ranked from Sean Connery to Daniel Craig",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/before-robert-pattinson-james-bonds-ranked-from-sean-connery-to-daniel-craig-10967108/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "CHIPS",
+      "clue": "Components Washington wants to keep away from China",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Nvidia-China spying row, Trump warns US firms of penalties over data centres abroad",
+        "url": "https://indianexpress.com/article/world/us-news/donald-trump-tremendous-penalties-us-tech-firms-nvidia-china-spying-10972522/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "DHANUSH",
+      "clue": "Actor starring in the spy thriller Operation Mole",
+      "topic": "entertainment",
+      "source": {
+        "title": "OM Box Office Day 1: Dhanush’s spy thriller fails to surpass Scene, earns Rs 31 cr worldwide",
+        "url": "https://indianexpress.com/article/entertainment/tamil/om-box-office-collection-day-1-dhanush-film-fails-to-surpass-scene-earns-rs-31-crore-worldwide-10972362/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SINNER",
+      "clue": "World No. 2 dealing with a troublesome left knee",
+      "topic": "sports",
+      "source": {
+        "title": "Could take Jannik Sinner a year to fully recover: Former world No. 1",
+        "url": "https://indianexpress.com/article/sports/cricket/could-take-jannik-sinner-a-year-to-fully-recover-former-world-no-1-10972695/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "IRANI",
+      "clue": "Politician who recalls her father selling books on Delhi pavements",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘I am the bookseller’s daughter’: Smriti Irani recalls father selling books on Delhi pavements; childhood promise",
+        "url": "https://indianexpress.com/article/india/smriti-irani-buys-house-dhaula-kuan-street-father-sold-books-screen-expresso-10972801/",
+        "published_date": "2026-11-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BOON"
+        },
+        {
+          "word": "3D",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "4A",
+          "guess": "CASINO"
+        },
+        {
+          "word": "1D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "6A",
+          "guess": "SINNER"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "7A",
+          "guess": "IRANI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "4A",
+          "guess": "CASINO"
+        },
+        {
+          "word": "1D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "6A",
+          "guess": "SINNER"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "7A",
+          "guess": "IRANI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "4A",
+          "guess": "CASINO"
+        },
+        {
+          "word": "1D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "5A",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "6A",
+          "guess": "SINNER"
+        },
+        {
+          "word": "7A",
+          "guess": "IRANI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

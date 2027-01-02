@@ -1,0 +1,207 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "3D",
+        "guess": "VIKAS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "RAHANE",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "RBI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "BALI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "B___",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___R",
+        "attempt_no": 1
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_A_A__I",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "KHER",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "RBI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "R__",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "BALI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "B___",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "NAMASHI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______I",
+        "attempt_no": 1
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___H___",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___A_",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___A__",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "2A",
+        "guess": "RASHEED",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "_______",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "RBI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___",
+        "attempt_no": 1
+      },
+      {
+        "word": "6D",
+        "guess": "BALI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "B___",
+        "attempt_no": 1
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_H_R",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "______I",
+        "attempt_no": 1
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 12,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

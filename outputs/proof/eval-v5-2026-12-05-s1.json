@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-05-s1",
+  "news_date": "2026-12-05",
+  "grid": [
+    "#########",
+    "#####IYER",
+    "##C#E###O",
+    "#GREEN##N",
+    "##O#T###A",
+    "##S#H###L",
+    "##S#ANAND",
+    "######A#O",
+    "###CHIP##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "IYER",
+      "clue": "Cricketer who lost his vice-captaincy",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer lost his vice-captaincy. Task now is to not lose his spot",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-vice-captaincy-odi-form-world-cup-2027-10993111/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "RONALDO",
+      "clue": "Scorer of a solitary goal against Al Qadsiah",
+      "topic": "sports",
+      "source": {
+        "title": "‘There’s a goal that you all know about: reaching 1,000 goals’: Cristiano Ronaldo",
+        "url": "https://indianexpress.com/article/sports/football/theres-a-goal-that-you-all-know-about-reaching-1000-goals-cristiano-ronaldo-10992462/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "CROSS",
+      "clue": "Religious symbol ordered removed from government land",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Madras HC orders removal of Christian cross from government land on Pudukkottai hill",
+        "url": "https://indianexpress.com/article/india/madras-high-court-orders-removal-christian-cross-lingamalai-hill-pudukkottai-10993271/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "EETHA",
+      "clue": "New release that earned 7.25 crore gross in India",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Day 1: Shraddha Kapoor film fails to recreate Stree 2 magic, earns Rs 7.25 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eetha-box-office-day-1-shraddha-kapoor-film-earns-rs-7-crore-10992448/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "GREEN",
+      "clue": "High Commissioner talking about new avenues for Indian students",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Beyond ‘Delhi bubble’: Australian envoy on G-Day Namaste, biggest showcase in 15 yrs",
+        "url": "https://indianexpress.com/article/india/g-day-namaste-australia-india-business-education-clean-tech-philip-green-10992843/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "ANAND",
+      "clue": "Five-time world champion impressed by the ninth game",
+      "topic": "sports",
+      "source": {
+        "title": "‘One of the highlights of year’: Vishy Anand on wild Gukesh vs Sindarov Game 9",
+        "url": "https://indianexpress.com/article/sports/chess/highlights-year-vishy-anand-wild-gukesh-vs-sindarov-game-9-10993093/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 7,
+      "answer": "AAP",
+      "clue": "Ruling party gaining momentum before the Assembly elections",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Punjab civic repolls sweep give AAP shot in the arm ahead of Assembly elections",
+        "url": "https://indianexpress.com/article/political-pulse/punjab-civic-repoll-results-aap-wins-44-of-52-wards-sad-draws-blank-10992894/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "CHIP",
+      "clue": "Object destroyed by the subject of DODC experiments",
+      "topic": "entertainment",
+      "source": {
+        "title": "Spider-Man: Brand New Day post-credit scenes set up Avengers Doomsday, tease X-Men connection",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/spider-man-brand-new-day-post-credit-scenes-set-up-avengers-doomsday-tease-x-men-connection-10992682/",
+        "published_date": "2026-12-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IYER"
+        },
+        {
+          "word": "2D",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "3D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "4D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "6A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "7D",
+          "guess": "AAP"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "4D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "6A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "2D",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "7D",
+          "guess": "AAP"
+        },
+        {
+          "word": "8A",
+          "guess": "CHIP"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "4D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "5A",
+          "guess": "GREEN"
+        },
+        {
+          "word": "6A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "2D",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "7D",
+          "guess": "AAP"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

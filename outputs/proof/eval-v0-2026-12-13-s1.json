@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "eval-v0-2026-12-13-s1",
+  "news_date": "2026-12-13",
+  "grid": [
+    "YOGI#####",
+    "##O##M###",
+    "#GACHA##G",
+    "##L##N##I",
+    "#####D##L",
+    "##MEGHWAL",
+    "#####A#Z#",
+    "###MENDIS",
+    "#####A#F#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "YOGI",
+      "clue": "Leader who launched the scheme on Sunday",
+      "topic": "other",
+      "source": {
+        "title": "Free scooty for girls, tabs: UP CM Yogi Adityanath unveils ‘4 boosters’ before polls",
+        "url": "https://indianexpress.com/article/cities/lucknow/yogi-adityanath-rani-lakshmibai-scooty-scheme-women-empowerment-up-polls-2027-11004298/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GOAL",
+      "clue": "The final score in a campaign to end an era",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sanjay Jha is new JD(U) chief, says will work to fill Nitish’s ‘big legacy’",
+        "url": "https://indianexpress.com/article/india/now-he-will-run-party-sanjay-jha-succeeds-nitish-kumar-as-jdu-national-president-11004052/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "MANDHANA",
+      "clue": "Cricketer who finds a women's Test Championship fascinating",
+      "topic": "sports",
+      "source": {
+        "title": "Smriti Mandhana on World Test Championship for women: ‘Would be really fascinating’",
+        "url": "https://indianexpress.com/article/sports/cricket/smriti-mandhana-world-test-championship-women-fascinating-11003252/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "GACHA",
+      "clue": "Moniker given to the contestant by Mohanlal and fans",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss Malayalam 8 Winner Poll Results: Neha, Shijin, Komban, Azif or Noby – who leads?",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/bigg-boss-malayalam-8-winner-prediction-poll-results-neha-fathima-shijin-kadal-komban-azif-noby-11003490/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "GILL",
+      "clue": "He chose the batting order for the match in Visakhapatnam",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka 1st ODI live streaming guide for 1st ODI in Visakhapatnam",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-1st-odi-live-streaming-telecast-when-where-to-watch-visakhapatnam-11003291/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "MEGHWAL",
+      "clue": "Union Law Minister at the Delhi conference",
+      "topic": "current_affairs",
+      "source": {
+        "title": "VHP seeks equal autonomy for minority, non-minority educational institutions",
+        "url": "https://indianexpress.com/article/india/vhp-seeks-equal-autonomy-for-minority-non-minority-educational-institutions-11004256/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "AZIF",
+      "clue": "Contestant leading the race with 37.5% of the votes",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss Malayalam 8 Winner Poll Results: Neha, Shijin, Komban, Azif or Noby – who leads?",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/bigg-boss-malayalam-8-winner-prediction-poll-results-neha-fathima-shijin-kadal-komban-azif-noby-11003490/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "MENDIS",
+      "clue": "Batter who spoiled the day for Rohit Sharma and Virat Kohli",
+      "topic": "sports",
+      "source": {
+        "title": "Kusal Mendis and Pavan Rathnayake spoil Rohit Sharma-Virat Kohli’s day out",
+        "url": "https://indianexpress.com/article/sports/cricket/kusal-mendis-pavan-rathnayake-hundreds-sri-lanka-defeat-india-11004260/",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "MENDIS"
+        },
+        {
+          "word": "1A",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "4A",
+          "guess": "GACHA"
+        },
+        {
+          "word": "7D",
+          "guess": "AZIF"
+        },
+        {
+          "word": "8A",
+          "guess": "MENDIS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "3D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "MEGHWAL"
+        },
+        {
+          "word": "8A",
+          "guess": "MENDIS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-01-s1",
+  "news_date": "2026-12-01",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#IISC####",
+        "####H###B",
+        "##D#O###A",
+        "#NAIK###J",
+        "##S#E###P",
+        "#R##HOODA",
+        "#A##O###Y",
+        "#J##L###E",
+        "#AZAD###E"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "IISC",
+          "direction": "across",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2D",
+          "answer": "CHOKEHOLD",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "BAJPAYEE",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "4D",
+          "answer": "DAS",
+          "direction": "down",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "5A",
+          "answer": "NAIK",
+          "direction": "across",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "RAJA",
+          "direction": "down",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "id": "7A",
+          "answer": "HOODA",
+          "direction": "across",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "id": "8A",
+          "answer": "AZAD",
+          "direction": "across",
+          "row": 9,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "IISC": 1,
+        "CHOKEHOLD": 4,
+        "BAJPAYEE": 1,
+        "DAS": 1,
+        "NAIK": 2,
+        "RAJA": 1,
+        "HOODA": 2,
+        "AZAD": 2
+      },
+      "score": 1.356209
+    },
+    "levels": {
+      "IISC": 1,
+      "CHOKEHOLD": 2,
+      "BAJPAYEE": 3,
+      "DAS": 1,
+      "NAIK": 1,
+      "RAJA": 1,
+      "HOODA": 2,
+      "AZAD": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "IISC",
+        "article_id": "0ed7f99a246b",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "CHOKEHOLD",
+        "article_id": "d504f0e03a4a",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.4444444444444444
+      },
+      {
+        "word_id": "3D",
+        "answer": "BAJPAYEE",
+        "article_id": "0bb9b723d9bc",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.125
+      },
+      {
+        "word_id": "4D",
+        "answer": "DAS",
+        "article_id": "d908be04d2b8",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5A",
+        "answer": "NAIK",
+        "article_id": "d044c92f54d7",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "RAJA",
+        "article_id": "9ae2d0e0fefe",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "HOODA",
+        "article_id": "e03336e7aee5",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "8A",
+        "answer": "AZAD",
+        "article_id": "97b65ea000e2",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.475579563097336,
+      "entertainment_fan": 4.988607951114524,
+      "current_affairs_fan": 5.3368330380185425
+    },
+    "band_prob": {
+      "sports_fan": 0.61090245245973,
+      "entertainment_fan": 0.581359745827031,
+      "current_affairs_fan": 0.7422102420094321
+    },
+    "objective": -1.205133607386864,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-04-s1",
+  "news_date": "2026-12-04",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##D####K#",
+        "##O##C#H#",
+        "##O##H#A#",
+        "##METEOR#",
+        "#####N#G#",
+        "ELBA#NOEL",
+        "###X#A###",
+        "#SHAKIB##",
+        "###R#####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "DOOM",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "KHARGE",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "3D",
+          "answer": "CHENNAI",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "METEOR",
+          "direction": "across",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "5A",
+          "answer": "ELBA",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "AXAR",
+          "direction": "down",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "id": "7A",
+          "answer": "NOEL",
+          "direction": "across",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "id": "8A",
+          "answer": "SHAKIB",
+          "direction": "across",
+          "row": 8,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "DOOM": 1,
+        "KHARGE": 2,
+        "CHENNAI": 3,
+        "METEOR": 3,
+        "ELBA": 1,
+        "AXAR": 2,
+        "NOEL": 2,
+        "SHAKIB": 2
+      },
+      "score": 1.484848
+    },
+    "levels": {
+      "DOOM": 2,
+      "KHARGE": 3,
+      "CHENNAI": 1,
+      "METEOR": 2,
+      "ELBA": 3,
+      "AXAR": 1,
+      "NOEL": 2,
+      "SHAKIB": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "DOOM",
+        "article_id": "8553dca44e64",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "KHARGE",
+        "article_id": "f55a4a0b01de",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "CHENNAI",
+        "article_id": "72cd26ac0a50",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "4A",
+        "answer": "METEOR",
+        "article_id": "97242fcf3a8a",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "ELBA",
+        "article_id": "97242fcf3a8a",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6D",
+        "answer": "AXAR",
+        "article_id": "8d8362a4d8cb",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "NOEL",
+        "article_id": "fc463eb3d4a4",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "SHAKIB",
+        "article_id": "aa5a07b210d9",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2043227940655354,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -25,23 +25,25 @@ From the improvement log:
 
 > Out-of-topic body clues solved 12 of 43; in-topic body clues solved 18 of 20 so far.
 
-The largest final weights: long answer -2.63, own topic +2.34, own-topic word with a harder clue +1.87, headline word outside the topic +1.20, hardest clue level -0.97. I trust the topic effect; the long-answer weight rests on few words.
+The largest final weights: long answer -2.63, own topic +2.34, own-topic word with a harder clue +1.87, headline word outside the topic +1.20, hardest clue level -0.97. The long-answer weight rests on few words.
 
-The playbook learned little: two rules, one of them rewritten twice.
+The playbook learned little: two rules.
 
 ## Did it improve?
 
-Probably, but this run does not prove it. The untrained and trained creators each made nine puzzles, on three days outside the training rounds, with matching seeds.
+Yes, on average. With rules published first, I ran the submitted creator once against the untrained one on 30 unused news days.
 
 | | Untrained | Trained |
 |---|---|---|
-| Words off target per puzzle | 3.0 | 1.778 |
-| Games on 5 or 6 | 40.7% | 40.7% |
-| Prediction error (Brier) | 0.25 | 0.161 |
+| Words off target per puzzle | 2.833 | 1.433 |
+| Games on 5 or 6 | 44.4% | 61.1% |
+| Prediction error (Brier) | 0.25 | 0.148 |
 
-The difference is -1.222 words, with a 90% interval from -2.444 to 0.0, which includes zero. Misses got smaller, not rarer. Training rounds missed by 0, 3, 9, 4 and 0 words. The three final puzzles scored 5/6/5, 6/7/6 and 1/5/2, so the last one missed badly.
+The difference is -1.4 words (95% interval -2.367 to -0.467). It was closer on 18 days, level on 7 and worse on 5. The current affairs fan did not gain, and four games in ten still miss.
 
-I ran everything three times, fixing tasteless clues between. The earlier differences were -2.111 and -2.556, both clear of zero. I submit the last because I stand behind its clues. Five rounds depend heavily on luck. I had also tuned clue prompts on one of these days.
+An earlier three-day test did not prove it: 3.0 against 1.778 (90% interval -2.444 to 0.0). I ran that pipeline three times, fixing tasteless clues seen partly in previews of final days. Earlier differences: -2.111 and -2.556. I had also tuned clue prompts on one of those three days.
+
+Training rounds missed by 0, 3, 9, 4 and 0 words. The final puzzles scored 5/6/5, 6/7/6 and 1/5/2, so the last missed badly.
 
 ## Where the player is unlike a real person
 

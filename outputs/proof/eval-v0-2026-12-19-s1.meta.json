@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v0-2026-12-19-s1",
+  "news_date": "2026-12-19",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###B#####",
+        "#KHARGE##",
+        "###S#I###",
+        "###I#L###",
+        "WEST#L###",
+        "##I#K####",
+        "##X#H####",
+        "#META####",
+        "##S#NAVYA"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "BASIT",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2A",
+          "answer": "KHARGE",
+          "direction": "across",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "id": "3D",
+          "answer": "GILL",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "WEST",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "SIXES",
+          "direction": "down",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "6D",
+          "answer": "KHAN",
+          "direction": "down",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "META",
+          "direction": "across",
+          "row": 8,
+          "col": 2
+        },
+        {
+          "id": "8A",
+          "answer": "NAVYA",
+          "direction": "across",
+          "row": 9,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "BASIT": 2,
+        "KHARGE": 2,
+        "GILL": 1,
+        "WEST": 2,
+        "SIXES": 2,
+        "KHAN": 2,
+        "META": 2,
+        "NAVYA": 1
+      },
+      "score": 1.466667
+    },
+    "levels": {
+      "BASIT": 2,
+      "KHARGE": 3,
+      "GILL": 1,
+      "WEST": 2,
+      "SIXES": 3,
+      "KHAN": 1,
+      "META": 2,
+      "NAVYA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "BASIT",
+        "article_id": "dc85bcdf9cee",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2A",
+        "answer": "KHARGE",
+        "article_id": "119202497327",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "GILL",
+        "article_id": "02052eff5f17",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4A",
+        "answer": "WEST",
+        "article_id": "7761babd58c9",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "SIXES",
+        "article_id": "98ed786070ac",
+        "topic": "sports",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6D",
+        "answer": "KHAN",
+        "article_id": "fa6e333750bb",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "META",
+        "article_id": "4efd46491a6d",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "NAVYA",
+        "article_id": "d602e4320485",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2046599939003375,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "SONIA": "The answer names a person accused of a crime."
+  },
+  "clue_problems": {}
+}

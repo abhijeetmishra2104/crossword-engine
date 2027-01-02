@@ -1,0 +1,215 @@
+[
+  {
+    "persona": "sports_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "HASINA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "ARYA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___A",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "ALBUMS",
+        "correct": true,
+        "confidence": 40.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "TUXEDO",
+        "correct": true,
+        "confidence": 40.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "HARPREET",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____R__T",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___H_A",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_R_I__U",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 16,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "entertainment_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "HASINA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "ALBUMS",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "ARYA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___A",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "TUXEDO",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "_____A",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "____R__T",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "___I__U",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 14,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  },
+  {
+    "persona": "current_affairs_fan",
+    "steps": [
+      {
+        "word": "1D",
+        "guess": "HASINA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "3D",
+        "guess": "MODI",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "____",
+        "attempt_no": 1
+      },
+      {
+        "word": "3A",
+        "guess": "MISHRA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "M____A",
+        "attempt_no": 1
+      },
+      {
+        "word": "5A",
+        "guess": "ARTIGAU",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___I___",
+        "attempt_no": 1
+      },
+      {
+        "word": "6A",
+        "guess": "ARYA",
+        "correct": true,
+        "confidence": 100.0,
+        "pattern": "___A",
+        "attempt_no": 1
+      },
+      {
+        "word": "7A",
+        "guess": "TUXEDO",
+        "correct": true,
+        "confidence": 40.0,
+        "pattern": "______",
+        "attempt_no": 1
+      },
+      {
+        "word": "2D",
+        "guess": "ALBUMS",
+        "correct": true,
+        "confidence": 30.0,
+        "pattern": "___U__",
+        "attempt_no": 1
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "confidence": 0.0,
+        "pattern": "H_R_R__T",
+        "attempt_no": 1
+      }
+    ],
+    "llm_calls": 17,
+    "player_fingerprint": "2b537ec23e226c9c7759433b685c7206e262723253e2ba871506740ae25af133"
+  }
+]

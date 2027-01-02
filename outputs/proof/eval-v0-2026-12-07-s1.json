@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-07-s1",
+  "news_date": "2026-12-07",
+  "grid": [
+    "#########",
+    "KNIGHT###",
+    "#I#U#####",
+    "#S#K###B#",
+    "AHMEDABAD",
+    "#A#S#H#D#",
+    "#N#HAASAN",
+    "#T###N#L#",
+    "###BRAR##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "KNIGHT",
+      "clue": "Piece sacrificed in the final round to defeat Rinat Jumabayev",
+      "topic": "sports",
+      "source": {
+        "title": "Nihal Sarin stays invincible in London, outlasts 786-player field to tie Carlsen & MVL for rapid title",
+        "url": "https://indianexpress.com/article/sports/chess/nihal-sarin-joint-winner-london-rapid-2026-carlsen-mvl-10995531/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "NISHANT",
+      "clue": "Lawmakers noticed this minister after his brief moment of uncharacteristic emotion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amid heated exchange, a light moment in Bihar Assembly – courtesy Nishant Kumar’s rare outburst",
+        "url": "https://indianexpress.com/article/india/bihar-assembly-nishant-kumar-outburst-tejashwi-yadav-delimitation-bill-10995733/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "GUKESH",
+      "clue": "Chess player who drew a chaotic tenth game",
+      "topic": "sports",
+      "source": {
+        "title": "Gukesh lets best chance slip in chaotic Game 10 draw as Sindarov stays two points clear",
+        "url": "https://indianexpress.com/article/sports/chess/gukesh-rook-sacrifice-game-10-draw-sindarov-leads-6-4-10994381/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "BADAL",
+      "clue": "Leader whose 99th birth anniversary coincides with the December 8 rally",
+      "topic": "other",
+      "source": {
+        "title": "PM Modi’s Moga rally on December 8: Punjab looks for answers as SAD-BJP reunion takes centre stage",
+        "url": "https://indianexpress.com/article/cities/chandigarh/pm-narendra-modi-moga-sadbhavna-rally-bjp-sad-alliance-punjab-demands-10995658/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AHMEDABAD",
+      "clue": "Site of a long-term railway block starting in late 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "135-day mega block at Ahmedabad Railway Station from December 9; several trains diverted, rescheduled",
+        "url": "https://indianexpress.com/article/india/ahmedabad-railway-station-135-day-mega-block-train-changes-10995695/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "AHANA",
+      "clue": "Sister of Esha who works as a counselor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Esha Deol reveals sister Ahana is mental health, addiction counselor: ‘Shies away from limelight’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/esha-deol-reveals-sister-ahana-mental-health-counselor-hema-malini-dharmendra-daughter-shy-away-from-limelight-10995081/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "HAASAN",
+      "clue": "Star of the upcoming folklore horror film Angaali",
+      "topic": "entertainment",
+      "source": {
+        "title": "Angaali teaser: Shruti Haasan takes on an ancient evil as a paranormal investigator, watch",
+        "url": "https://indianexpress.com/article/entertainment/tamil/angaali-teaser-shruti-haasan-takes-on-an-ancient-evil-as-a-paranormal-investigator-10995539/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "BRAR",
+      "clue": "Shooter who won silver at the ISSF World Cup Final",
+      "topic": "sports",
+      "source": {
+        "title": "Simranpreet Brar ends 2026 season with silver medal at ISSF World Cup Final",
+        "url": "https://indianexpress.com/article/sports/simranpreet-brar-2026-season-silver-medal-issf-world-cup-final-10995788/",
+        "published_date": "2026-12-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KNIGHT"
+        },
+        {
+          "word": "5A",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "6D",
+          "guess": "AHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "HAASAN"
+        },
+        {
+          "word": "3D",
+          "guess": "GUKECH"
+        },
+        {
+          "word": "8A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "AHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "HAASAN"
+        },
+        {
+          "word": "3D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "8A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "2D",
+          "guess": "NISHANT"
+        },
+        {
+          "word": "5A",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "1A",
+          "guess": "KNIGHT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NISHANT"
+        },
+        {
+          "word": "5A",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "3D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "6D",
+          "guess": "AHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "HAASAN"
+        },
+        {
+          "word": "8A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "1A",
+          "guess": "KNIGHT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

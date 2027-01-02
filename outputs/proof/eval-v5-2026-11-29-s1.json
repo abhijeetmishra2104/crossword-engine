@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-11-29-s1",
+  "news_date": "2026-11-29",
+  "grid": [
+    "###GUKESH",
+    "##B##U###",
+    "KHER#N###",
+    "##D##D###",
+    "#MISTRY##",
+    "#U###R#R#",
+    "#S#CHAHAR",
+    "#K#####N#",
+    "#######A#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "GUKESH",
+      "clue": "Grandmaster who became the youngest undisputed world champion",
+      "topic": "sports",
+      "source": {
+        "title": "From Viswanathan Anand to Gukesh: Inside India’s journey to 100 chess Grandmasters",
+        "url": "https://indianexpress.com/article/sports/chess/india-chess-grandmasters-100-viswanathan-anand-gukesh-world-championship-2026-10982840/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "KUNDRRA",
+      "clue": "Partner of Tejasswi Prakash who got engaged on Desi Bling",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Kundrra, Tejasswi Prakash on marriage plans, live-in relationship: ‘Process has begun’",
+        "url": "https://indianexpress.com/article/entertainment/television/karan-kundrra-tejasswi-prakash-talk-about-marriage-plans-live-in-relationship-10983336/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "BEDI",
+      "clue": "Author of the book celebrating a lifetime of memories",
+      "topic": "sports",
+      "source": {
+        "title": "Love, cricket and cross-border bonds: Bishan Singh Bedi’s wife Anju shares untold stories of spin legend",
+        "url": "https://indianexpress.com/article/sports/cricket/bishan-singh-bedi-wife-anju-book-to-bishan-with-love-celebrating-the-lifetime-of-memories-10983368/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "KHER",
+      "clue": "Voice behind Jatayu in the latest blockbuster Ramayana: Part 1",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anupam Kher says he needs no house or bodyguards; recalls living with 14 people in a small room",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anupam-kher-says-he-needs-no-house-or-bodyguards-recalls-living-with-14-people-in-a-room-10983311/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MISTRY",
+      "clue": "Leader who sent a letter to N Chandrasekaran",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SP Group opposes capital reduction, seeks Tata Sons share buyback",
+        "url": "https://indianexpress.com/article/business/sp-group-opposes-tata-sons-capital-reduction-share-buyback-10983779/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "MUSK",
+      "clue": "Tech leader claiming Google wants to rent SpaceX capacity",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Elon Musk says Google is interested in renting more computing capacity from SpaceX",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/elon-musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-10982999/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "RANA",
+      "clue": "Co-star of Bajpayee in the latest episode of Kapil Sharma's show",
+      "topic": "entertainment",
+      "source": {
+        "title": "Manoj Bajpayee on why he keeps working despite wife Neha asking for more family time",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/manoj-bajpayee-on-why-he-keeps-working-despite-wife-neha-asking-for-more-family-time-10983286/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "CHAHAR",
+      "clue": "Rajasthan bowler with figures of 3/13 against Bengal",
+      "topic": "sports",
+      "source": {
+        "title": "Weight of ball behind loss of swing in white-ball cricket, claims Deepak Chahar",
+        "url": "https://indianexpress.com/article/sports/cricket/deepak-chahar-weight-of-ball-white-ball-loss-of-swing-10983713/",
+        "published_date": "2026-11-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2D",
+          "guess": "KUNDRRA"
+        },
+        {
+          "word": "3D",
+          "guess": "ANJU"
+        },
+        {
+          "word": "5D",
+          "guess": "MUSK"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAHAR"
+        },
+        {
+          "word": "6D",
+          "guess": "RAVI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KUNDRRA"
+        },
+        {
+          "word": "3D",
+          "guess": "LOVE"
+        },
+        {
+          "word": "4A",
+          "guess": "KHER"
+        },
+        {
+          "word": "5D",
+          "guess": "MUSK"
+        },
+        {
+          "word": "6D",
+          "guess": "RANA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KUNDRRA"
+        },
+        {
+          "word": "5A",
+          "guess": "MISTRY"
+        },
+        {
+          "word": "5D",
+          "guess": "MUSK"
+        },
+        {
+          "word": "3D",
+          "guess": "HASI"
+        },
+        {
+          "word": "6D",
+          "guess": "RAVI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

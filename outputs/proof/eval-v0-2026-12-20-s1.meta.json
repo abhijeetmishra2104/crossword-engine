@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-20-s1",
+  "news_date": "2026-12-20",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##BAVUMA#",
+        "######O##",
+        "######D##",
+        "###BCCI##",
+        "###U###K#",
+        "###D#J#U#",
+        "###GTA#M#",
+        "###E#I#A#",
+        "JEETENDRA"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "BAVUMA",
+          "direction": "across",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "3A",
+          "answer": "BCCI",
+          "direction": "across",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "BUDGET",
+          "direction": "down",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "4D",
+          "answer": "KUMAR",
+          "direction": "down",
+          "row": 5,
+          "col": 8
+        },
+        {
+          "id": "5D",
+          "answer": "JAIN",
+          "direction": "down",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "id": "6A",
+          "answer": "GTA",
+          "direction": "across",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "id": "7A",
+          "answer": "JEETENDRA",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "BAVUMA": 1,
+        "MODI": 2,
+        "BCCI": 2,
+        "BUDGET": 3,
+        "KUMAR": 1,
+        "JAIN": 2,
+        "GTA": 2,
+        "JEETENDRA": 3
+      },
+      "score": 1.484848
+    },
+    "levels": {
+      "BAVUMA": 2,
+      "MODI": 3,
+      "BCCI": 1,
+      "BUDGET": 2,
+      "KUMAR": 3,
+      "JAIN": 1,
+      "GTA": 2,
+      "JEETENDRA": 1
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "BAVUMA",
+        "article_id": "11976bb94e84",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "2D",
+        "answer": "MODI",
+        "article_id": "1ff9cde9ecb2",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "BCCI",
+        "article_id": "8affb743198d",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "BUDGET",
+        "article_id": "d7c7ff0fbb50",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4D",
+        "answer": "KUMAR",
+        "article_id": "e9597cf2cea4",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "5D",
+        "answer": "JAIN",
+        "article_id": "7c9a52934f5c",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "GTA",
+        "article_id": "7a738758b30b",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "7A",
+        "answer": "JEETENDRA",
+        "article_id": "a5f4206811c4",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.203891691215605,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

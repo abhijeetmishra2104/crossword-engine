@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-11-25-s1",
+  "news_date": "2026-11-25",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#####K###",
+        "##RASHEED",
+        "#####E###",
+        "#V#R#RBI#",
+        "#I#A##A##",
+        "#K#H##L##",
+        "NAMASHI##",
+        "#S#N#####",
+        "##DESAI##"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "KHER",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "2A",
+          "answer": "RASHEED",
+          "direction": "across",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "3D",
+          "answer": "VIKAS",
+          "direction": "down",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "4D",
+          "answer": "RAHANE",
+          "direction": "down",
+          "row": 4,
+          "col": 4
+        },
+        {
+          "id": "5A",
+          "answer": "RBI",
+          "direction": "across",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "id": "6D",
+          "answer": "BALI",
+          "direction": "down",
+          "row": 4,
+          "col": 7
+        },
+        {
+          "id": "7A",
+          "answer": "NAMASHI",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "DESAI",
+          "direction": "across",
+          "row": 9,
+          "col": 3
+        }
+      ],
+      "crossed": {
+        "KHER": 2,
+        "RASHEED": 1,
+        "VIKAS": 1,
+        "RAHANE": 2,
+        "RBI": 2,
+        "BALI": 2,
+        "NAMASHI": 3,
+        "DESAI": 1
+      },
+      "score": 1.411765
+    },
+    "levels": {
+      "KHER": 1,
+      "RASHEED": 2,
+      "VIKAS": 2,
+      "RAHANE": 2,
+      "RBI": 1,
+      "BALI": 1,
+      "NAMASHI": 2,
+      "DESAI": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "KHER",
+        "article_id": "54c6e8d84247",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2A",
+        "answer": "RASHEED",
+        "article_id": "d9f5d78183e3",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.14285714285714285
+      },
+      {
+        "word_id": "3D",
+        "answer": "VIKAS",
+        "article_id": "89c5392bc89f",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4D",
+        "answer": "RAHANE",
+        "article_id": "b0ad0edc40e7",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5A",
+        "answer": "RBI",
+        "article_id": "ea7b0b693869",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "6D",
+        "answer": "BALI",
+        "article_id": "58551d85b870",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "NAMASHI",
+        "article_id": "4347c06b36cc",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "8A",
+        "answer": "DESAI",
+        "article_id": "1b48d7b082a9",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.067533989608525,
+      "entertainment_fan": 5.031829773366691,
+      "current_affairs_fan": 5.195963344688764
+    },
+    "band_prob": {
+      "sports_fan": 0.6980330129883128,
+      "entertainment_fan": 0.6295246958877658,
+      "current_affairs_fan": 0.6183337065706169
+    },
+    "objective": -1.161717314588737,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-12-s1",
+  "news_date": "2026-12-12",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#H#######",
+        "#I####L#G",
+        "#PASCAL#O",
+        "###H##O#Y",
+        "AMCA##R#A",
+        "#I#H#GILL",
+        "#R####S##",
+        "#Z#######",
+        "#A#######"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "HIP",
+          "direction": "down",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2D",
+          "answer": "LLORIS",
+          "direction": "down",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "id": "3D",
+          "answer": "GOYAL",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "4A",
+          "answer": "PASCAL",
+          "direction": "across",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "5D",
+          "answer": "SHAH",
+          "direction": "down",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "6A",
+          "answer": "AMCA",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "7D",
+          "answer": "MIRZA",
+          "direction": "down",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "8A",
+          "answer": "GILL",
+          "direction": "across",
+          "row": 6,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "HIP": 1,
+        "LLORIS": 2,
+        "GOYAL": 1,
+        "PASCAL": 3,
+        "SHAH": 2,
+        "AMCA": 2,
+        "MIRZA": 1,
+        "GILL": 2
+      },
+      "score": 1.341667
+    },
+    "levels": {
+      "HIP": 1,
+      "LLORIS": 2,
+      "GOYAL": 2,
+      "PASCAL": 2,
+      "SHAH": 1,
+      "AMCA": 1,
+      "MIRZA": 2,
+      "GILL": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "HIP",
+        "article_id": "a9c88fb00e6b",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2D",
+        "answer": "LLORIS",
+        "article_id": "75ea59526e53",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "GOYAL",
+        "article_id": "05bd3ab55e61",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4A",
+        "answer": "PASCAL",
+        "article_id": "e85d76a166a1",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "SHAH",
+        "article_id": "934eab1a2e32",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "AMCA",
+        "article_id": "458a93572a5f",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7D",
+        "answer": "MIRZA",
+        "article_id": "6e1f1b1109e2",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "8A",
+        "answer": "GILL",
+        "article_id": "0ff6ced73186",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.679818378084824,
+      "entertainment_fan": 5.283440814104319,
+      "current_affairs_fan": 5.370354099838336
+    },
+    "band_prob": {
+      "sports_fan": 0.5318987905269752,
+      "entertainment_fan": 0.6541675572922212,
+      "current_affairs_fan": 0.6425139843893721
+    },
+    "objective": -1.3709431827084935,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

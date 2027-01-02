@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v0-2026-12-15-s1",
+  "news_date": "2026-12-15",
+  "grid": [
+    "##GADKARI",
+    "###V#A###",
+    "##DASS###",
+    "###T#H###",
+    "###A#M#B#",
+    "CLARKE#U#",
+    "##L##R#S#",
+    "BRISBANE#",
+    "##A####S#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GADKARI",
+      "clue": "Road Transport and Highways head stating 70% work in hometowns",
+      "topic": "current_affairs",
+      "source": {
+        "title": "84% app-based drivers are below 35 years, 45% are sole earners: Nitin Gadkari",
+        "url": "https://indianexpress.com/article/business/nitin-gadkari-app-based-mobility-10-crore-jobs-2030-11007257/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "AVATAR",
+      "clue": "What the trailer offers a glimpse of for the lead",
+      "topic": "entertainment",
+      "source": {
+        "title": "King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-film-king-trailer-karan-johar-ram-gopal-varma-atlee-reactions-11007133/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "KASHMERA",
+      "clue": "Actor who revealed her journey to motherhood",
+      "topic": "other",
+      "source": {
+        "title": "Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’",
+        "url": "https://indianexpress.com/article/lifestyle/health/kashmera-shah-13-failed-ivfs-success-experts-10996979/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "DASS",
+      "clue": "Speaker Ranjeet Kumar who suggested using a different phrase for suspects",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker",
+        "url": "https://indianexpress.com/article/india/assam-assembly-speaker-ranjeet-kumar-dass-says-use-suspected-bangladeshi-instead-after-minister-jayanta-mallabaruah-remark-sparks-uproar-11007250/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "BUSES",
+      "clue": "Fleet members ordered back to their usual paths by the court",
+      "topic": "other",
+      "source": {
+        "title": "One-third of state bus fleet at Sukhu government event, HC orders immediate recall, summons ACS Home",
+        "url": "https://indianexpress.com/article/cities/chandigarh/himachal-pradesh-high-court-orders-immediate-recall-1220-hrtc-buses-sujanpur-event-contempt-notice-rd-nazeem-11007272/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CLARKE",
+      "clue": "Former Australian skipper questioning a big PSL contract",
+      "topic": "sports",
+      "source": {
+        "title": "‘Promised the world and got an atlas’: Clarke questions Marsh’s big PSL contract",
+        "url": "https://indianexpress.com/article/sports/cricket/michael-clarke-questions-mitchell-marsh-big-psl-contract-promise-11006662/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "ALIA",
+      "clue": "Mother who noticed behavioral changes after Raha's birth",
+      "topic": "entertainment",
+      "source": {
+        "title": "Alia Bhatt recalls ADHD diagnosis after Raha’s birth: ‘Car that doesn’t know how to brake’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/alia-bhatt-recalls-adhd-diagnosis-after-rahas-birth-car-that-doesnt-know-how-to-brake-11006836/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "BRISBANE",
+      "clue": "City where the 2032 Games might include or exclude hockey",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey in danger of being axed from 2032 Olympics, T20 cricket could be included",
+        "url": "https://indianexpress.com/article/sports/hockey/hockey-danger-axed-2032-olympics-t20-cricket-included-11007342/",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BUSES"
+        },
+        {
+          "word": "6A",
+          "guess": "CLARKE"
+        },
+        {
+          "word": "7D",
+          "guess": "ALIA"
+        },
+        {
+          "word": "8A",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AVATAR"
+        },
+        {
+          "word": "3D",
+          "guess": "ALIABHAT"
+        },
+        {
+          "word": "5D",
+          "guess": "BUSES"
+        },
+        {
+          "word": "6A",
+          "guess": "CLARKE"
+        },
+        {
+          "word": "7D",
+          "guess": "ALIA"
+        },
+        {
+          "word": "8A",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GADKARI"
+        },
+        {
+          "word": "4A",
+          "guess": "DASS"
+        },
+        {
+          "word": "5D",
+          "guess": "BUSES"
+        },
+        {
+          "word": "6A",
+          "guess": "CLARKE"
+        },
+        {
+          "word": "7D",
+          "guess": "ALIA"
+        },
+        {
+          "word": "8A",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

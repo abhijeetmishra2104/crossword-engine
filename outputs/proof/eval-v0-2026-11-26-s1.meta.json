@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-11-26-s1",
+  "news_date": "2026-11-26",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "#####B###",
+        "###KHARGE",
+        "#K###N#I#",
+        "#IBM#C#L#",
+        "#S#I#R#L#",
+        "#HORROR##",
+        "#A#Z#F###",
+        "INFANTINO"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "BANCROFT",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "2A",
+          "answer": "KHARGE",
+          "direction": "across",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "GILL",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "4D",
+          "answer": "KISHAN",
+          "direction": "down",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "IBM",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "MIRZA",
+          "direction": "down",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "7A",
+          "answer": "HORROR",
+          "direction": "across",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "8A",
+          "answer": "INFANTINO",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "BANCROFT": 3,
+        "KHARGE": 2,
+        "GILL": 1,
+        "KISHAN": 3,
+        "IBM": 2,
+        "MIRZA": 3,
+        "HORROR": 3,
+        "INFANTINO": 3
+      },
+      "score": 1.484985
+    },
+    "levels": {
+      "BANCROFT": 2,
+      "KHARGE": 3,
+      "GILL": 1,
+      "KISHAN": 2,
+      "IBM": 3,
+      "MIRZA": 1,
+      "HORROR": 2,
+      "INFANTINO": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "BANCROFT",
+        "article_id": "8950fcf1789b",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "2A",
+        "answer": "KHARGE",
+        "article_id": "837bc88e1fbd",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "GILL",
+        "article_id": "40cae4017c23",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4D",
+        "answer": "KISHAN",
+        "article_id": "e555d562dac0",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "IBM",
+        "article_id": "04033bbac855",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "6D",
+        "answer": "MIRZA",
+        "article_id": "5ab564eea99c",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "7A",
+        "answer": "HORROR",
+        "article_id": "4494d5828766",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "INFANTINO",
+        "article_id": "6542f0eade00",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.209266084250256,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

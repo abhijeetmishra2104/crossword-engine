@@ -9,6 +9,7 @@ from xword.budget import BudgetExceeded
 from xword.config import get_settings
 from xword.evals.ab import EvalRow, evaluate
 from xword.evals.pack import pack, refresh_readme
+from xword.evals.proof import conclusion, prove
 from xword.evals.report import build_report, write_report
 from xword.llm import LLMError
 from xword.news.fetch import FetchError
@@ -54,6 +55,16 @@ def _eval(args: argparse.Namespace) -> int:
     return 0
 
 
+def _prove(args: argparse.Namespace) -> int:
+    try:
+        proof = prove(OUT_DIR, report=lambda line: print(line, flush=True))
+    except (BudgetExceeded, LLMError, ValueError) as error:
+        print(f"prove: {error}", file=sys.stderr)
+        return 1
+    print(f"\n{conclusion(proof)}")
+    return 0
+
+
 def _pack(args: argparse.Namespace) -> int:
     try:
         written = pack(OUT_DIR, ONE_PAGE, SUBMISSION)
@@ -78,6 +89,9 @@ def register(subparsers) -> None:
     parser.add_argument("--curve", action="store_true",
                         help=f"also versions 1 to 4, if more than ${CURVE_MIN_USD:.0f} remains")
     parser.set_defaults(func=_eval)
+
+    proving = subparsers.add_parser("prove", help="the thirty-day test in specs/11-proof.md")
+    proving.set_defaults(func=_prove)
 
     packing = subparsers.add_parser("pack", help="build submission/ and the README results")
     packing.set_defaults(func=_pack)

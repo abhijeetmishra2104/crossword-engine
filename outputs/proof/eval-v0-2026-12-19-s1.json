@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-19-s1",
+  "news_date": "2026-12-19",
+  "grid": [
+    "###B#####",
+    "#KHARGE##",
+    "###S#I###",
+    "###I#L###",
+    "WEST#L###",
+    "##I#K####",
+    "##X#H####",
+    "#META####",
+    "##S#NAVYA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "BASIT",
+      "clue": "Coach who believes the current tussle will help the PSL",
+      "topic": "sports",
+      "source": {
+        "title": "‘The camel will not sit on its right side…’: Basit Ali says PSL-IPL tussle will continue",
+        "url": "https://indianexpress.com/article/sports/cricket/ipl-psl-player-signings-tussle-money-basit-ali-11012294/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "KHARGE",
+      "clue": "Party head unable to start the Roorkee campaign due to weather",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress looks to Haridwar to challenge BJP in Uttarakhand, but Kharge’s absence takes centre stage",
+        "url": "https://indianexpress.com/article/india/fog-grounds-mallikarjun-kharge-greater-noida-misses-uttarakhand-roorkee-rally-sabotage-claims-11013026/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Batter who helped India secure a nine-wicket win",
+      "topic": "sports",
+      "source": {
+        "title": "Gill takes a leaf out of Kohli’s chase-page, as India canter to 9-wkt win",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-virat-kohli-chase-page-india-win-9-wickets-sri-lanka-11013079/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "WEST",
+      "clue": "Designer of the outfits for the third installment of Dune",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune 3’s China release threatened after costume designer’s Dalai Lama comment",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/dune-3-china-release-threatened-after-costume-designer-dalai-lama-comment-11012459/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "SIXES",
+      "clue": "The six scoring shots included in the quickfire 82-ball knock",
+      "topic": "sports",
+      "source": {
+        "title": "Yashasvi Jaiswal cracks first hundred of VHT season, Pant cracks 112 for Delhi",
+        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-cracks-first-hundred-of-vht-season-pant-cracks-135-for-delhi-11012741/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "KHAN",
+      "clue": "Actor whose new film broke his own previous record",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film beats Jawan, sells 2.09 lakh tickets, earns Rs 8.34 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-beats-jawan-sells-2-09-lakh-tickets-earns-rs-8-34-cr-11012648/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "META",
+      "clue": "Platform provider mentioned alongside Google in the new guidelines",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Age restrictions, end to endless scrolling: India’s plan to redesign social media for children",
+        "url": "https://indianexpress.com/article/explained/explained-law/ncpcr-social-media-guidelines-children-age-restrictions-explained-11012812/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "NAVYA",
+      "clue": "IIM Ahmedabad graduate and granddaughter of Amitabh Bachchan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Navya Naveli Nanda graduates from IIM Ahmedabad; Jaya Bachchan, Shweta, Agastya attend ceremony",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/navya-naveli-nanda-graduates-from-iim-ahmedabad-jaya-bachchan-shweta-agastya-attend-ceremony-11012897/",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BASIT"
+        },
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5D",
+          "guess": "SIXES"
+        },
+        {
+          "word": "7A",
+          "guess": "META"
+        },
+        {
+          "word": "8A",
+          "guess": "NAVYA"
+        },
+        {
+          "word": "6D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BASIT"
+        },
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "WEST"
+        },
+        {
+          "word": "5D",
+          "guess": "SIXES"
+        },
+        {
+          "word": "6D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "META"
+        },
+        {
+          "word": "8A",
+          "guess": "NAVYA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BASIT"
+        },
+        {
+          "word": "2A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5D",
+          "guess": "SIXES"
+        },
+        {
+          "word": "6D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "META"
+        },
+        {
+          "word": "8A",
+          "guess": "NAVYA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

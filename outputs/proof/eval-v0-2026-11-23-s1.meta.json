@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-11-23-s1",
+  "news_date": "2026-11-23",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "######H##",
+        "##G#DRAWS",
+        "##I#H#A##",
+        "#ULVA#S##",
+        "##L#N#A##",
+        "###HUANG#",
+        "####S##O#",
+        "MITCHELL#",
+        "#######D#"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "HAASAN",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "2D",
+          "answer": "GILL",
+          "direction": "down",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "3A",
+          "answer": "DRAWS",
+          "direction": "across",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "3D",
+          "answer": "DHANUSH",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "4A",
+          "answer": "ULVA",
+          "direction": "across",
+          "row": 4,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "HUANG",
+          "direction": "across",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "id": "6D",
+          "answer": "GOLD",
+          "direction": "down",
+          "row": 6,
+          "col": 8
+        },
+        {
+          "id": "7A",
+          "answer": "MITCHELL",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "HAASAN": 2,
+        "GILL": 1,
+        "DRAWS": 2,
+        "DHANUSH": 4,
+        "ULVA": 2,
+        "HUANG": 3,
+        "GOLD": 2,
+        "MITCHELL": 2
+      },
+      "score": 1.529412
+    },
+    "levels": {
+      "HAASAN": 2,
+      "GILL": 3,
+      "DRAWS": 1,
+      "DHANUSH": 2,
+      "ULVA": 3,
+      "HUANG": 1,
+      "GOLD": 2,
+      "MITCHELL": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "HAASAN",
+        "article_id": "86d640a67ce8",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "2D",
+        "answer": "GILL",
+        "article_id": "2c9ef349de3e",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3A",
+        "answer": "DRAWS",
+        "article_id": "2c9ef349de3e",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "3D",
+        "answer": "DHANUSH",
+        "article_id": "8db4f0e97b93",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.5714285714285714
+      },
+      {
+        "word_id": "4A",
+        "answer": "ULVA",
+        "article_id": "8f408d5aebef",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "HUANG",
+        "article_id": "af080aa6cced",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "6D",
+        "answer": "GOLD",
+        "article_id": "95f192d1f975",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "MITCHELL",
+        "article_id": "6b9b107d4475",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.1986977940655352,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

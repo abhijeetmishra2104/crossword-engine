@@ -102,3 +102,34 @@ def test_a_file_with_unreadable_plays_is_refused_but_an_unplayed_one_is_fine():
     assert run_logic("problemWith({...sample, plays: [{persona: 'cat', attempts: []}]})") == (
         "its plays cannot be read"
     )
+
+
+def test_the_last_line_compares_you_with_the_fans():
+    assert run_logic("finishLine(7, 8, [5, 6, 5])") == (
+        "Puzzle finished. You solved 7 of 8 words, more than any of the 3 fans."
+    )
+    assert run_logic("finishLine(6, 8, [5, 6, 1])").endswith("more than 2 of the 3 fans.")
+    assert run_logic("finishLine(1, 8, [5, 6, 1])").endswith("No fan did worse.")
+    assert run_logic("finishLine(3, 8, [])") == "Puzzle finished. You solved 3 of 8 words."
+
+
+def test_revealed_words_do_not_count_as_solved():
+    assert run_logic("solvedCount({'1A': 'solved', '2D': 'revealed', '3A': 'solved'})") == 2
+
+
+def luminance(name: str) -> float:
+    value = re.search(rf"--{name}: #([0-9a-f]{{6}});", PAGE).group(1)
+    parts = [int(value[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    red, green, blue = (c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in parts)
+    return 0.2126 * red + 0.7152 * green + 0.0722 * blue
+
+
+@pytest.mark.parametrize(("front", "back"), [
+    *((text, back) for text in ("text", "soft") for back in ("base", "surface", "raised")),
+    ("text", "key"), ("accent", "base"), ("ink", "accent"), ("ink", "accent-pale"), ("ink", "tile"),
+    ("ink-soft", "tile"), ("ink", "text"),
+    *(("on-topic", topic) for topic in ("sports", "entertainment", "current_affairs", "other")),
+])
+def test_text_can_be_read_on_its_background(front, back):
+    light, dark = sorted((luminance(front), luminance(back)), reverse=True)
+    assert (light + 0.05) / (dark + 0.05) >= 4.5

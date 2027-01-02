@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-16-s1",
+  "news_date": "2026-12-16",
+  "grid": [
+    "########G",
+    "####SUKHU",
+    "##AXE###L",
+    "####B###L",
+    "#MODI###U",
+    "###H#####",
+    "RANA#####",
+    "###K#####",
+    "SCRAP####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GULLU",
+      "clue": "He gave mixed signals at a recent press conference",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kanika Mann on Salman Khan calling her ‘manipulative, mean’ on Bigg Boss 20: ‘Don’t agree’",
+        "url": "https://indianexpress.com/article/entertainment/television/kanika-mann-on-salman-khan-calling-her-manipulative-mean-on-bigg-boss-20-dont-agree-11008335/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "SUKHU",
+      "clue": "Himachal Pradesh Chief Minister making claims about the judiciary",
+      "topic": "other",
+      "source": {
+        "title": "‘Judiciary infringing upon legislature’s domain, will take it up with CJI’: Himachal CM Sukhu",
+        "url": "https://indianexpress.com/article/cities/chandigarh/sukhvinder-singh-sukhu-judiciary-legislature-hrtc-buses-high-court-order-11008985/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "SEBI",
+      "clue": "Regulator cracking down on grey market premium figures",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SEBI cracks down on grey market premium, tells intermediaries not to publish figures",
+        "url": "https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "AXE",
+      "clue": "Object held by a man with a salt-and-pepper look",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dada trailer: Nandamuri Balakrishna promises high-octane action set in 1980s Bombay",
+        "url": "https://indianexpress.com/article/entertainment/telugu/dada-trailer-nandamuri-balakrishna-promises-high-octane-action-set-in-1980s-bombay-11008939/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MODI",
+      "clue": "Prime Minister who calls the new trade deal a golden chapter",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India, EU sign FTA, to double trade in 5 years; new golden chapter, says PM Modi",
+        "url": "https://indianexpress.com/article/india/mother-of-all-deals-india-eu-sign-mega-trade-deal-in-brussels-11008808/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "DHAKA",
+      "clue": "Competitor who used a hip toss to win",
+      "topic": "sports",
+      "source": {
+        "title": "Meet Kajal Dhaka: The girl who made headlines for defeating Vinesh Phogat",
+        "url": "https://indianexpress.com/article/sports/kajal-dhaka-defeated-vinesh-phogat-final-loss-haryana-trials-11009040/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "RANA",
+      "clue": "Bangladesh bowler signed for a whopping Rs 15 crore",
+      "topic": "sports",
+      "source": {
+        "title": "RR Players List for IPL 2027: Surprise picks Nahid Rana and James Coles headline Rajasthan’s auction day",
+        "url": "https://indianexpress.com/article/sports/cricket/rr-players-list-for-ipl-2027-rajasthan-royals-full-squad-11006817/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SCRAP",
+      "clue": "Material being exported to India following the removal of curbs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EU lifts scrap export curbs to India ahead of trade deal, easing carbon tax fears",
+        "url": "https://indianexpress.com/article/business/eu-lifts-scrap-export-curbs-to-india-ahead-of-trade-deal-easing-carbon-tax-fears-11009073/",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SUKHU"
+        },
+        {
+          "word": "2D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": "DHAKA"
+        },
+        {
+          "word": "6A",
+          "guess": "RANA"
+        },
+        {
+          "word": "7A",
+          "guess": "SCRAP"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GULLU"
+        },
+        {
+          "word": "2A",
+          "guess": "SUKHU"
+        },
+        {
+          "word": "2D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "3A",
+          "guess": "AXE"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "SCRAP"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SUKHU"
+        },
+        {
+          "word": "2D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "SCRAP"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

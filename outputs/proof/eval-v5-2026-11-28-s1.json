@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-11-28-s1",
+  "news_date": "2026-11-28",
+  "grid": [
+    "####K##B#",
+    "####H##U#",
+    "###TAMIM#",
+    "####N##R#",
+    "PANT#H#A#",
+    "A###EETHA",
+    "W####N###",
+    "AKHTAR###",
+    "R####Y###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "KHAN",
+      "clue": "Star who unveiled the song Daddy Cool at a Meta event",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan says King has lots of action, drama and stars, but ‘logic can go haywire’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-on-expectations-from-king-logic-upar-niche-hoga-10982529/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "BUMRAH",
+      "clue": "India's pace spearhead struggling in the Christchurch Test",
+      "topic": "sports",
+      "source": {
+        "title": "Zero wickets in 26 overs: Bumrah hits career low against NZ in Christchurch Test",
+        "url": "https://indianexpress.com/article/sports/cricket/jasprit-bumrah-0-wickets-26-overs-longest-spell-career-low-ind-vs-nz-christchurch-test-10981880/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "TAMIM",
+      "clue": "BCB president who announced the retirement",
+      "topic": "sports",
+      "source": {
+        "title": "Mushfiqur Rahim to retire from Tests after Mirpur fixture vs England in February 2027",
+        "url": "https://indianexpress.com/article/sports/cricket/mushfiqur-rahim-retirement-test-cricket-mirpur-england-2027-10982744/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PANT",
+      "clue": "Indian wicket-keeper who leads the WTC in sixes hit",
+      "topic": "sports",
+      "source": {
+        "title": "Rishabh Pant becomes highest six-hitter in WTC history, surpasses Ben Stokes",
+        "url": "https://indianexpress.com/article/sports/cricket/rishabh-pant-most-sixes-wtc-history-india-vs-new-zealand-stokes-record-10981994/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "PAWAR",
+      "clue": "Leader accused of backstabbing the INDIA bloc",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why BJP is defending Sharad Pawar as Congress attacks him over Delimitation Bill",
+        "url": "https://indianexpress.com/article/india/bjp-defends-sharad-pawar-congress-delimitation-bill-maharashtra-10982323/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "HENRY",
+      "clue": "Bowler who helped cause the Indian collapse",
+      "topic": "sports",
+      "source": {
+        "title": "India collapse as Henry and Jamieson find the old weaknesses",
+        "url": "https://indianexpress.com/article/sports/cricket/india-collapse-as-henry-and-jamieson-find-the-old-weaknesses-10982130/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "EETHA",
+      "clue": "New release with a UA 16+ certificate",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor’s Eetha is her longest film yet at 2 hours 52 minutes, gets UA 16+ certificate",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shraddha-kapoors-eetha-is-her-longest-film-yet-at-2-hours-52-minutes-gets-ua-16-certificate-10982453/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "AKHTAR",
+      "clue": "Veteran who spoke with MS Dhoni about his secret procedure",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘You will go blind’: Javed Akhtar secretly underwent eye surgery while Shabana was in Australia",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/javed-akhtar-secretly-underwent-eye-surgery-while-shabana-was-in-australia-10982480/",
+        "published_date": "2026-11-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "3A",
+          "guess": "TAMIM"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "5D",
+          "guess": "HENRY"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "5D",
+          "guess": "HENRY"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "7A",
+          "guess": "AKHTAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "4A",
+          "guess": "PANT"
+        },
+        {
+          "word": "4D",
+          "guess": "PAWAR"
+        },
+        {
+          "word": "5D",
+          "guess": "HENRY"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-10-s1",
+  "news_date": "2026-12-10",
+  "grid": [
+    "#M####R##",
+    "GANGA#E##",
+    "#H####N##",
+    "#HOPE#E##",
+    "#I#I##G##",
+    "###NEHA##",
+    "###T##D##",
+    "##JOLIE##",
+    "######SEN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "MAHHI",
+      "clue": "Reality star who considered exiting the house before the finale",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Other contestants seen on Bigg Boss 20 only because of Qazi Touqeer’: Mahhi Vij",
+        "url": "https://indianexpress.com/article/entertainment/television/other-contestants-seen-on-bigg-boss-20-only-because-of-qazi-touqeer-mahhi-vij-10999982/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RENEGADES",
+      "clue": "Side playing the Scorchers at the MA Chidambaram Stadium",
+      "topic": "sports",
+      "source": {
+        "title": "Bat flip, Powersurge: Innovations to watch out for as Big Bash comes to India",
+        "url": "https://indianexpress.com/article/sports/cricket/bat-flip-powersurge-innovations-big-bash-league-india-11000378/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "GANGA",
+      "clue": "River system where glaciers lost 21% of their area",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ganga, Indus, Brahmaputra projected to carry more water, and more risk",
+        "url": "https://indianexpress.com/article/india/ganga-indus-brahmaputra-basins-face-risks-rising-temperatures-snow-rainfall-11000232/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "HOPE",
+      "clue": "Cricketer suggested as a replacement for Ajinkya Rahane",
+      "topic": "sports",
+      "source": {
+        "title": "‘KKR will consider him’: Aakash Chopra on Shai Hope",
+        "url": "https://indianexpress.com/article/sports/cricket/kkr-will-consider-him-aakash-chopra-on-shai-hope-10999805/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "PINTO",
+      "clue": "Co-star to the executive producer of the series",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Life and my profession are similar – they’re unpredictable’: Indraneil Sengupta",
+        "url": "https://indianexpress.com/article/entertainment/regional/life-and-my-profession-are-similar-theyre-unpredictable-indraneil-sengupta-11000278/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "NEHA",
+      "clue": "AISA national president facing an FIR after a protest",
+      "topic": "other",
+      "source": {
+        "title": "FIR against AISA chief Neha after anti-SIR protest at Delhi’s Mandi House",
+        "url": "https://indianexpress.com/article/cities/delhi/aisa-chief-neha-bora-booked-holding-anti-sir-protest-11000439/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "JOLIE",
+      "clue": "Actor exploring the narrow lanes of Varanasi",
+      "topic": "entertainment",
+      "source": {
+        "title": "After nearly 20 years, Angelina Jolie returns to India; walks Varanasi lanes in blue kurta, watch videos",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/after-nearly-20-years-angelina-jolie-returns-to-india-walks-varanasi-lanes-in-blue-kurta-11000441/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 7,
+      "answer": "SEN",
+      "clue": "Winner of two matches at Hangzhou",
+      "topic": "sports",
+      "source": {
+        "title": "Lakshya Sen downs Anders Antonsen despite frittering usual lead – this time 11-1",
+        "url": "https://indianexpress.com/article/sports/badminton/lakshya-sen-downs-anders-antonsen-frittering-lead-11000268/",
+        "published_date": "2026-12-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RENEGADES"
+        },
+        {
+          "word": "4A",
+          "guess": "HOPE"
+        },
+        {
+          "word": "6A",
+          "guess": "NEHA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "8A",
+          "guess": "SEN"
+        },
+        {
+          "word": "3A",
+          "guess": "INDUS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MAHHI"
+        },
+        {
+          "word": "5D",
+          "guess": "PINTO"
+        },
+        {
+          "word": "6A",
+          "guess": "NEHA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "8A",
+          "guess": "CHN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "INDUS"
+        },
+        {
+          "word": "6A",
+          "guess": "NEHA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "8A",
+          "guess": "CHN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}

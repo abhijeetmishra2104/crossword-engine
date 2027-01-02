@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-15-s1",
+  "news_date": "2026-12-15",
+  "grid": [
+    "BALD#####",
+    "###O#####",
+    "BLASTERS#",
+    "###A###A#",
+    "#B#N#ALIA",
+    "#R#J#####",
+    "JOSHI####",
+    "#O#######",
+    "#KING####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BALD",
+      "clue": "Unrecognisable appearance of Anil Kapoor in the new footage",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan’s King: From Deepika Padukone to Rani, who’s in and who’s missing from trailer?",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khans-king-from-deepika-padukone-to-rani-whos-in-and-whos-missing-from-trailer-11006739/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "DOSANJH",
+      "clue": "Performer who will celebrate the New Year in Ludhiana",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh’s UAE concert postponed to November 2027, singer to ring in New Year in Ludhiana",
+        "url": "https://indianexpress.com/article/entertainment/music/singer-diljit-dosanjh-uae-concert-postponed-to-november-2027-11006509/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BLASTERS",
+      "clue": "Team owned by Magnum Sports Private Limited",
+      "topic": "sports",
+      "source": {
+        "title": "Kerala Blasters’ sale collapses, owners accuse UAE-based buyers of failing payment commitments",
+        "url": "https://indianexpress.com/article/sports/football/kerala-blasters-sale-collapse-owners-magnum-uae-al-fursan-isl-indian-super-league-11006078/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "SAI",
+      "clue": "Leader who was moved to safety by security personnel",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thousands of tribal protesters storm Chhattisgarh Assembly building; CM, ministers evacuated",
+        "url": "https://indianexpress.com/article/india/tribal-protesters-storm-chhattisgarh-assembly-premises-vandalise-building-11006895/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "BROOK",
+      "clue": "England captain seeking a multi-year PSL deal",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Brook’s request to pursue multi-year PSL deal worth over Rs 90 crore rejected by ECB: Report",
+        "url": "https://indianexpress.com/article/sports/cricket/harry-brook-psl-multan-sultans-rs-90-crore-deal-ipl-ecb-rejected-11006257/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "ALIA",
+      "clue": "Mother who noticed behavioral changes after Raha was born",
+      "topic": "entertainment",
+      "source": {
+        "title": "Alia Bhatt recalls ADHD diagnosis after Raha’s birth: ‘Car that doesn’t know how to brake’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/alia-bhatt-recalls-adhd-diagnosis-after-rahas-birth-car-that-doesnt-know-how-to-brake-11006836/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "JOSHI",
+      "clue": "Veteran BJP leader who says his account was hacked",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Murli Manohar Joshi claims X account hacked after post questioning Modi’s Canada visit surfaces",
+        "url": "https://indianexpress.com/article/india/murli-manohar-joshi-x-account-hacked-modi-canada-visit-11006734/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "KING",
+      "clue": "Movie whose trailer was unveiled on Tuesday",
+      "topic": "entertainment",
+      "source": {
+        "title": "King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-film-king-trailer-karan-johar-ram-gopal-varma-atlee-reactions-11007133/",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DOSANJH"
+        },
+        {
+          "word": "3A",
+          "guess": "BLASTERS"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "ALIA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOSHI"
+        },
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BALD"
+        },
+        {
+          "word": "2D",
+          "guess": "DOSANJH"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "ALIA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOSHI"
+        },
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DOSANJH"
+        },
+        {
+          "word": "5D",
+          "guess": "BROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "ALIA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOSHI"
+        },
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

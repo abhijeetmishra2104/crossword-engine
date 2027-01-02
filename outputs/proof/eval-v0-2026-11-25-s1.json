@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-11-25-s1",
+  "news_date": "2026-11-25",
+  "grid": [
+    "########D",
+    "####B###O",
+    "#DESAI##T",
+    "#H##L###T",
+    "#ADHIKARI",
+    "#N######N",
+    "#URWYLER#",
+    "#S#####B#",
+    "SHIVANGI#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "DOTTIN",
+      "clue": "Batter penalised for arriving 75 seconds late to the crease",
+      "topic": "sports",
+      "source": {
+        "title": "WATCH: How Deandra Dottin was bowled out without facing a ball in WBBL",
+        "url": "https://indianexpress.com/article/sports/cricket/deandra-dottin-bowled-out-without-facing-ball-in-wbbl-10978213/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "BALI",
+      "clue": "Presenter whose recent photo sparked dating rumors",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sahiba Bali’s Gurpurab pic with Arjun Kapoor sparks dating buzz: ‘Ate his half of prashad too’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/sahiba-balis-gurpurab-pic-with-arjun-kapoor-sparks-dating-buzz-10978186/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "DESAI",
+      "clue": "Actress playing the heroine opposite Mammootty in OM",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mammootty’s heroine in OM, Pawan Kalyan’s ex-wife, Renu Desai ‘refused’ alimony worth crores",
+        "url": "https://indianexpress.com/article/entertainment/tamil/renu-desai-alimony-pawan-kalyan-marriage-divorce-mammootty-om-10977745/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "DHANUSH",
+      "clue": "Actor whose latest release crossed 100 crore in five days",
+      "topic": "entertainment",
+      "source": {
+        "title": "OM box office day 5: Dhanush-starrer sells over 2 million tickets, crosses Rs 100 cr mark",
+        "url": "https://indianexpress.com/article/entertainment/tamil/om-box-office-day-5-dhanush-film-sells-over-2-million-tickets-rs-100-crore-worldwide-10977545/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "ADHIKARI",
+      "clue": "He claims the previous administration deprived Rajbanshi people of their land",
+      "topic": "other",
+      "source": {
+        "title": "CM Suvendu Adhikari says Left gave Rajbanshi land to Bangladeshis, vows official status for language",
+        "url": "https://indianexpress.com/article/cities/kolkata/suvendu-adhikari-rajbanshi-land-language-eighth-schedule-10978457/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "URWYLER",
+      "clue": "Geneva organiser who arranged Indian meals for the world champion",
+      "topic": "sports",
+      "source": {
+        "title": "From arranging Indian meals to visas: Meet Geneva’s chess Worlds organiser",
+        "url": "https://indianexpress.com/article/sports/chess/prabitha-urwyler-mangaluru-geneva-host-world-championship-10978316/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 8,
+      "answer": "RBI",
+      "clue": "Institution reporting broad-based pressure on food prices",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Retail inflation likely to stay elevated in November as food prices remain high: RBI bulletin",
+        "url": "https://indianexpress.com/article/business/india-retail-inflation-november-2026-rbi-report-10978576/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SHIVANGI",
+      "clue": "MLA Anant Singh's daughter celebrating her wedding",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bihar village turns wedding venue as Anant Singh’s daughter ties the knot",
+        "url": "https://indianexpress.com/article/india/mokama-mla-anant-singh-daughter-shivangi-wedding-nadwan-bihar-five-lakh-guests-horse-race-december-1-surrender-10978410/",
+        "published_date": "2026-11-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DOTTIN"
+        },
+        {
+          "word": "2D",
+          "guess": "BALI"
+        },
+        {
+          "word": "4A",
+          "guess": "ADHIKARI"
+        },
+        {
+          "word": "5A",
+          "guess": "URWYLER"
+        },
+        {
+          "word": "6D",
+          "guess": "RBI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BALI"
+        },
+        {
+          "word": "3D",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "3A",
+          "guess": "DESAI"
+        },
+        {
+          "word": "4A",
+          "guess": "ADHIKARI"
+        },
+        {
+          "word": "6D",
+          "guess": "RBI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BALI"
+        },
+        {
+          "word": "3D",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "3A",
+          "guess": "DESAI"
+        },
+        {
+          "word": "4A",
+          "guess": "ADHIKARI"
+        },
+        {
+          "word": "6D",
+          "guess": "RBI"
+        },
+        {
+          "word": "7A",
+          "guess": "SHIVANGI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

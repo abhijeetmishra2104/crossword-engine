@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-11-s1",
+  "news_date": "2026-12-11",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "##K#####N",
+        "STARC###A",
+        "##A###SEN",
+        "##N#H#U#I",
+        "#RIVALRY#",
+        "#I##W#F##",
+        "#L##K#I##",
+        "####E#N##",
+        "######G##"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "KAANI",
+          "direction": "down",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "id": "2D",
+          "answer": "NANI",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "3A",
+          "answer": "STARC",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "4A",
+          "answer": "SEN",
+          "direction": "across",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "id": "4D",
+          "answer": "SURFING",
+          "direction": "down",
+          "row": 3,
+          "col": 7
+        },
+        {
+          "id": "5D",
+          "answer": "HAWKE",
+          "direction": "down",
+          "row": 4,
+          "col": 5
+        },
+        {
+          "id": "6A",
+          "answer": "RIVALRY",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "RIL",
+          "direction": "down",
+          "row": 5,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "KAANI": 2,
+        "NANI": 1,
+        "STARC": 1,
+        "SEN": 2,
+        "SURFING": 2,
+        "HAWKE": 1,
+        "RIVALRY": 4,
+        "RIL": 1
+      },
+      "score": 1.3125
+    },
+    "levels": {
+      "KAANI": 2,
+      "NANI": 2,
+      "STARC": 1,
+      "SEN": 1,
+      "SURFING": 2,
+      "HAWKE": 2,
+      "RIVALRY": 2,
+      "RIL": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "KAANI",
+        "article_id": "0963bb14ae68",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2D",
+        "answer": "NANI",
+        "article_id": "0b6d9009bba3",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3A",
+        "answer": "STARC",
+        "article_id": "4bcdb122ce0e",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4A",
+        "answer": "SEN",
+        "article_id": "c1e880e3756e",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "4D",
+        "answer": "SURFING",
+        "article_id": "75e8038f7561",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "5D",
+        "answer": "HAWKE",
+        "article_id": "101b85c0fa5d",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "6A",
+        "answer": "RIVALRY",
+        "article_id": "050a88b7b2be",
+        "topic": "sports",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.5714285714285714
+      },
+      {
+        "word_id": "6D",
+        "answer": "RIL",
+        "article_id": "ae74ba9b54ce",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.557785797916129,
+      "entertainment_fan": 5.312670992565524,
+      "current_affairs_fan": 5.0495887074527674
+    },
+    "band_prob": {
+      "sports_fan": 0.6444845629875455,
+      "entertainment_fan": 0.6525975527285858,
+      "current_affairs_fan": 0.6457030468048144
+    },
+    "objective": -1.1826536379262451,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

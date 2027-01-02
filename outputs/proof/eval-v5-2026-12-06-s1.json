@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-06-s1",
+  "news_date": "2026-12-06",
+  "grid": [
+    "#########",
+    "B########",
+    "A##S####P",
+    "C#MODI##A",
+    "H##R##E#W",
+    "C##I##E#A",
+    "H##AKHTAR",
+    "ARIN##H##",
+    "N##O#DAR#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BACHCHAN",
+      "clue": "Actor whose political career was marked by the Bofors scandal",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amitabh Bachchan urged Rajinikanth, Chiranjeevi, Pawan Kalyan against politics: ‘They didn’t listen’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/amitabh-bachchan-urged-rajinikanth-chiranjeevi-pawan-kalyan-against-joining-politics-they-didnt-listen-10993920/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "SORIANO",
+      "clue": "Executive found not being truthful about sponsorship funding knowledge",
+      "topic": "sports",
+      "source": {
+        "title": "Man City responds to EPL’s publication of independent commission’s full report",
+        "url": "https://indianexpress.com/article/sports/football/premier-league-independent-commissions-report-manchester-city-case-10994190/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "PAWAR",
+      "clue": "Politician whose personal criticism caused a rift in the MVA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ahead of Maharashtra assembly session, Sharad Pawar’s NCP (SP) kept out of MVA press meet",
+        "url": "https://indianexpress.com/article/india/sharad-pawar-ncp-sp-kept-out-mva-press-meet-rohit-pawar-amar-kale-nagpur-winter-session-delimitation-bill-10993771/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "MODI",
+      "clue": "Leader addressing a gathering after visiting a temple in Madurai",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Must people endure so much difficulty merely to light a lamp, asks PM Modi",
+        "url": "https://indianexpress.com/article/india/pm-narendra-modi-madurai-thirupparankundram-temple-deepathoon-congress-dmk-delimitation-10994138/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "EETHA",
+      "clue": "Laxman Utekar film starring Shraddha Kapoor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha box office collection day 2: Shraddha Kapoor’s film earns Rs 22 cr worldwide, overtakes Salman Khan’s Maatrubhumi",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eetha-box-office-collection-day-2-shraddha-kapoor-rs-22-cr-salman-khan-maatrubhumi-10993553/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "AKHTAR",
+      "clue": "Social media poster demanding an apology or resignation",
+      "topic": "entertainment",
+      "source": {
+        "title": "Javed Akhtar says Gautam Gambhir ‘insulting’ Sunil Gavaskar ‘unacceptable’: ‘Apologise or resign’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/javed-akhtar-says-gautam-gambhir-insulting-sunil-gavaskar-unacceptable-apologise-or-resign-10993770/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ARIN",
+      "clue": "Apple employee whose mother is a Bollywood star",
+      "topic": "entertainment",
+      "source": {
+        "title": "No Bollywood, Madhuri Dixit-Dr Nene’s son Arin is building AI at Apple, Ryan has a Y Combinator-backed startup",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/madhuri-dixit-dr-nene-son-arin-building-ai-apple-ryan-y-combinator-backed-startup-10993608/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "DAR",
+      "clue": "All-rounder who led Baroda to a record-equalling trophy",
+      "topic": "sports",
+      "source": {
+        "title": "Rasikh Dar’s all-round show fires Baroda to record-equalling third SMAT title",
+        "url": "https://indianexpress.com/article/sports/cricket/baroda-defeat-andhra-win-third-smat-title-2026-final-rasikh-dar-10994192/",
+        "published_date": "2026-12-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SORIANO"
+        },
+        {
+          "word": "6A",
+          "guess": "AKHTAR"
+        },
+        {
+          "word": "7A",
+          "guess": "ARIN"
+        },
+        {
+          "word": "8A",
+          "guess": "DAR"
+        },
+        {
+          "word": "3D",
+          "guess": "PAWAR"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BACHCHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "7A",
+          "guess": "ARIN"
+        },
+        {
+          "word": "8A",
+          "guess": "DAR"
+        },
+        {
+          "word": "3D",
+          "guess": "PAWAR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "ARIN"
+        },
+        {
+          "word": "8A",
+          "guess": "DAR"
+        },
+        {
+          "word": "3D",
+          "guess": "PAWAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

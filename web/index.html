@@ -3,204 +3,234 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
 <title>News crossword</title>
 <style>
 :root {
-  --base: #f8fafb;
-  --second: #d9e3ea;
-  --ink: #13212d;
-  --soft-ink: #435564;
-  --line: #8fa1af;
-  --accent: #00664f;
-  --accent-tint: #bfe5d8;
-  --letters: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --base: #111111;
+  --surface: #1b1b1b;
+  --raised: #2a2a2a;
+  --key: #383838;
+  --key-edge: #212121;
+  --text: #f0f0f0;
+  --soft: #a6a6b0;
+  --tile: #f0f0f0;
+  --tile-edge: #b9b9bf;
+  --ink: #111111;
+  --ink-soft: #55555f;
+  --accent: #f96922;
+  --accent-edge: #a53d0a;
+  --accent-pale: #ffd0b5;
+  --accent-pale-edge: #d99a76;
+  --on-topic: #ffffff;
+  --sports: #2b62e3;
+  --entertainment: #cc2380;
+  --current_affairs: #157a3c;
+  --other: #5f6672;
+  --font: Onest, ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-body {
-  margin: 0;
-  color: var(--ink);
-  background: var(--base);
-  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-}
-h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
-h1 { font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.015em; }
-h2 { font-size: 1.125rem; }
+html { background: var(--base); color-scheme: dark; }
+body { margin: 0; color: var(--text); font: 500 16px/1.45 var(--font); -webkit-font-smoothing: antialiased; }
+h1, h2, p, ul, ol { margin: 0; padding: 0; }
+h1 { font-size: 1.75rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
+h2 { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; }
 ul, ol { list-style: none; }
-button, select, input { font: inherit; color: inherit; }
-button, select {
-  min-height: 40px;
-  padding: 0 14px;
-  border: 1px solid var(--ink);
-  border-radius: 4px;
-  background: transparent;
-  cursor: pointer;
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+[data-topic="sports"] { --topic: var(--sports); }
+[data-topic="entertainment"] { --topic: var(--entertainment); }
+[data-topic="current_affairs"] { --topic: var(--current_affairs); }
+[data-topic="other"] { --topic: var(--other); }
+
+/* Buttons stand on a solid base and press down onto it. */
+.key {
+  min-height: 48px; padding: 0 22px; border-radius: 14px;
+  background: var(--key); box-shadow: 0 4px 0 var(--key-edge);
+  font-weight: 700; transition: transform 120ms ease-out, box-shadow 120ms ease-out, background-color 120ms ease-out;
 }
-button:hover:not(:disabled) { background: rgb(19 33 45 / 8%); }
-button:disabled { border-color: var(--line); color: var(--soft-ink); cursor: default; }
-button.main { background: var(--ink); color: var(--base); }
-button.main:hover:not(:disabled) { background: #2b3d4c; }
-button.main:disabled { background: transparent; color: var(--soft-ink); }
-:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.key:hover:not(:disabled) { background: #444444; }
+.key:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 0 0 var(--key-edge); }
+.key.main { background: var(--accent); color: var(--ink); box-shadow: 0 4px 0 var(--accent-edge); }
+.key.main:hover:not(:disabled) { background: #ff7a38; }
+.key.main:active:not(:disabled) { box-shadow: 0 0 0 var(--accent-edge); }
+.key:disabled, .key.main:disabled { background: var(--surface); color: var(--soft); box-shadow: none; transform: translateY(4px); cursor: default; }
+.plain { min-height: 48px; padding: 0 10px; border-radius: 10px; color: var(--soft); font-weight: 600; }
+.plain:hover:not(:disabled) { color: var(--text); text-decoration: underline; text-underline-offset: 4px; }
+.plain:disabled { opacity: 0.6; cursor: default; }
 
-/* The two tones share the width by the golden ratio. */
-.page { display: grid; grid-template-columns: 1.618fr 1fr; min-height: 100vh; }
-.play { padding: 32px; }
-.side { padding: 32px; background: var(--second); }
-.board { position: sticky; top: 32px; width: min(100%, 580px, calc(100vh - 290px)); min-width: min(100%, 360px); margin: 0 auto; }
+.page { width: min(100%, 1180px); margin: 0 auto; padding: 28px 32px 72px; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-bottom: 28px; }
+#date { margin-top: 4px; color: var(--soft); }
+#picker { display: flex; gap: 4px; max-width: 100%; margin-left: auto; padding: 4px; overflow-x: auto; border-radius: 14px; background: var(--surface); }
+#picker button { flex: none; min-height: 44px; padding: 0 18px; border-radius: 10px; color: var(--soft); font-weight: 700; transition: background-color 120ms ease-out, color 120ms ease-out; }
+#picker button:hover { color: var(--text); }
+#picker button[aria-pressed="true"] { background: var(--text); color: var(--ink); }
+#picker button:focus-visible { outline-offset: -3px; outline-color: var(--accent); }
 
-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px; margin-bottom: 20px; }
-.picker { display: flex; flex-wrap: wrap; gap: 8px; }
-.picker select { max-width: 100%; }
-.file { display: inline-flex; align-items: center; min-height: 40px; padding: 0 4px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; border-radius: 4px; }
-.file:focus-within { outline: 3px solid var(--ink); outline-offset: 2px; }
-.file input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.table { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 28px 56px; align-items: start; }
+.board { display: grid; gap: 18px; }
 
-#grid {
-  display: grid;
-  grid-template-columns: repeat(9, minmax(0, 1fr));
-  gap: 1px;
-  padding: 1px;
-  background: var(--ink);
-  container-type: inline-size;
-}
-.cell { position: relative; aspect-ratio: 1; background: #fff; transition: background-color 150ms ease-out; }
-.cell.empty { background: var(--ink); }
-.cell .number { position: absolute; top: 2px; left: 3px; font-size: max(9px, 2.1cqw); line-height: 1; pointer-events: none; }
+.clue-bar { display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; align-items: center; gap: 8px; min-height: 92px; }
+.clue-bar .turn { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; color: var(--soft); }
+.clue-bar .turn:hover:not(:disabled) { background: var(--surface); color: var(--text); }
+.clue-bar .turn:disabled { visibility: hidden; }
+.turn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+#current { text-align: center; font-size: 1.3125rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; text-wrap: balance; overflow-wrap: anywhere; }
+#current b { display: block; color: var(--accent); font-size: 1rem; letter-spacing: 0; }
+
+#grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: clamp(3px, 0.45vw, 6px); container-type: inline-size; }
+.cell { --face: var(--tile); --edge: var(--tile-edge); --letter: var(--ink); position: relative; aspect-ratio: 1; border-radius: 1.5cqw; }
+.cell.empty { background: #171717; }
+.cell:not(.empty) { background: var(--face); color: var(--letter); box-shadow: inset 0 -0.7cqw 0 var(--edge); transition: background-color 140ms ease-out, box-shadow 140ms ease-out, color 140ms ease-out; }
+.cell.selected { --face: var(--accent-pale); --edge: var(--accent-pale-edge); }
+.cell.right { --face: var(--topic); --edge: color-mix(in srgb, var(--topic) 70%, black); --letter: var(--on-topic); }
+.cell.right.selected { box-shadow: inset 0 -0.7cqw 0 var(--edge), 0 0 0 3px var(--accent-pale); z-index: 1; }
+.cell.active { --face: var(--accent); --edge: var(--accent-edge); --letter: var(--ink); }
+.cell.wrong input { text-decoration: line-through 3px; }
+.cell .number { position: absolute; top: 0.7cqw; left: 1.1cqw; font-size: max(9px, 2cqw); font-weight: 700; line-height: 1.1; color: var(--ink-soft); pointer-events: none; }
+.cell.selected .number, .cell.active .number { color: var(--ink); }
+.cell.right .number { color: var(--on-topic); }
+.cell.active .number { color: var(--ink); }
 .cell input {
-  width: 100%; height: 100%; padding: 1.6cqw 0 0;
-  border: 0; border-radius: 0; background: transparent;
-  font: 600 max(16px, 5.8cqw)/1 var(--letters);
-  text-align: center; text-transform: uppercase;
-  caret-color: transparent; cursor: pointer;
-  transition: color 150ms ease-out;
+  display: block; width: 100%; height: 100%; padding: 1.3cqw 0 0.4cqw; border: 0; border-radius: inherit; background: transparent;
+  color: inherit; font: 800 max(16px, 5.7cqw)/1 var(--font); text-align: center; text-transform: uppercase; caret-color: transparent; cursor: pointer;
 }
 .cell input::selection { background: transparent; }
-.cell input:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
-.cell.selected { background: var(--accent-tint); }
-.cell.right { color: var(--accent); }
-.cell.wrong input { text-decoration: line-through 2px; }
-.cell.active { background: var(--accent); color: #fff; }
+.cell input:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+.cell.typed input { animation: press 120ms ease-out; }
+.shake { animation: shake 220ms ease-out; }
+@keyframes press { from { transform: scale(0.82); } }
+@keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
 
-#current { overflow-wrap: anywhere; min-height: 3.6em; margin-top: 16px; font-size: 1.0625rem; }
-#current b { margin-right: 6px; }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
-#message { min-height: 1.45em; margin-top: 8px; }
-details summary { padding: 8px 4px; color: var(--soft-ink); cursor: pointer; border-radius: 4px; }
-details[open] { display: flex; align-items: center; gap: 8px; }
-.help { margin-top: 24px; color: var(--soft-ink); font-size: 0.875rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+#message { min-height: 1.45em; font-weight: 600; }
+#message:empty { min-height: 0; }
 
-.clues h2 { margin-bottom: 4px; }
-.clues ul { margin: 0 -10px 24px; }
-.clue { padding-bottom: 6px; border-radius: 4px; transition: background-color 150ms ease-out; }
-.clue.selected { background: var(--accent-tint); }
-.clue button {
-  display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); overflow-wrap: anywhere; width: 100%; padding: 6px 10px 0;
-  min-height: 32px; border: 0; text-align: left;
-}
-.clue button:hover:not(:disabled) { background: transparent; text-decoration: underline; text-underline-offset: 3px; }
-.clue .number { font-weight: 700; }
-.clue .about { padding-left: calc(10px + 1.6rem); padding-right: 10px; font-size: 0.875rem; color: var(--soft-ink); }
-.clue .state { font-weight: 600; color: var(--accent); }
-.clue a { display: block; color: var(--ink); overflow-wrap: anywhere; }
+.clues { display: grid; gap: 24px; }
+.clues h2 { margin-bottom: 8px; }
+.clues ul { margin: 0 -14px; }
+.clue { border-radius: 12px; transition: background-color 140ms ease-out; }
+.clue:hover { background: #171717; }
+.clue.selected { background: var(--raised); }
+.clue button { display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); width: 100%; min-height: 44px; padding: 10px 14px; border-radius: 12px; text-align: left; overflow-wrap: anywhere; }
+.clue button:focus-visible { outline-offset: -3px; }
+.clue .number { font-weight: 800; }
+.clue .about { grid-column: 2; display: flex; align-items: center; gap: 7px; color: var(--soft); font-size: 0.875rem; }
+.swatch { flex: none; width: 10px; height: 10px; border-radius: 3px; background: var(--topic); }
+.clue.done .text { color: var(--soft); }
+.clue .answer { display: none; }
+.clue.done .answer { display: inline; color: var(--text); font-weight: 700; }
+.clue a { display: block; margin: -4px 14px 0 calc(14px + 1.75rem); padding-bottom: 12px; color: var(--text); font-size: 0.875rem; text-underline-offset: 3px; overflow-wrap: anywhere; }
 
-.played { margin-top: 32px; }
-.played > p { color: var(--soft-ink); font-size: 0.875rem; }
-#personas { margin-top: 8px; border-top: 1px solid var(--line); }
-#personas button {
-  display: grid; grid-template-columns: 1fr auto; gap: 0 12px; width: 100%; padding: 10px;
-  border: 0; border-bottom: 1px solid var(--line); border-radius: 0; text-align: left;
-}
-#personas button[aria-pressed="true"] { background: var(--accent-tint); }
-#personas .name { font-weight: 600; }
-#personas .result { grid-column: 1 / -1; font-size: 0.875rem; color: var(--soft-ink); }
-#replay { margin-top: 16px; }
-#replay .actions { margin-bottom: 12px; }
-#streak { display: flex; align-items: center; gap: 4px; margin-bottom: 12px; }
+.scores { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--raised); }
+.scores > p { max-width: 62ch; margin: 6px 0 20px; color: var(--soft); }
+.score { display: grid; grid-template-columns: 11rem minmax(0, 1fr) 4.5rem 13rem 7.5rem; align-items: center; gap: 4px 20px; min-height: 68px; }
+.score .name { font-weight: 700; }
+.score .squares { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 5px; max-width: 420px; }
+.square { display: grid; place-items: center; height: 32px; border-radius: 7px; background: var(--surface); color: var(--soft); font-size: 0.8125rem; font-weight: 700; transition: background-color 180ms ease-out; }
+.square.hit { background: var(--topic); color: var(--on-topic); }
+.score .total { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.score .total small { color: var(--soft); font-size: 0.9375rem; font-weight: 600; letter-spacing: 0; }
+.score .note { color: var(--soft); font-size: 0.875rem; }
+.score .key { min-height: 44px; padding: 0 16px; margin-bottom: 4px; }
+.score .key[aria-pressed="true"] { background: var(--text); color: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 16px; color: var(--soft); font-size: 0.875rem; }
+.legend li { display: flex; align-items: center; gap: 7px; }
+
+#replay { display: grid; gap: 14px; }
+#replay-status { font-weight: 700; }
+#streak { display: flex; align-items: center; gap: 6px; color: var(--soft); font-size: 0.9375rem; }
 #streak span { margin-right: 6px; }
-#streak i { width: 14px; height: 14px; border: 1px solid var(--ink); transition: background-color 150ms ease-out; }
-#streak i.missed { background: var(--ink); }
-#tries li { display: grid; grid-template-columns: 5.5rem 1fr auto; gap: 8px; padding: 2px 0; }
-#tries .guess { font-family: var(--letters); overflow-wrap: anywhere; }
-#tries .hit { color: var(--accent); font-weight: 600; }
-#stopped { margin-top: 8px; font-weight: 600; }
+#streak i { width: 18px; height: 18px; border-radius: 5px; background: var(--raised); }
+#streak i.missed { background: var(--text); }
+#tries { columns: 2; column-gap: 28px; font-size: 0.9375rem; }
+#tries li { display: grid; grid-template-columns: 5rem minmax(0, 1fr) auto; gap: 8px; padding: 4px 0; break-inside: avoid; color: var(--soft); }
+#tries .guess { color: var(--text); font-weight: 700; overflow-wrap: anywhere; }
+#tries .miss { text-decoration: line-through; }
 
-/* Small screens: one column. While a replay runs its controls take the clues' place under the grid. */
-@media (max-width: 860px) {
-  .page { display: block; }
-  .play { padding: 16px 16px 20px; }
-  .side { padding: 20px 16px 32px; }
-  .board { position: static; width: 100%; max-width: 580px; }
-  .clues, .played { max-width: 580px; margin-inline: auto; }
-  header { gap: 8px 16px; margin-bottom: 12px; }
-  h1 { font-size: 1.375rem; }
-  #current { margin-top: 10px; }
-  button { min-height: 44px; }
-  body.replaying .clues, body.replaying #message, body.replaying #personas, body.replaying .played > p { display: none; }
-  body.replaying .played { margin-top: 0; }
-  body.replaying .play { padding-bottom: 4px; }
-}
+footer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; margin-top: 40px; color: var(--soft); font-size: 0.875rem; }
+.file { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; border-radius: 6px; }
+.file:focus-within { outline: 3px solid var(--text); outline-offset: 2px; }
+.file input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.dropping .page { outline: 4px solid var(--accent); outline-offset: -8px; }
 
-body.dropping .play { outline: 3px dashed var(--accent); outline-offset: -12px; }
-@media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+@media (max-width: 1020px) {
+  .table { gap: 28px 36px; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+  .score { grid-template-columns: 1fr auto 7.5rem; padding: 14px 0; }
+  .score .name { order: 1; } .score .total { order: 2; } .score .watch { order: 3; }
+  .score .squares { order: 4; grid-column: 1 / -1; max-width: none; } .score .note { order: 5; grid-column: 1 / -1; }
 }
+@media (max-width: 760px) {
+  .page { padding: 18px 16px 56px; }
+  header { margin-bottom: 12px; }
+  #picker { width: 100%; margin: 0; }
+  #picker button { flex: 1 0 auto; }
+  .table { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .board { gap: 14px; }
+  .clue-bar { position: sticky; top: 0; z-index: 2; margin: 0 -16px; padding: 8px; min-height: 88px; background: var(--base); grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 2px; }
+  .clue-bar .turn { width: 44px; }
+  #current { font-size: 1.125rem; }
+  #tries { columns: 1; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
 </style>
 </head>
 <body>
 <div class="page">
-  <main class="play">
-    <div class="board">
-      <header>
-        <div>
-          <h1>News crossword</h1>
-          <p id="date"></p>
-        </div>
-        <div class="picker">
-          <select id="picker" aria-label="Choose a puzzle"></select>
-          <label class="file">Open a file<input id="file" type="file" accept=".json,application/json"></label>
-        </div>
-      </header>
-      <div id="game">
-        <div id="grid" role="group" aria-label="Crossword grid, 9 by 9"></div>
-        <p id="current"></p>
-        <div class="actions" id="word-actions">
-          <button class="main" id="check" type="button">Check word</button>
-          <details id="stuck">
-            <summary>Stuck?</summary>
-            <button id="reveal" type="button">Reveal word</button>
-          </details>
-        </div>
-      </div>
-      <p id="message" role="status"></p>
+  <header>
+    <div>
+      <h1>News crossword</h1>
+      <p id="date"></p>
     </div>
-  </main>
-  <aside class="side" aria-label="Clues and replays">
-    <section class="clues" id="clues">
-      <h2>Across</h2>
-      <ul id="across"></ul>
-      <h2>Down</h2>
-      <ul id="down"></ul>
-      <p class="help">Type to fill, arrow keys to move. Tab goes to the next word, Space switches
-        direction, Enter checks the word.</p>
-    </section>
-    <section class="played" id="played">
-      <h2>How they played</h2>
-      <p>Three simulated readers tried this puzzle. Watching one shows the answers.</p>
-      <ul id="personas"></ul>
-      <div id="replay" hidden>
-        <div class="actions">
-          <button id="back" type="button">Back</button>
-          <button class="main" id="next" type="button">Next try</button>
-          <button id="leave" type="button">Return to my puzzle</button>
+    <div id="picker" role="group" aria-label="Choose a puzzle"></div>
+  </header>
+  <p id="problem" role="alert"></p>
+  <main id="game">
+    <div class="table">
+      <section class="board" aria-label="Board">
+        <div class="clue-bar">
+          <button class="turn" id="previous" type="button" aria-label="Previous clue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <p id="current"></p>
+          <button class="turn" id="following" type="button" aria-label="Next clue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         </div>
-        <p id="replay-status" role="status"></p>
-        <p id="streak"></p>
-        <ol id="tries"></ol>
-        <p id="stopped"></p>
-      </div>
+        <div id="grid" role="group" aria-label="Crossword grid, 9 by 9"></div>
+        <div class="actions" id="word-actions">
+          <button class="key main" id="check" type="button">Check word</button>
+          <button class="plain" id="reveal" type="button">Reveal word</button>
+        </div>
+        <div id="replay" hidden>
+          <p id="replay-status" role="status"></p>
+          <div class="actions">
+            <button class="key main" id="play" type="button">Play</button>
+            <button class="key" id="back" type="button">Back</button>
+            <button class="key" id="next" type="button">Next</button>
+            <button class="plain" id="leave" type="button">Return to my puzzle</button>
+          </div>
+          <p id="streak"></p>
+          <ol id="tries"></ol>
+        </div>
+        <p id="message" role="status"></p>
+      </section>
+      <section class="clues" id="clues" aria-label="Clues">
+        <div><h2>Across</h2><ul id="across"></ul></div>
+        <div><h2>Down</h2><ul id="down"></ul></div>
+      </section>
+    </div>
+    <section class="scores" id="scores">
+      <h2>You and the three fans</h2>
+      <p>Three simulated readers tried this same puzzle. Each had read every article on one topic and
+        only the headlines on the rest. Watching one shows the answers.</p>
+      <ul id="score-rows"></ul>
+      <ul class="legend" id="legend"></ul>
     </section>
-  </aside>
+  </main>
+  <footer>
+    <p>Type to fill, arrow keys to move. Tab goes to the next word, Space switches direction, Enter checks.</p>
+    <label class="file">Open a puzzle file<input id="file" type="file" accept=".json,application/json"></label>
+  </footer>
 </div>
 
 <script src="puzzles.js"></script>
@@ -305,18 +335,35 @@ function problemWith(puzzle) {
   if (puzzle.plays && !(Array.isArray(puzzle.plays) && puzzle.plays.every(playable))) return "its plays cannot be read";
   return "";
 }
+
+// How many of the other readers solved fewer words than you.
+function beaten(solved, others) {
+  return others.filter((count) => count < solved).length;
+}
+
+function finishLine(solved, total, others) {
+  const score = `Puzzle finished. You solved ${solved} of ${total} words`;
+  if (!others.length) return `${score}.`;
+  const below = beaten(solved, others);
+  if (below === others.length) return `${score}, more than any of the ${below} fans.`;
+  return below ? `${score}, more than ${below} of the ${others.length} fans.` : `${score}. No fan did worse.`;
+}
+
+const solvedCount = (status) => Object.values(status).filter((one) => one === "solved").length;
 </script>
 
 <script>
 const TOPICS = { sports: "Sports", entertainment: "Entertainment", current_affairs: "Current affairs", other: "Other" };
 const PERSONAS = { sports_fan: "Sports fan", entertainment_fan: "Entertainment fan", current_affairs_fan: "Current affairs fan" };
+const REPLAY_MS = 1100;
 const $ = (id) => document.getElementById(id);
 
 const games = [];     // one per puzzle, so progress lasts while the page is open
 let game = null;      // { puzzle, words, letters, status, wrong, wordId, cell }
 let replay = null;    // { play, step } while a persona is being watched
+let timer = null;     // runs while a replay plays by itself
 let inputs = {};      // cell key -> its input
-let clueItems = {};   // word id -> { item, state, link }
+let clueItems = {};   // word id -> { item, button, link }
 
 function make(tag, className, text) {
   const node = document.createElement(tag);
@@ -325,11 +372,12 @@ function make(tag, className, text) {
   return node;
 }
 
-function readableDate(iso) {
+function readableDate(iso, style) {
   const day = new Date(`${iso}T00:00:00`);
-  if (Number.isNaN(day.getTime())) return String(iso);
-  return day.toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  return Number.isNaN(day.getTime()) ? String(iso) : day.toLocaleDateString("en-IN", style);
 }
+const LONG_DATE = { weekday: "long", day: "numeric", month: "long", year: "numeric" };
+const SHORT_DATE = { day: "numeric", month: "short" };
 
 function newGame(puzzle) {
   const inOrder = (direction) => puzzle.words
@@ -342,7 +390,9 @@ function newGame(puzzle) {
 const wordById = (id) => game.words.find((word) => word.id === id);
 const currentWord = () => wordById(game.wordId);
 const wordsAt = (cell) => game.words.filter((word) => wordCells(word).includes(cell));
+const isFinished = () => Object.keys(game.status).length === game.words.length;
 const isLocked = (cell) => wordsAt(cell).some((word) => game.status[word.id]);
+const topicOf = (word) => (word.topic in TOPICS ? word.topic : "other");
 const nameOf = (word) => `${parseInt(word.id, 10)} ${word.direction}`;
 
 function say(text) {
@@ -390,20 +440,20 @@ function renderClues() {
   $("down").replaceChildren();
   for (const word of game.words) {
     const item = make("li", "clue");
+    item.dataset.topic = topicOf(word);
     const button = make("button");
     button.type = "button";
-    button.append(make("span", "number", parseInt(word.id, 10)), make("span", "", word.clue));
+    const about = make("span", "about");
+    about.append(make("span", "swatch"), make("span", "", `${TOPICS[topicOf(word)]}, ${word.answer.length} letters`), make("span", "answer", word.answer));
+    button.append(make("span", "number", parseInt(word.id, 10)), make("span", "text", word.clue), about);
     button.addEventListener("click", () => clickClue(word));
-    const about = make("p", "about", `${TOPICS[word.topic] || "Other"}, ${word.answer.length} letters`);
-    const state = make("span", "state");
     const link = make("a", "", word.source.title);
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     if (/^https?:/i.test(word.source.url)) link.href = word.source.url;
-    about.append(state, link);
-    item.append(button, about);
+    item.append(button, link);
     $(word.direction).append(item);
-    clueItems[word.id] = { item, button, state, link };
+    clueItems[word.id] = { item, button, link };
   }
 }
 
@@ -433,7 +483,8 @@ function update() {
   const { word } = view;
   const selected = word ? wordCells(word) : [];
   const wrong = view.wrong ? wordCells(wordById(view.wrong)) : [];
-  const done = view.done.flatMap((id) => wordCells(wordById(id)));
+  const topicAt = {};
+  for (const id of view.done) for (const cell of wordCells(wordById(id))) topicAt[cell] = topicOf(wordById(id));
   for (const [cell, input] of Object.entries(inputs)) {
     const box = input.parentElement;
     input.value = view.letters[cell] || "";
@@ -442,58 +493,101 @@ function update() {
     input.setAttribute("aria-invalid", String(wrong.includes(cell)));
     box.classList.toggle("selected", selected.includes(cell));
     box.classList.toggle("active", cell === view.cell);
-    box.classList.toggle("right", done.includes(cell));
+    box.classList.toggle("right", cell in topicAt);
+    box.dataset.topic = topicAt[cell] || "";
     box.classList.toggle("wrong", wrong.includes(cell));
   }
-  for (const [id, { item, button, state, link }] of Object.entries(clueItems)) {
+  for (const [id, { item, button, link }] of Object.entries(clueItems)) {
     const status = game.status[id];
     item.classList.toggle("selected", word?.id === id);
     button.setAttribute("aria-current", String(word?.id === id));
-    state.textContent = status ? `, ${status}` : "";
+    item.classList.toggle("done", Boolean(status));
     link.hidden = !status;
   }
   if (word) $("current").replaceChildren(make("b", "", nameOf(word)), word.clue);
   else $("current").replaceChildren("Before the first try.");
-  $("check").disabled = $("reveal").disabled = Boolean(game.status[game.wordId]);
+  const finished = isFinished();
+  $("check").textContent = finished ? "Start again" : "Check word";
+  $("check").disabled = !finished && Boolean(game.status[game.wordId]);
+  $("reveal").disabled = Boolean(game.status[game.wordId]);
+  $("reveal").hidden = finished;
   $("word-actions").hidden = Boolean(replay);
+  const place = game.words.indexOf(currentWord());
+  $("previous").disabled = Boolean(replay) || place === 0;
+  $("following").disabled = Boolean(replay) || place === game.words.length - 1;
+  updateYou();
   updateReplay();
 }
 
 // ---- replays -----------------------------------------------------------
 
-function renderPersonas() {
+// Words of one topic side by side, so that each fan's own topic stands out.
+function byTopic(words) {
+  const order = Object.keys(TOPICS);
+  return [...words].sort((a, b) => order.indexOf(topicOf(a)) - order.indexOf(topicOf(b)));
+}
+
+// One row of the score table: a square for every word, in the colour of its topic once solved.
+function scoreRow(name, solved, note) {
+  const row = make("li", "score");
+  const squares = make("span", "squares");
+  squares.setAttribute("aria-hidden", "true");
+  for (const word of byTopic(game.words)) {
+    const square = make("span", solved.includes(word.id) ? "square hit" : "square", word.id);
+    square.dataset.topic = topicOf(word);
+    squares.append(square);
+  }
+  const total = make("span", "total", solved.length);
+  total.append(make("small", "", ` of ${game.words.length}`));
+  row.append(make("span", "name", name), squares, total, make("span", "note", note));
+  return row;
+}
+
+function yourRow() {
+  const solved = Object.keys(game.status).filter((id) => game.status[id] === "solved");
+  const shown = Object.keys(game.status).length - solved.length;
+  return scoreRow("You", solved, shown ? `${shown} revealed` : "");
+}
+
+function updateYou() {
+  $("score-rows").firstElementChild?.replaceWith(yourRow());
+}
+
+function renderScores() {
   const plays = game.puzzle.plays || [];
-  $("played").hidden = plays.length === 0;
-  $("personas").replaceChildren(...plays.map((play) => {
+  $("scores").hidden = plays.length === 0;
+  $("score-rows").replaceChildren(yourRow(), ...plays.map((play) => {
     const end = replayStep(game.puzzle, play, play.attempts.length);
-    const button = make("button");
+    const row = scoreRow(PERSONAS[play.persona], end.solved, end.gaveUp ? `Gave up after ${end.limit} misses in a row` : "Kept going to the end");
+    const button = make("button", "key watch", "Watch");
     button.type = "button";
     button.dataset.persona = play.persona;
-    const result = end.gaveUp ? `Gave up after ${end.limit} misses in a row` : "Did not give up";
-    button.append(
-      make("span", "name", PERSONAS[play.persona]),
-      make("span", "", `${end.solved.length} of ${game.words.length} solved`),
-      make("span", "result", result),
-    );
+    button.setAttribute("aria-label", `Watch the ${PERSONAS[play.persona].toLowerCase()} play`);
     button.addEventListener("click", () => startReplay(play));
+    row.append(button);
+    return row;
+  }));
+  const topics = Object.keys(TOPICS).filter((topic) => game.words.some((word) => topicOf(word) === topic));
+  $("legend").replaceChildren(...topics.map((topic) => {
     const item = make("li");
-    item.append(button);
+    item.dataset.topic = topic;
+    item.append(make("span", "swatch"), TOPICS[topic]);
     return item;
   }));
 }
 
 function updateReplay() {
-  document.body.classList.toggle("replaying", Boolean(replay));
   $("replay").hidden = !replay;
-  for (const button of $("personas").querySelectorAll("button")) {
+  for (const button of $("score-rows").querySelectorAll("button")) {
     button.setAttribute("aria-pressed", String(replay?.play.persona === button.dataset.persona));
   }
   if (!replay) return;
   const { play, step: at } = replay;
   const now = replayStep(game.puzzle, play, at);
   const ended = at === play.attempts.length;
-  const result = !now.last ? "" : now.last.guess === "" ? ": no guess, a miss" : now.last.right ? ": right" : ": wrong";
-  $("replay-status").textContent = `${PERSONAS[play.persona]}, try ${at} of ${play.attempts.length}${result}. ${now.solved.length} solved.`;
+  const result = !now.last ? "" : now.last.guess === "" ? ", no guess" : now.last.right ? ", right" : ", wrong";
+  const stopped = !ended ? "" : now.gaveUp ? ` Gave up after ${now.limit} misses in a row.` : " Finished.";
+  $("replay-status").textContent = `${PERSONAS[play.persona]}, try ${at} of ${play.attempts.length}${result}. ${now.solved.length} solved.${stopped}`;
   const boxes = Array.from({ length: now.limit }, (_, i) => make("i", i < now.streak ? "missed" : ""));
   $("streak").replaceChildren(make("span", "", `Misses in a row: ${now.streak} of ${now.limit}`), ...boxes);
   $("tries").replaceChildren(...play.attempts.slice(0, at).map(({ word: id, guess }) => {
@@ -501,42 +595,60 @@ function updateReplay() {
     const item = make("li");
     item.append(
       make("span", "", nameOf(wordById(id))),
-      make("span", "guess", guess || "(blank)"),
-      make("span", right ? "hit" : "", right ? "Right" : "Miss"),
+      make("span", guess && !right ? "guess miss" : "guess", guess || "No guess"),
+      make("span", "", right ? "Right" : "Miss"),
     );
     return item;
   }));
-  $("stopped").textContent = !ended ? "" : now.gaveUp
-    ? `Gave up here, after ${now.limit} misses in a row.`
-    : now.solved.length === game.words.length ? "Solved every word." : "Stopped here without giving up.";
   $("back").disabled = at === 0;
   $("next").disabled = ended;
+  $("play").textContent = timer ? "Pause" : ended ? "Play again" : "Play";
 }
 
-// On a small screen the grid goes to the top, with the replay controls right under it.
 function showGrid() {
-  if (matchMedia("(max-width: 860px)").matches) $("grid").scrollIntoView({ block: "start" });
-  else if (replay) $("replay").scrollIntoView({ block: "nearest" });
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelector(".clue-bar").parentElement.scrollIntoView({ block: "start", behavior: still ? "auto" : "smooth" });
+}
+
+function stopTimer() {
+  clearInterval(timer);
+  timer = null;
+}
+
+function togglePlay() {
+  if (timer) stopTimer();
+  else {
+    if (replay.step === replay.play.attempts.length) replay.step = 0;
+    timer = setInterval(() => {
+      stepReplay(1, true);
+      if (replay.step === replay.play.attempts.length) { stopTimer(); update(); }
+    }, REPLAY_MS);
+  }
+  update();
 }
 
 function startReplay(play) {
+  stopTimer();
   replay = { play, step: 0 };
   say("");
   update();
-  $("next").focus({ preventScroll: true });
+  $("play").focus({ preventScroll: true });
   showGrid();
 }
 
-function stepReplay(by) {
+function stepReplay(by, playing = false) {
+  if (!playing) stopTimer();
   replay.step = Math.max(0, Math.min(replay.play.attempts.length, replay.step + by));
   update();
   // Keep the keyboard on a button that still works at either end.
+  if (playing) return;
   if ($("next").disabled && by > 0) $("back").focus({ preventScroll: true });
   if ($("back").disabled && by < 0) $("next").focus({ preventScroll: true });
 }
 
 function leaveReplay() {
   if (!replay) return;
+  stopTimer();
   replay = null;
   update();
 }
@@ -544,6 +656,7 @@ function leaveReplay() {
 // ---- playing ----------------------------------------------------------
 
 function selectWord(word, cell) {
+  stopTimer();
   replay = null; // touching the grid or a clue brings back your own puzzle
   if (game.wordId !== word.id) say("");
   game.wordId = word.id;
@@ -576,11 +689,19 @@ function step(by) {
   game.cell = cells[Math.max(0, Math.min(cells.length - 1, place))];
 }
 
+// Play a short movement once. Taking the class off first lets it run again.
+function nudge(node, name) {
+  node.classList.remove(name);
+  void node.offsetWidth;
+  node.classList.add(name);
+}
+
 function typeLetter(letter) {
   if (!isLocked(game.cell)) {
     game.letters[game.cell] = letter.toUpperCase();
     game.wrong = null;
     say("");
+    nudge(inputs[game.cell].parentElement, "typed");
   }
   step(1);
   update();
@@ -625,10 +746,16 @@ function finishWord(status) {
   game.status[word.id] = status;
   game.wrong = null;
   update();
-  const done = Object.values(game.status);
-  const solved = done.filter((one) => one === "solved").length;
-  if (done.length === game.words.length) say(`Puzzle finished. You solved ${solved} of ${game.words.length} words.`);
-  else say(status === "solved" ? `${word.answer} is right.` : `The answer is ${word.answer}.`);
+  if (isFinished()) {
+    const others = (game.puzzle.plays || []).map((play) => replayStep(game.puzzle, play, play.attempts.length).solved.length);
+    say(finishLine(solvedCount(game.status), game.words.length, others));
+  } else say(status === "solved" ? `${word.answer} is right.` : `The answer is ${word.answer}.`);
+}
+
+function startAgain() {
+  Object.assign(game, { letters: {}, status: {}, wrong: null });
+  say("");
+  selectWord(game.words[0]);
 }
 
 function checkCurrent() {
@@ -638,6 +765,7 @@ function checkCurrent() {
   if (checkWord(word, game.letters)) return finishWord("solved");
   game.wrong = word.id;
   update();
+  nudge($("grid"), "shake");
   say(`That is not the answer to ${nameOf(word)}.`);
 }
 
@@ -668,24 +796,32 @@ function onGridInput(event) {
 
 function openGame(index) {
   game = games[index];
+  stopTimer();
   replay = null;
-  $("game").hidden = $("clues").hidden = false;
-  $("picker").hidden = false;
-  $("picker").value = String(index);
-  $("date").textContent = readableDate(game.puzzle.news_date);
-  $("stuck").open = false;
+  $("game").hidden = $("picker").hidden = false;
+  $("problem").textContent = "";
+  [...$("picker").children].forEach((tab, i) => tab.setAttribute("aria-pressed", String(i === index)));
+  $("date").textContent = `From the news of ${readableDate(game.puzzle.news_date, LONG_DATE)}`;
   say("");
   renderGrid();
   renderClues();
-  renderPersonas();
+  renderScores();
   update();
 }
 
 function addPuzzle(puzzle) {
   games.push(newGame(puzzle));
-  const option = make("option", "", `${puzzle.news_date}, ${puzzle.puzzle_id}`);
-  option.value = String(games.length - 1);
-  $("picker").append(option);
+  const index = games.length - 1;
+  const tab = make("button", "", readableDate(puzzle.news_date, SHORT_DATE));
+  tab.type = "button";
+  tab.title = puzzle.puzzle_id;
+  tab.addEventListener("click", () => openGame(index));
+  $("picker").append(tab);
+}
+
+function complain(text) {
+  $("problem").textContent = text;
+  scrollTo({ top: 0 });
 }
 
 async function openFile(file) {
@@ -694,10 +830,10 @@ async function openFile(file) {
   try {
     puzzle = JSON.parse(await file.text());
   } catch {
-    return say(`Cannot open ${file.name}: it is not a JSON file.`);
+    return complain(`Cannot open ${file.name}: it is not a JSON file.`);
   }
   const problem = problemWith(puzzle);
-  if (problem) return say(`Cannot open ${file.name}: ${problem}.`);
+  if (problem) return complain(`Cannot open ${file.name}: ${problem}.`);
   const text = JSON.stringify(puzzle);
   const known = games.findIndex((one) => JSON.stringify(one.puzzle) === text);
   if (known < 0) addPuzzle(puzzle);
@@ -710,12 +846,15 @@ function start() {
   // The cell is read before the click moves the focus, so a second click can switch direction.
   $("grid").addEventListener("mousedown", (event) => { if (event.target.dataset.cell) event.preventDefault(); });
   $("grid").addEventListener("click", (event) => { if (event.target.dataset.cell) clickCell(event.target.dataset.cell); });
-  $("check").addEventListener("click", fromButton(checkCurrent));
+  $("check").addEventListener("click", fromButton(() => (isFinished() ? startAgain() : checkCurrent())));
   $("reveal").addEventListener("click", fromButton(() => finishWord("revealed")));
   $("back").addEventListener("click", () => stepReplay(-1));
   $("next").addEventListener("click", () => stepReplay(1));
   $("leave").addEventListener("click", () => { leaveReplay(); inputs[game.cell].focus({ preventScroll: true }); showGrid(); });
-  $("picker").addEventListener("change", (event) => openGame(Number(event.target.value)));
+  $("play").addEventListener("click", togglePlay);
+  for (const [id, by] of [["previous", -1], ["following", 1]]) {
+    $(id).addEventListener("click", () => selectWord(game.words[game.words.indexOf(currentWord()) + by]));
+  }
   $("file").addEventListener("change", (event) => { openFile(event.target.files[0]); event.target.value = ""; });
   addEventListener("dragover", (event) => { event.preventDefault(); document.body.classList.add("dropping"); });
   addEventListener("dragleave", (event) => { if (!event.relatedTarget) document.body.classList.remove("dropping"); });
@@ -726,8 +865,8 @@ function start() {
   });
   (window.PUZZLES || []).forEach(addPuzzle);
   if (games.length) return openGame(0);
-  $("game").hidden = $("clues").hidden = $("played").hidden = $("picker").hidden = true;
-  say("No puzzles are packed yet. Run “uv run xword web” and reload, or open a puzzle file.");
+  $("game").hidden = $("picker").hidden = true;
+  complain("No puzzles are packed yet. Run “uv run xword web” and reload, or open a puzzle file.");
 }
 
 start();

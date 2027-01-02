@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-16-s1",
+  "news_date": "2026-12-16",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#####B###",
+        "###JHA###",
+        "###O#K###",
+        "###O#E##A",
+        "##ANIRUDH",
+        "##X#####A",
+        "#SEBI###M",
+        "#####CAVE",
+        "########D"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "BAKER",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "2A",
+          "answer": "JHA",
+          "direction": "across",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "JOON",
+          "direction": "down",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "AHAMED",
+          "direction": "down",
+          "row": 4,
+          "col": 9
+        },
+        {
+          "id": "4A",
+          "answer": "ANIRUDH",
+          "direction": "across",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "4D",
+          "answer": "AXE",
+          "direction": "down",
+          "row": 5,
+          "col": 3
+        },
+        {
+          "id": "5A",
+          "answer": "SEBI",
+          "direction": "across",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "6A",
+          "answer": "CAVE",
+          "direction": "across",
+          "row": 8,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "BAKER": 2,
+        "JHA": 2,
+        "JOON": 2,
+        "AHAMED": 2,
+        "ANIRUDH": 4,
+        "AXE": 2,
+        "SEBI": 1,
+        "CAVE": 1
+      },
+      "score": 1.515873
+    },
+    "levels": {
+      "BAKER": 2,
+      "JHA": 3,
+      "JOON": 1,
+      "AHAMED": 2,
+      "ANIRUDH": 3,
+      "AXE": 1,
+      "SEBI": 2,
+      "CAVE": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "BAKER",
+        "article_id": "1143c4ea0eef",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2A",
+        "answer": "JHA",
+        "article_id": "29fe06ffcfc8",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "2D",
+        "answer": "JOON",
+        "article_id": "f25adcfba70b",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "AHAMED",
+        "article_id": "b57453c101e7",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4A",
+        "answer": "ANIRUDH",
+        "article_id": "d45d10e46ad9",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.5714285714285714
+      },
+      {
+        "word_id": "4D",
+        "answer": "AXE",
+        "article_id": "a2021ca8a22c",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "5A",
+        "answer": "SEBI",
+        "article_id": "c6a196c17243",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6A",
+        "answer": "CAVE",
+        "article_id": "d45d10e46ad9",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2005727940655353,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

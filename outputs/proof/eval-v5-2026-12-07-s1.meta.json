@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v5-2026-12-07-s1",
+  "news_date": "2026-12-07",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "M#######G",
+        "O#A#####O",
+        "DORFMAN#K",
+        "I#T##H##U",
+        "##E#KAPIL",
+        "##T##N###",
+        "BRAR#ASIF",
+        "#########"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "GOKUL",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "3D",
+          "answer": "ARTETA",
+          "direction": "down",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "4A",
+          "answer": "DORFMAN",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "5D",
+          "answer": "AHANA",
+          "direction": "down",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "id": "6A",
+          "answer": "KAPIL",
+          "direction": "across",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "BRAR",
+          "direction": "across",
+          "row": 8,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "ASIF",
+          "direction": "across",
+          "row": 8,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "MODI": 1,
+        "GOKUL": 1,
+        "ARTETA": 2,
+        "DORFMAN": 3,
+        "AHANA": 3,
+        "KAPIL": 2,
+        "BRAR": 1,
+        "ASIF": 1
+      },
+      "score": 1.313131
+    },
+    "levels": {
+      "MODI": 2,
+      "GOKUL": 1,
+      "ARTETA": 2,
+      "DORFMAN": 2,
+      "AHANA": 1,
+      "KAPIL": 1,
+      "BRAR": 1,
+      "ASIF": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "MODI",
+        "article_id": "10c2166ac258",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "GOKUL",
+        "article_id": "58615717bcee",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "3D",
+        "answer": "ARTETA",
+        "article_id": "c5f6396cf2a7",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4A",
+        "answer": "DORFMAN",
+        "article_id": "4a0afba5aacc",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "5D",
+        "answer": "AHANA",
+        "article_id": "809ff8de7891",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "6A",
+        "answer": "KAPIL",
+        "article_id": "6ef48515f329",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "BRAR",
+        "article_id": "b32f9c31f0d0",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "8A",
+        "answer": "ASIF",
+        "article_id": "2e777aca3a85",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.410481138090166,
+      "entertainment_fan": 5.464652451458342,
+      "current_affairs_fan": 5.030168980457451
+    },
+    "band_prob": {
+      "sports_fan": 0.6281916114634452,
+      "entertainment_fan": 0.5947899974127462,
+      "current_affairs_fan": 0.5651110803724524
+    },
+    "objective": -1.4286830024568824,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "KAMBLI": "it makes a game of someone's misfortune"
+  },
+  "clue_problems": {}
+}

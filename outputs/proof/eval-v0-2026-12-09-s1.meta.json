@@ -1,0 +1,206 @@
+{
+  "puzzle_id": "eval-v0-2026-12-09-s1",
+  "news_date": "2026-12-09",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "####G###G",
+        "###GUMANI",
+        "#H##K###L",
+        "BADGE###L",
+        "#R##S#M##",
+        "#PICHAI##",
+        "######N##",
+        "######I##",
+        "#PEEVES##"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "GUKESH",
+          "direction": "down",
+          "row": 1,
+          "col": 5
+        },
+        {
+          "id": "2D",
+          "answer": "GILL",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "3A",
+          "answer": "GUMANI",
+          "direction": "across",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "4D",
+          "answer": "HARP",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "BADGE",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "MINIS",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "7A",
+          "answer": "PICHAI",
+          "direction": "across",
+          "row": 6,
+          "col": 2
+        },
+        {
+          "id": "8A",
+          "answer": "PEEVES",
+          "direction": "across",
+          "row": 9,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "GUKESH": 3,
+        "GILL": 1,
+        "GUMANI": 2,
+        "HARP": 2,
+        "BADGE": 2,
+        "MINIS": 2,
+        "PICHAI": 3,
+        "PEEVES": 1
+      },
+      "score": 1.470588
+    },
+    "levels": {
+      "GUKESH": 2,
+      "GILL": 3,
+      "GUMANI": 1,
+      "HARP": 2,
+      "BADGE": 3,
+      "MINIS": 1,
+      "PICHAI": 2,
+      "PEEVES": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "GUKESH",
+        "article_id": "21fbff8b7c2f",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "GILL",
+        "article_id": "1dc694393454",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "3A",
+        "answer": "GUMANI",
+        "article_id": "b17a0f8c8cc4",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4D",
+        "answer": "HARP",
+        "article_id": "f70591f99223",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "BADGE",
+        "article_id": "af7726dedcaf",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6D",
+        "answer": "MINIS",
+        "article_id": "0d87c5016af5",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "PICHAI",
+        "article_id": "0d87c5016af5",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "8A",
+        "answer": "PEEVES",
+        "article_id": "d8c3c4b64a21",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2048470142756385,
+    "mode": "default"
+  },
+  "dropped_answers": {
+    "FARAH": "The clue incorrectly attributes the quote to Farah, whereas the article states Shirish is the 'force behind our family'.",
+    "MONUMENTS": "The answer 'MONUMENTS' does not match the clue, which describes the investment target itself (e.g., RUPEES or AMOUNT)."
+  },
+  "clue_problems": {}
+}

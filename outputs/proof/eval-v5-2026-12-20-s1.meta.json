@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-20-s1",
+  "news_date": "2026-12-20",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#GANDHI##",
+        "#T#######",
+        "MAZE#####",
+        "O########",
+        "DUCKETT##",
+        "I##O#####",
+        "##KHAN###",
+        "###L#####",
+        "ABHISHEK#"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "GANDHI",
+          "direction": "across",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "1D",
+          "answer": "GTA",
+          "direction": "down",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "id": "2A",
+          "answer": "MAZE",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "3A",
+          "answer": "DUCKETT",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "KOHLI",
+          "direction": "down",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "5A",
+          "answer": "KHAN",
+          "direction": "across",
+          "row": 7,
+          "col": 3
+        },
+        {
+          "id": "6A",
+          "answer": "ABHISHEK",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "GANDHI": 1,
+        "GTA": 2,
+        "MAZE": 2,
+        "MODI": 2,
+        "DUCKETT": 2,
+        "KOHLI": 3,
+        "KHAN": 1,
+        "ABHISHEK": 1
+      },
+      "score": 1.231209
+    },
+    "levels": {
+      "GANDHI": 2,
+      "GTA": 1,
+      "MAZE": 2,
+      "MODI": 1,
+      "DUCKETT": 2,
+      "KOHLI": 1,
+      "KHAN": 2,
+      "ABHISHEK": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "GANDHI",
+        "article_id": "c17de9fabe81",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "1D",
+        "answer": "GTA",
+        "article_id": "7a738758b30b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "2A",
+        "answer": "MAZE",
+        "article_id": "43232e248dcf",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "MODI",
+        "article_id": "1ff9cde9ecb2",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "DUCKETT",
+        "article_id": "e72d28465644",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "4D",
+        "answer": "KOHLI",
+        "article_id": "53e8e53c5957",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "5A",
+        "answer": "KHAN",
+        "article_id": "0bd5d724200e",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "6A",
+        "answer": "ABHISHEK",
+        "article_id": "70b480a5393c",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.125
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.153040721041171,
+      "entertainment_fan": 5.103920465822555,
+      "current_affairs_fan": 5.0063885655918705
+    },
+    "band_prob": {
+      "sports_fan": 0.5954088839923887,
+      "entertainment_fan": 0.641133831866884,
+      "current_affairs_fan": 0.6318138507892674
+    },
+    "objective": -1.305293826599205,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

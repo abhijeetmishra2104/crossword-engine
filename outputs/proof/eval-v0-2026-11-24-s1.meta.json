@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-11-24-s1",
+  "news_date": "2026-11-24",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#####H##A",
+        "MISHRA##L",
+        "O##A#S##B",
+        "D#ARTIGAU",
+        "I##P#N##M",
+        "##ARYA##S",
+        "###E#####",
+        "###E#####",
+        "###TUXEDO"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "HASINA",
+          "direction": "down",
+          "row": 1,
+          "col": 6
+        },
+        {
+          "id": "2D",
+          "answer": "ALBUMS",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "3A",
+          "answer": "MISHRA",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "3D",
+          "answer": "MODI",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "HARPREET",
+          "direction": "down",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "5A",
+          "answer": "ARTIGAU",
+          "direction": "across",
+          "row": 4,
+          "col": 3
+        },
+        {
+          "id": "6A",
+          "answer": "ARYA",
+          "direction": "across",
+          "row": 6,
+          "col": 3
+        },
+        {
+          "id": "7A",
+          "answer": "TUXEDO",
+          "direction": "across",
+          "row": 9,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "HASINA": 3,
+        "ALBUMS": 1,
+        "MISHRA": 3,
+        "MODI": 1,
+        "HARPREET": 4,
+        "ARTIGAU": 3,
+        "ARYA": 2,
+        "TUXEDO": 1
+      },
+      "score": 1.473684
+    },
+    "levels": {
+      "HASINA": 2,
+      "ALBUMS": 3,
+      "MISHRA": 1,
+      "MODI": 2,
+      "HARPREET": 3,
+      "ARTIGAU": 1,
+      "ARYA": 2,
+      "TUXEDO": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "HASINA",
+        "article_id": "b6b385739d3f",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "2D",
+        "answer": "ALBUMS",
+        "article_id": "24458819de70",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "3A",
+        "answer": "MISHRA",
+        "article_id": "af12eace7c28",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3D",
+        "answer": "MODI",
+        "article_id": "f3538b525054",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4D",
+        "answer": "HARPREET",
+        "article_id": "21e28323a8ed",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5A",
+        "answer": "ARTIGAU",
+        "article_id": "d7bede0ba687",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "6A",
+        "answer": "ARYA",
+        "article_id": "04b9ac80b0ae",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "TUXEDO",
+        "article_id": "1b589cfc1e1a",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2121769739288117,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-11-27-s1",
+  "news_date": "2026-11-27",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "######B##",
+        "###M##R##",
+        "##MANMAD#",
+        "###L##R##",
+        "#ALI#####",
+        "###KHAN#Z",
+        "#####C##A",
+        "###SINNER",
+        "#####E##A"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "BRAR",
+          "direction": "down",
+          "row": 1,
+          "col": 7
+        },
+        {
+          "id": "2D",
+          "answer": "MALIK",
+          "direction": "down",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "3A",
+          "answer": "MANMAD",
+          "direction": "across",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "4A",
+          "answer": "ALI",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "KHAN",
+          "direction": "across",
+          "row": 6,
+          "col": 4
+        },
+        {
+          "id": "6D",
+          "answer": "ACNE",
+          "direction": "down",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "id": "7D",
+          "answer": "ZARA",
+          "direction": "down",
+          "row": 6,
+          "col": 9
+        },
+        {
+          "id": "8A",
+          "answer": "SINNER",
+          "direction": "across",
+          "row": 8,
+          "col": 4
+        }
+      ],
+      "crossed": {
+        "BRAR": 1,
+        "MALIK": 3,
+        "MANMAD": 2,
+        "ALI": 1,
+        "KHAN": 2,
+        "ACNE": 2,
+        "ZARA": 1,
+        "SINNER": 2
+      },
+      "score": 1.427203
+    },
+    "levels": {
+      "BRAR": 1,
+      "MALIK": 2,
+      "MANMAD": 3,
+      "ALI": 2,
+      "KHAN": 1,
+      "ACNE": 3,
+      "ZARA": 1,
+      "SINNER": 3
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "BRAR",
+        "article_id": "eaa105f8f902",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "MALIK",
+        "article_id": "2284ba20ca20",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "3A",
+        "answer": "MANMAD",
+        "article_id": "687a0ddcf30f",
+        "topic": "current_affairs",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4A",
+        "answer": "ALI",
+        "article_id": "1f4022613201",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "5A",
+        "answer": "KHAN",
+        "article_id": "a50060b1c5a8",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "ACNE",
+        "article_id": "2b3db22238eb",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7D",
+        "answer": "ZARA",
+        "article_id": "af5a7d4c3735",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "8A",
+        "answer": "SINNER",
+        "article_id": "eba4601cf12a",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.338701231642739,
+      "entertainment_fan": 5.414484031220857,
+      "current_affairs_fan": 5.450342510275757
+    },
+    "band_prob": {
+      "sports_fan": 0.6266482652932033,
+      "entertainment_fan": 0.6824794472834217,
+      "current_affairs_fan": 0.6324874316844831
+    },
+    "objective": -1.176911644155556,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-11-24-s1",
+  "news_date": "2026-11-24",
+  "grid": [
+    "#######M#",
+    "DOOM##COX",
+    "H###A##D#",
+    "ANTHROPIC",
+    "N###Y####",
+    "U#Y#A####",
+    "S#O######",
+    "HARBHAJAN",
+    "##O######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "MODI",
+      "clue": "Indian leader who held talks with the German Chancellor",
+      "topic": "current_affairs",
+      "source": {
+        "title": "German Chancellor dials PM Modi, holds talks on trade, defence",
+        "url": "https://indianexpress.com/article/india/pm-modi-german-chancellor-friedrich-merz-phone-call-trade-defence-india-eu-fta-10977002/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "DOOM",
+      "clue": "Villain who unleashes his wrath in the promo",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday final trailer: Major details you might have missed out on",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-trailer-easter-eggs-references-to-thor-captain-america-10976392/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DHANUSH",
+      "clue": "Star of OM who saw a 61% drop on Monday",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dhanush, Mammootty film OM sees 61% drop, grosses over Rs 64 crore in India",
+        "url": "https://indianexpress.com/article/entertainment/tamil/dhanush-mammootty-film-om-sees-61-drop-grosses-over-rs-64-crore-in-india-10976100/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 7,
+      "answer": "COX",
+      "clue": "Actor told he is too old for the role of James Bond",
+      "topic": "entertainment",
+      "source": {
+        "title": "Charlie Cox was told he’s ‘too old’ to play James Bond: ‘Robert Pattinson is the same age’",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/charlie-cox-was-told-hes-too-old-to-play-james-bond-10976069/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "ARYA",
+      "clue": "Delhi captain who smashed a T20 world record",
+      "topic": "sports",
+      "source": {
+        "title": "181 off 68 balls! Priyansh Arya smashes T20 world records in SMAT blitz",
+        "url": "https://indianexpress.com/article/sports/cricket/priyansh-arya-smashes-highest-t20-score-indian-smat-150-delhi-vs-tn-10975945/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ANTHROPIC",
+      "clue": "Developer of the tool that can review and fix code",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic’s Claude Ship goes beyond AI coding to let agents approve, push code: How it works",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-ship-ai-agents-beyond-coding-10976453/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "YORO",
+      "clue": "Manchester United defender whose red card was overturned",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United defender Leny Yoro’s red card overturned",
+        "url": "https://indianexpress.com/article/sports/football/manchester-united-defender-leny-yoro-red-card-overturned-10977062/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "HARBHAJAN",
+      "clue": "Ex-spinner reacting to recent U-19 Asia Cup spats",
+      "topic": "sports",
+      "source": {
+        "title": "‘Shameful’: Harbhajan wants ICC, boards to curb India vs Pakistan on-field tiffs",
+        "url": "https://indianexpress.com/article/sports/cricket/harbhajan-singh-shameful-india-vs-pakistan-tiff-icc-boards-10976745/",
+        "published_date": "2026-11-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "3A",
+          "guess": "COX"
+        },
+        {
+          "word": "4D",
+          "guess": "ARYA"
+        },
+        {
+          "word": "5A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "6D",
+          "guess": "YORO"
+        },
+        {
+          "word": "7A",
+          "guess": "HARBHAJAN"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "2D",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "3A",
+          "guess": "COX"
+        },
+        {
+          "word": "4D",
+          "guess": "ARYA"
+        },
+        {
+          "word": "5A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "6D",
+          "guess": "YORO"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "DHANUSH"
+        },
+        {
+          "word": "3A",
+          "guess": "COX"
+        },
+        {
+          "word": "4D",
+          "guess": "ARYA"
+        },
+        {
+          "word": "5A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "6D",
+          "guess": "YORO"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

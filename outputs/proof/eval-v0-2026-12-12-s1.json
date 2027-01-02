@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-12-s1",
+  "news_date": "2026-12-12",
+  "grid": [
+    "######J##",
+    "G####HAWK",
+    "AMCA##D##",
+    "R#H#M#D##",
+    "GHAZIPUR#",
+    "##R#S####",
+    "SMASHES##",
+    "##N#I####",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "JADDU",
+      "clue": "Spin bowler playing in the current series",
+      "topic": "sports",
+      "source": {
+        "title": "Ravindra Jadeja vs Axar Patel: India’s ODI spin all-rounder question for 2027",
+        "url": "https://indianexpress.com/article/sports/cricket/ravindra-jadeja-vs-axar-patel-indias-odi-spin-all-rounder-question-for-2027-11003084/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "GARG",
+      "clue": "She aims to strengthen flood resilience through this initiative",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dredging, desilting, bank protection: Odisha’s Rs 1,000-crore plan to revive its rivers",
+        "url": "https://indianexpress.com/article/india/odisha-approves-rs-1000-crore-plan-to-rejuvenate-degraded-rivers-11003051/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "HAWK",
+      "clue": "Advanced jet trainer used for Stage III training",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Women make up 21% of IAF’s latest 252 cadets, 3 commissioned as fighter pilots",
+        "url": "https://indianexpress.com/article/india/women-make-up-21-of-iafs-latest-252-cadets-3-commissioned-as-fighter-pilots-11003099/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "AMCA",
+      "clue": "Project involving prototypes from a Bharat Forge-led consortium",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AMCA: Why Bharat Forge-led group’s fifth-gen fighter jet deal matters for India",
+        "url": "https://indianexpress.com/article/explained/amca-india-fifth-generation-fighter-jet-bharat-forge-consortium-11002915/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "CHARAN",
+      "clue": "Man who uses a cheesy line to sustain a marriage",
+      "topic": "entertainment",
+      "source": {
+        "title": "Upasana reveals Ram Charan’s ‘cheesy line’ that sustains their love; compares it to ‘weight loss’",
+        "url": "https://indianexpress.com/article/entertainment/telugu/upasana-ram-charan-love-story-cheesy-line-weight-loss-11002466/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "MISHI",
+      "clue": "Pakistani actor who hit back at the AICWA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Indian cine body responds to Pak actor after she criticises Netflix show ban: ‘Not afraid’",
+        "url": "https://indianexpress.com/article/entertainment/web-series/jo-bachay-hain-sang-samait-lo-ban-aicwa-responds-to-pakistan-actor-mishi-khan-not-afraid-11002444/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "GHAZIPUR",
+      "clue": "Location of the 213-foot landfill",
+      "topic": "other",
+      "source": {
+        "title": "Blacklist record, other lapses: What led to Ghazipur landfill bidder disqualification",
+        "url": "https://indianexpress.com/article/cities/delhi/ghazipur-landfill-disappear-april-2028-supreme-court-mcd-biomining-tender-11003154/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SMASHES",
+      "clue": "Powerful shots used by Antonsen to beat the Indian",
+      "topic": "sports",
+      "source": {
+        "title": "Why Lakshya Sen couldn’t find a way past Antonsen at World Tour Finals semifinal",
+        "url": "https://indianexpress.com/article/sports/badminton/lakshya-sen-badminton-antonsen-at-world-tour-finals-semifinal-11003204/",
+        "published_date": "2026-12-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "AMCA"
+        },
+        {
+          "word": "5D",
+          "guess": "CHARAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GHAZIPUR"
+        },
+        {
+          "word": "1D",
+          "guess": "JADDU"
+        },
+        {
+          "word": "8A",
+          "guess": "SMASHES"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "AMCA"
+        },
+        {
+          "word": "5D",
+          "guess": "CHARAN"
+        },
+        {
+          "word": "6D",
+          "guess": "MISHI"
+        },
+        {
+          "word": "7A",
+          "guess": "GHAZIPUR"
+        },
+        {
+          "word": "8A",
+          "guess": "SMASHES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HAWK"
+        },
+        {
+          "word": "4A",
+          "guess": "AMCA"
+        },
+        {
+          "word": "5D",
+          "guess": "CHARAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GHAZIPUR"
+        },
+        {
+          "word": "2D",
+          "guess": "GARG"
+        },
+        {
+          "word": "8A",
+          "guess": "SMASHES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

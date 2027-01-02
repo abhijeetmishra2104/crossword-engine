@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-11-23-s1",
+  "news_date": "2026-11-23",
+  "grid": [
+    "#########",
+    "HAASAN#K#",
+    "##D####A#",
+    "##V####R#",
+    "##I####A#",
+    "##S#HUANG",
+    "BRO##L##O",
+    "##R##V##L",
+    "#MYSAA##D"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "HAASAN",
+      "clue": "Performer who admitted her procedure was painful",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shruti Haasan opens up about getting nose job: ‘If I lied, it would have been embarrassing’",
+        "url": "https://indianexpress.com/article/entertainment/tamil/shruti-haasan-opens-up-about-getting-nose-job-suhasini-10975101/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ADVISORY",
+      "clue": "Fresh alert from the I4C and its analytics unit",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Avoid WhatsApp Web for government, sensitive work: Centre’s ‘hijack’ warning",
+        "url": "https://indianexpress.com/article/india/whatsapp-web-log-in-public-computer-account-hijack-warning-i4c-centre-10975127/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "KARAN",
+      "clue": "Talk show host who interviewed Janhvi",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve been called difficult’: Shruti Haasan on setting boundaries amid Peddi controversy",
+        "url": "https://indianexpress.com/article/entertainment/telugu/shruti-haasan-on-setting-boundaries-amid-peddi-controversy-10974992/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "HUANG",
+      "clue": "CEO whose return caused a 33 per cent jump in shares",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia shares jump 33% on Jensen Huang’s surprise return",
+        "url": "https://indianexpress.com/article/world/nvidia-shares-jump-premarket-trading-board-reinstates-jensen-huang-as-ceo-10975334/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "ULVA",
+      "clue": "Indian player who struck a boundary against Pakistan",
+      "topic": "sports",
+      "source": {
+        "title": "Quote Hanger: From Mikel Arteta Exclusive to U19 hero Ulva’s last ball 4 & Gukesh’s Rook memory",
+        "url": "https://indianexpress.com/article/sports/indian-express-quotes-week-arteta-gukesh-sindarov-ulva-manvanth-10974040/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "GOLD",
+      "clue": "Precious metal whose price spiked to Rs 1,24,677 per 10 grams",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gold Rate Today, 23 November 2026: Gold prices spike to Rs 1,24,677 per 10 grams after hitting 14-month low",
+        "url": "https://indianexpress.com/article/business/market/gold-rate-today-23-november-2026-gold-prices-spike-to-rs-124677-per-10-grams-after-hitting-14-month-low-10974713/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BRO",
+      "clue": "Organisation conducting work after the Amarnath Yatra",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Excavator at Sheshnag lake, a clarification from BRO: Post-Amarnath Yatra work",
+        "url": "https://indianexpress.com/article/india/bro-defends-excavator-work-sheshnag-lake-amarnath-yatra-kashmir-leaders-warn-disaster-10975452/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MYSAA",
+      "clue": "Film pulled from its scheduled November 27 date",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rashmika Mandanna’s Mysaa postponed days before release; actor unsure of new date",
+        "url": "https://indianexpress.com/article/entertainment/telugu/rashmika-mandannas-mysaa-postponed-days-before-release-actor-unsure-of-new-date-10974737/",
+        "published_date": "2026-11-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "5D",
+          "guess": "ULVA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "7A",
+          "guess": "BRO"
+        },
+        {
+          "word": "8A",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHRUTI"
+        },
+        {
+          "word": "3D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "4A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "6D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "7A",
+          "guess": "BRO"
+        },
+        {
+          "word": "8A",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ADVISORY"
+        },
+        {
+          "word": "4A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "6D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "7A",
+          "guess": "BRO"
+        },
+        {
+          "word": "8A",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-03-s1",
+  "news_date": "2026-12-03",
+  "grid": [
+    "####C#G##",
+    "####HUANG",
+    "#M##A#N#U",
+    "FAUZI#D#K",
+    "#M##T#H#E",
+    "KIRMANI#S",
+    "#T##N###H",
+    "#H##Y####",
+    "HAMZA####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CHAITANYA",
+      "clue": "Star of Vrushakarma who avoids first day first shows",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘That experience scarred me’: Why Vrushakarma star Naga Chaitanya still fears theatre visits",
+        "url": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-star-naga-chaitanya-still-fears-theatre-visits-experience-scar-10990207/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GANDHI",
+      "clue": "He accused certain leaders of hurting the nation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul targets Opposition MPs who backed delimitation: ‘They have hurt our country’",
+        "url": "https://indianexpress.com/article/india/rahul-gandhi-alleges-three-mp-crores-vote-delimitation-bill-parliament-narendra-modi-amit-shah-10990204/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "HUANG",
+      "clue": "Nvidia CEO facing scrutiny from US senators",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Jensen Huang admits ‘serious mistakes’ as US senators grill Nvidia CEO over China",
+        "url": "https://indianexpress.com/article/world/us-news/nvidia-ceo-jensen-huang-apologises-senate-testimony-china-chip-sales-alice-huang-10990476/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "GUKESH",
+      "clue": "Reigning World Champion who halted a two-game losing streak",
+      "topic": "sports",
+      "source": {
+        "title": "‘Created lot of chances even with Black’: Gukesh takes positives from Exchange French battle",
+        "url": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-game-7-positives-world-championship-10989335/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "MAMITHA",
+      "clue": "Co-star in a hit directed by Girish A.D",
+      "topic": "entertainment",
+      "source": {
+        "title": "After Bethlehem Kudumba Unit’s Rs 331 cr success, Nivin Pauly aims for Rs 1,000 cr Malayalam hit",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/after-bethlehm-kudumba-units-rs-331-cr-success-nivin-pauly-aims-for-rs-1000-cr-malayalam-hit-10989994/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "FAUZI",
+      "clue": "Prabhas starrer receiving interim relief from the High Court",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prabhas starrer Fauzi gets interim relief from High Court in trademark infringement case",
+        "url": "https://indianexpress.com/article/entertainment/telugu/prabhas-fauzi-gets-relief-from-court-over-title-dispute-10989420/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KIRMANI",
+      "clue": "1983 World Cup-winning wicketkeeper",
+      "topic": "sports",
+      "source": {
+        "title": "‘Very insulting and humiliating’: Kirmani slams Gambhir for recent comments",
+        "url": "https://indianexpress.com/article/sports/cricket/syed-kirmani-slams-gautam-gambhir-comments-india-new-zealand-10990210/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HAMZA",
+      "clue": "Bangladeshi lawmaker who sparked outrage with his remarks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Fed him beef twice’: Why Bangladesh’s Jamaat-e-Islami MP’s remarks on Hindu man sparked outrage",
+        "url": "https://indianexpress.com/article/world/bangladesh-jamaat-mp-amir-hamza-stripped-of-party-post-hindu-conversion-beef-remarks-10990287/",
+        "published_date": "2026-12-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "1D",
+          "guess": "CHAITANYA"
+        },
+        {
+          "word": "4D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "6A",
+          "guess": "FAUZI"
+        },
+        {
+          "word": "7A",
+          "guess": "KIRMANI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "1D",
+          "guess": "CHAITANYA"
+        },
+        {
+          "word": "4D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "5D",
+          "guess": "MAMITHA"
+        },
+        {
+          "word": "6A",
+          "guess": "FAUJI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "1D",
+          "guess": "CHAITANYA"
+        },
+        {
+          "word": "6A",
+          "guess": "FAUZI"
+        },
+        {
+          "word": "8A",
+          "guess": "HAMZA"
+        },
+        {
+          "word": "4D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

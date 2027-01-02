@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v0-2026-12-14-s1",
+  "news_date": "2026-12-14",
+  "grid": [
+    "###KAMAL#",
+    "####M###S",
+    "####BHATI",
+    "KEANE###X",
+    "##A#D#E#E",
+    "##R#K#E#S",
+    "##A#A#T##",
+    "##MARSH##",
+    "######A##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "KAMAL",
+      "clue": "Scheme offering financial grants and loans to registered UP voters",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP CM Kamal Yojana: How to apply online, eligibility, documents required, and benefits",
+        "url": "https://indianexpress.com/article/india/yogi-adityanath-launches-cm-kamal-yojana-for-women-entrepreneurs-how-to-apply-online-documents-required-procedure-timeline-features-11005512/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "AMBEDKAR",
+      "clue": "One who spoke on Mahaparinirvan Diwas",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation debate: Why Ambedkar opposed large states, warned of balkanisation of the South",
+        "url": "https://indianexpress.com/article/explained/explained-history/mayawati-division-uttar-pradesh-ambedkar-federalism-delimitation-11005423/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SIXES",
+      "clue": "Scoring shots used for his 41-ball hundred",
+      "topic": "sports",
+      "source": {
+        "title": "Vaibhav Sooryavanshi smashes 41-ball hundred on VHT captaincy debut for Bihar",
+        "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-41-ball-hundred-captaincy-debut-bihar-vs-tn-vht-11005133/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "BHATI",
+      "clue": "Lawyer representing the agency before the three-judge bench",
+      "topic": "other",
+      "source": {
+        "title": "Builder-bank nexus probe: Supreme Court says CBI soft-pedalling, selective, asks why no top official touched",
+        "url": "https://indianexpress.com/article/legal-news/supreme-court-pulls-up-cbi-soft-pedalling-builder-bank-nexus-probe-moots-ex-judge-oversight-11005626/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KEANE",
+      "clue": "He described the situation at his old club as disgraceful",
+      "topic": "sports",
+      "source": {
+        "title": "‘Disgraceful’, ‘Joke’: Legends fume as relegation fear grips Manchester United",
+        "url": "https://indianexpress.com/article/sports/football/disgraceful-joke-legends-fume-as-relegation-fear-grips-manchester-united-11005611/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "AARAM",
+      "clue": "Investigative crime thriller marking a new genre for the actor",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Golden era is back’: Saiju Kurup on why Malayalam cinema is thriving and his leap into new genres",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/golden-era-is-back-saiju-kurup-on-why-malayalam-cinema-is-thriving-and-his-leap-into-new-genres-11000003/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "EETHA",
+      "clue": "Box office winner that earned 114.36 crore worldwide",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Legend’ Salman Khan called Shraddha Kapoor: Laxman Utekar responds as Eetha earns 2x of Maatrubhumi",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-called-shraddha-kapoor-laxman-utekar-responds-as-eetha-earns-2x-of-maatrubhumi-11005015/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "MARSH",
+      "clue": "Cricketer moving from the IPL to the PSL",
+      "topic": "sports",
+      "source": {
+        "title": "How the Pakistan Super League is poaching players from the IPL",
+        "url": "https://indianexpress.com/article/sports/cricket/pcb-psl-foreign-players-ipl-mitchell-marsh-jake-fraser-mcgurk-11005629/",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KAMAL"
+        },
+        {
+          "word": "3D",
+          "guess": "SIXES"
+        },
+        {
+          "word": "5A",
+          "guess": "KEANE"
+        },
+        {
+          "word": "8A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "2D",
+          "guess": "AMBEDKAR"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KAMAL"
+        },
+        {
+          "word": "2D",
+          "guess": "AMBEDKAR"
+        },
+        {
+          "word": "6D",
+          "guess": "AARAM"
+        },
+        {
+          "word": "7D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "8A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "3D",
+          "guess": "FIVES"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KAMAL"
+        },
+        {
+          "word": "8A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "3D",
+          "guess": "FIVES"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

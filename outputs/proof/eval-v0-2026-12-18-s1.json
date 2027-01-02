@@ -1,0 +1,220 @@
+{
+  "puzzle_id": "eval-v0-2026-12-18-s1",
+  "news_date": "2026-12-18",
+  "grid": [
+    "###J###M#",
+    "#G#AVATAR",
+    "#A#D###L#",
+    "MULE###H#",
+    "#R#J#M#O#",
+    "NILAKANTA",
+    "#####J#R#",
+    "#DRISHYAM",
+    "#####I###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "JADEJA",
+      "clue": "Bowler who provided breakthroughs through the middle overs",
+      "topic": "sports",
+      "source": {
+        "title": "India’s spin web unravels as Jadeja, Kuldeep struggle to find their bite",
+        "url": "https://indianexpress.com/article/sports/cricket/india-spin-unravels-ravindra-jadeja-kuldeep-yadav-struggle-11011775/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "MALHOTRA",
+      "clue": "He wants a calibrated stance as price expectations remain elevated",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI Governor favours continued tightening as inflation risks persist: MPC minutes",
+        "url": "https://indianexpress.com/article/business/rbi-mpc-minutes-sanjay-malhotra-repo-rate-6-percent-inflation-tightening-11011856/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "GAURI",
+      "clue": "Mother of the winner who recorded the special moment",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aryan Khan’s cheeky dig at Shah Rukh Khan after award win: ‘His expression when someone else wins’",
+        "url": "https://indianexpress.com/article/entertainment/web-series/aryan-khan-cheeky-dig-shah-rukh-khan-filmfare-win-his-expression-when-someone-else-wins-11011080/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "AVATAR",
+      "clue": "Appearance that left a fan impressed",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I am not a good actor’: Shah Rukh Khan reveals funniest rumour he’s heard about himself",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-reveals-the-funniest-rumour-hes-heard-about-himself-11011749/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MULE",
+      "clue": "He warns about synthetic chemicals in common consumer goods",
+      "topic": "other",
+      "source": {
+        "title": "Forever chemicals are everywhere: 6 everyday products that may expose you to PFAS",
+        "url": "https://indianexpress.com/article/lifestyle/health/pizza-boxes-favourite-conditioner-pfas-forever-chemicals-9583939/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "MAJHI",
+      "clue": "Chief Minister who ordered the new directive",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘English New Year’: In Odisha’s government offices, January 1 is no cause for celebration",
+        "url": "https://indianexpress.com/article/india/odisha-bans-new-year-celebrations-government-offices-mohan-charan-majhi-11011631/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "NILAKANTA",
+      "clue": "Midfielder who held the ball during the match",
+      "topic": "sports",
+      "source": {
+        "title": "Retrosport India’s Jr World Cup Hockey gold, 2016: Fog, Lucknow food and Nilkanta-Simranjeet combo",
+        "url": "https://indianexpress.com/article/sports/hockey/indias-twin-olympic-hockey-medals-can-be-traced-back-to-this-welcoming-lucknow-fortnight-11010775/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "DRISHYAM",
+      "clue": "Film that brought Goa back into the spotlight",
+      "topic": "other",
+      "source": {
+        "title": "Goa’s hidden history: 7 places that take you beyond its beaches and colonial heritage",
+        "url": "https://indianexpress.com/article/lifestyle/destination-of-the-week/drishyam-3-goa-places-to-visit-hidden-history-heritage-sites-10908671/",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CHAHAL"
+        },
+        {
+          "word": "4A",
+          "guess": "PAYING"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GAURI"
+        },
+        {
+          "word": "4A",
+          "guess": "AVATAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MALHOTRA"
+        },
+        {
+          "word": "5A",
+          "guess": "PFAS"
+        },
+        {
+          "word": "6D",
+          "guess": "MAJHI"
+        },
+        {
+          "word": "3D",
+          "guess": "REKHA"
+        },
+        {
+          "word": "1D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}

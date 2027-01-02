@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-11-25-s1",
+  "news_date": "2026-11-25",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "########D",
+        "####B###O",
+        "#DESAI##T",
+        "#H##L###T",
+        "#ADHIKARI",
+        "#N######N",
+        "#URWYLER#",
+        "#S#####B#",
+        "SHIVANGI#"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "DOTTIN",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "2D",
+          "answer": "BALI",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "3A",
+          "answer": "DESAI",
+          "direction": "across",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "3D",
+          "answer": "DHANUSH",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "4A",
+          "answer": "ADHIKARI",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "URWYLER",
+          "direction": "across",
+          "row": 7,
+          "col": 2
+        },
+        {
+          "id": "6D",
+          "answer": "RBI",
+          "direction": "down",
+          "row": 7,
+          "col": 8
+        },
+        {
+          "id": "7A",
+          "answer": "SHIVANGI",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "DOTTIN": 1,
+        "BALI": 2,
+        "DESAI": 2,
+        "DHANUSH": 4,
+        "ADHIKARI": 3,
+        "URWYLER": 2,
+        "RBI": 2,
+        "SHIVANGI": 2
+      },
+      "score": 1.461538
+    },
+    "levels": {
+      "DOTTIN": 2,
+      "BALI": 3,
+      "DESAI": 1,
+      "DHANUSH": 2,
+      "ADHIKARI": 3,
+      "URWYLER": 1,
+      "RBI": 2,
+      "SHIVANGI": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "DOTTIN",
+        "article_id": "aa1ac1e368bb",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "2D",
+        "answer": "BALI",
+        "article_id": "58551d85b870",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "3A",
+        "answer": "DESAI",
+        "article_id": "1b48d7b082a9",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "3D",
+        "answer": "DHANUSH",
+        "article_id": "5e6bb6cdc22f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.5714285714285714
+      },
+      {
+        "word_id": "4A",
+        "answer": "ADHIKARI",
+        "article_id": "3e3507a04742",
+        "topic": "other",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "5A",
+        "answer": "URWYLER",
+        "article_id": "f80d4591dbac",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "6D",
+        "answer": "RBI",
+        "article_id": "ea7b0b693869",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "7A",
+        "answer": "SHIVANGI",
+        "article_id": "641b0e3ef3fd",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.196872085480861,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-15-s1",
+  "news_date": "2026-12-15",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "BALD#####",
+        "###O#####",
+        "BLASTERS#",
+        "###A###A#",
+        "#B#N#ALIA",
+        "#R#J#####",
+        "JOSHI####",
+        "#O#######",
+        "#KING####"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "BALD",
+          "direction": "across",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "DOSANJH",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "3A",
+          "answer": "BLASTERS",
+          "direction": "across",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "id": "4D",
+          "answer": "SAI",
+          "direction": "down",
+          "row": 3,
+          "col": 8
+        },
+        {
+          "id": "5D",
+          "answer": "BROOK",
+          "direction": "down",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "6A",
+          "answer": "ALIA",
+          "direction": "across",
+          "row": 5,
+          "col": 6
+        },
+        {
+          "id": "7A",
+          "answer": "JOSHI",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "KING",
+          "direction": "across",
+          "row": 9,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "BALD": 1,
+        "DOSANJH": 3,
+        "BLASTERS": 2,
+        "SAI": 2,
+        "BROOK": 2,
+        "ALIA": 1,
+        "JOSHI": 2,
+        "KING": 1
+      },
+      "score": 1.299242
+    },
+    "levels": {
+      "BALD": 2,
+      "DOSANJH": 2,
+      "BLASTERS": 2,
+      "SAI": 2,
+      "BROOK": 1,
+      "ALIA": 2,
+      "JOSHI": 1,
+      "KING": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "BALD",
+        "article_id": "7fd2556cd822",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "2D",
+        "answer": "DOSANJH",
+        "article_id": "fcd0ec34aa58",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "3A",
+        "answer": "BLASTERS",
+        "article_id": "a9577e026aac",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "4D",
+        "answer": "SAI",
+        "article_id": "ce49781ef90d",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      },
+      {
+        "word_id": "5D",
+        "answer": "BROOK",
+        "article_id": "d4dd7da3b70b",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "ALIA",
+        "article_id": "39046610ff7d",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "JOSHI",
+        "article_id": "844f424a4965",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "8A",
+        "answer": "KING",
+        "article_id": "30e79a2a2982",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.917984383219441,
+      "entertainment_fan": 5.27076519234461,
+      "current_affairs_fan": 5.04059554874908
+    },
+    "band_prob": {
+      "sports_fan": 0.5425762480581853,
+      "entertainment_fan": 0.6732442929940947,
+      "current_affairs_fan": 0.5750773874917182
+    },
+    "objective": -1.4379926214682266,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-02-s1",
+  "news_date": "2026-12-02",
+  "grid": [
+    "C#####A##",
+    "ACCENTURE",
+    "I#####D#R",
+    "N###A#I#G",
+    "E###B#T#O",
+    "#GAMBHIR#",
+    "##Z#A#O##",
+    "##A#S#N##",
+    "MODI#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CAINE",
+      "clue": "Actor who played the loyal butler Alfred in The Dark Knight trilogy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Michael Caine’s Indian debut that never happened: Made by Kerala Story director, co-starring Mithun",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/michael-caines-indian-debut-that-never-happened-made-by-kerala-story-director-co-starring-mithun-10987915/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "AUDITION",
+      "clue": "Selection step that led him to MTV Roadies",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lakshya was gym trainer at 17, struggled with English; PR suggested he date ‘someone relevant’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/lakshya-koffee-with-karan-9-was-gym-trainer-struggled-with-englsh-pr-asked-to-date-star-kid-10988805/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "ACCENTURE",
+      "clue": "Partner in a 50:50 joint venture with an initial $480 million commitment",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Jio Platform, Accenture to invest $480 mn in global enterprise AI venture",
+        "url": "https://indianexpress.com/article/business/article-business-jio-platforms-accenture-480-million-ai-joint-venture-10988788/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ERGO",
+      "clue": "New open-weight AI model from Amazon",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "ABBAS",
+      "clue": "Former South Indian heartthrob who once worked as a mechanic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aishwarya Rai’s co-star Abbas returns to Tollywood: Drove taxis, worked as mechanic after quitting cinema",
+        "url": "https://indianexpress.com/article/entertainment/telugu/aishwarya-rai-co-star-returns-tollywood-13-years-drove-taxis-mechanic-january-12-vidudala-10988477/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "GAMBHIR",
+      "clue": "Leader of the Indian team for the last 29 months",
+      "topic": "sports",
+      "source": {
+        "title": "Why Gambhir’s blustering transition picks don’t meet basic 20-wicket benchmark",
+        "url": "https://indianexpress.com/article/sports/cricket/gambhir-blustering-transition-dont-meet-basic-20-wicket-benchmark-10988771/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "AZAD",
+      "clue": "Kiran Rao's son celebrating his 15th birthday",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kiran Rao shares unseen photos of son Azad as he turns 15, moments with dad Aamir Khan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kiran-rao-unseen-childhood-photos-son-azad-turns-15-aamir-khan-10988244/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Prime Minister who called the bill an empowerment agenda",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Bill 2026 passed: How Lok Sabha seats could rise from 543 to 824 | Interactive",
+        "url": "https://indianexpress.com/article/india/delimitation-bill-2026-womens-reservation-lok-sabha-seats-explained-10988870/",
+        "published_date": "2026-12-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "4D",
+          "guess": "ERGO"
+        },
+        {
+          "word": "5D",
+          "guess": "ABBAS"
+        },
+        {
+          "word": "6A",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "2D",
+          "guess": "AUDITION"
+        },
+        {
+          "word": "7D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CAINE"
+        },
+        {
+          "word": "2D",
+          "guess": "AUDITION"
+        },
+        {
+          "word": "3A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "4D",
+          "guess": "ERGO"
+        },
+        {
+          "word": "5D",
+          "guess": "ABBAS"
+        },
+        {
+          "word": "7D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "4D",
+          "guess": "ERGO"
+        },
+        {
+          "word": "5D",
+          "guess": "ABBAS"
+        },
+        {
+          "word": "7D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "AUDITION"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

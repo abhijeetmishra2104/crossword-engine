@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "eval-v5-2026-11-25-s1",
+  "news_date": "2026-11-25",
+  "grid": [
+    "#####K###",
+    "##RASHEED",
+    "#####E###",
+    "#V#R#RBI#",
+    "#I#A##A##",
+    "#K#H##L##",
+    "NAMASHI##",
+    "#S#N#####",
+    "##DESAI##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "KHER",
+      "clue": "Actor who found the new film deeply emotional",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anupam Kher reviews Ayushmann Khurrana’s Yeh Prem Mol Liya: ‘Brought tears to my eyes’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anupam-kher-reviews-ayushmann-khurrana-film-yeh-prem-mol-liya-10977767/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "RASHEED",
+      "clue": "Vocalist who faced a demand for a popular devotional song",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Man objects to Ayyappa song at Kerala church festival; parishioners intervene, ask troupe to sing more",
+        "url": "https://indianexpress.com/article/india/keralam-church-ayyappa-song-chorus-10977638/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "VIKAS",
+      "clue": "Asiad gold medalist from the 2010 Guangzhou Games",
+      "topic": "sports",
+      "source": {
+        "title": "Retro-sport: Vikas Krishan, who trawled internet cafes in 2008 to learn defensive boxing, while other teens played Solitaire",
+        "url": "https://indianexpress.com/article/sports/vikas-krishan-2010-guangzhou-asian-games-november-25-10977372/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "RAHANE",
+      "clue": "Cricketer who wants Siraj and Jadeja in the Christchurch lineup",
+      "topic": "sports",
+      "source": {
+        "title": "Which two players does Ajinkya Rahane think India should play in 2nd IND vs NZ Test",
+        "url": "https://indianexpress.com/article/sports/cricket/which-two-players-does-ajinkya-rahane-think-india-should-play-in-2nd-ind-vs-nz-test-10977884/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "RBI",
+      "clue": "Central bank predicting elevated retail inflation for November",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Retail inflation likely to stay elevated in November as food prices remain high: RBI bulletin",
+        "url": "https://indianexpress.com/article/business/india-retail-inflation-november-2026-rbi-report-10978576/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "BALI",
+      "clue": "Sports presenter in a Gurpurab photo with Arjun Kapoor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sahiba Bali’s Gurpurab pic with Arjun Kapoor sparks dating buzz: ‘Ate his half of prashad too’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/sahiba-balis-gurpurab-pic-with-arjun-kapoor-sparks-dating-buzz-10978186/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "NAMASHI",
+      "clue": "Son who visited the Kolkata house in 2023",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mithun Chakraborty’s son recalls visiting his childhood home: ‘Couldn’t even bear the smell’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mithun-chakraborty-son-visiting-childhood-home-couldnt-even-bear-the-smell-10977937/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "DESAI",
+      "clue": "Heroine returning to the silver screen after three years",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mammootty’s heroine in OM, Pawan Kalyan’s ex-wife, Renu Desai ‘refused’ alimony worth crores",
+        "url": "https://indianexpress.com/article/entertainment/tamil/renu-desai-alimony-pawan-kalyan-marriage-divorce-mammootty-om-10977745/",
+        "published_date": "2026-11-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "VIKAS"
+        },
+        {
+          "word": "4D",
+          "guess": "RAHANE"
+        },
+        {
+          "word": "5A",
+          "guess": "RBI"
+        },
+        {
+          "word": "6D",
+          "guess": "BALI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KHER"
+        },
+        {
+          "word": "5A",
+          "guess": "RBI"
+        },
+        {
+          "word": "6D",
+          "guess": "BALI"
+        },
+        {
+          "word": "7A",
+          "guess": "NAMASHI"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "RASHEED"
+        },
+        {
+          "word": "5A",
+          "guess": "RBI"
+        },
+        {
+          "word": "6D",
+          "guess": "BALI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

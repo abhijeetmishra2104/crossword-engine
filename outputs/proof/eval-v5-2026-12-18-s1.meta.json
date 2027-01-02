@@ -1,0 +1,205 @@
+{
+  "puzzle_id": "eval-v5-2026-12-18-s1",
+  "news_date": "2026-12-18",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "###A##D#A",
+        "#JADEJA#S",
+        "#O#O##N#H",
+        "#H#B##C#W",
+        "MNRE##E#I",
+        "#S##IMRAN",
+        "#O#######",
+        "INFLATION"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "ADOBE",
+          "direction": "down",
+          "row": 2,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "DANCER",
+          "direction": "down",
+          "row": 2,
+          "col": 7
+        },
+        {
+          "id": "3D",
+          "answer": "ASHWIN",
+          "direction": "down",
+          "row": 2,
+          "col": 9
+        },
+        {
+          "id": "4A",
+          "answer": "JADEJA",
+          "direction": "across",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "4D",
+          "answer": "JOHNSON",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "5A",
+          "answer": "MNRE",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "6A",
+          "answer": "IMRAN",
+          "direction": "across",
+          "row": 7,
+          "col": 5
+        },
+        {
+          "id": "7A",
+          "answer": "INFLATION",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "ADOBE": 2,
+        "DANCER": 2,
+        "ASHWIN": 1,
+        "JADEJA": 3,
+        "JOHNSON": 3,
+        "MNRE": 2,
+        "IMRAN": 2,
+        "INFLATION": 1
+      },
+      "score": 1.344444
+    },
+    "levels": {
+      "ADOBE": 1,
+      "DANCER": 2,
+      "ASHWIN": 2,
+      "JADEJA": 2,
+      "JOHNSON": 2,
+      "MNRE": 1,
+      "IMRAN": 2,
+      "INFLATION": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "ADOBE",
+        "article_id": "529758ab455e",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2D",
+        "answer": "DANCER",
+        "article_id": "49defb717666",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "ASHWIN",
+        "article_id": "6320158b73f6",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "4A",
+        "answer": "JADEJA",
+        "article_id": "87a8225190e6",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4D",
+        "answer": "JOHNSON",
+        "article_id": "35f26b6d3884",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "5A",
+        "answer": "MNRE",
+        "article_id": "b2f80c262d1d",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "IMRAN",
+        "article_id": "7f27fe380271",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "7A",
+        "answer": "INFLATION",
+        "article_id": "5de577c9d68d",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": true,
+        "length": 9,
+        "checked_ratio": 0.1111111111111111
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.83024173737774,
+      "entertainment_fan": 4.81251462027396,
+      "current_affairs_fan": 4.966317138108915
+    },
+    "band_prob": {
+      "sports_fan": 0.5537621065427111,
+      "entertainment_fan": 0.5455132865839681,
+      "current_affairs_fan": 0.5675987316022454
+    },
+    "objective": -1.6370289849741475,
+    "mode": "model"
+  },
+  "dropped_answers": {
+    "SIXES": "The article states Joon hit six sixes in an over, not Badrinath."
+  },
+  "clue_problems": {}
+}

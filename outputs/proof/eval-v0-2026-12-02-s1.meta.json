@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-02-s1",
+  "news_date": "2026-12-02",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "A########",
+        "U##D#C###",
+        "T##E#ERGO",
+        "U##F#I#U#",
+        "MODI#L#K#",
+        "N##CAINE#",
+        "###I#N#S#",
+        "###T#GOH#"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "AUTUMN",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "DEFICIT",
+          "direction": "down",
+          "row": 3,
+          "col": 4
+        },
+        {
+          "id": "3D",
+          "answer": "CEILING",
+          "direction": "down",
+          "row": 3,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "ERGO",
+          "direction": "across",
+          "row": 4,
+          "col": 6
+        },
+        {
+          "id": "5D",
+          "answer": "GUKESH",
+          "direction": "down",
+          "row": 4,
+          "col": 8
+        },
+        {
+          "id": "6A",
+          "answer": "MODI",
+          "direction": "across",
+          "row": 6,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "CAINE",
+          "direction": "across",
+          "row": 7,
+          "col": 4
+        },
+        {
+          "id": "8A",
+          "answer": "GOH",
+          "direction": "across",
+          "row": 9,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "AUTUMN": 1,
+        "DEFICIT": 2,
+        "CEILING": 3,
+        "ERGO": 2,
+        "GUKESH": 3,
+        "MODI": 2,
+        "CAINE": 3,
+        "GOH": 2
+      },
+      "score": 1.489899
+    },
+    "levels": {
+      "AUTUMN": 2,
+      "DEFICIT": 3,
+      "CEILING": 1,
+      "ERGO": 2,
+      "GUKESH": 3,
+      "MODI": 1,
+      "CAINE": 2,
+      "GOH": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "AUTUMN",
+        "article_id": "806110196430",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "2D",
+        "answer": "DEFICIT",
+        "article_id": "6b3a96c522c6",
+        "topic": "sports",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.2857142857142857
+      },
+      {
+        "word_id": "3D",
+        "answer": "CEILING",
+        "article_id": "4f656ec9d894",
+        "topic": "sports",
+        "level": 1,
+        "kind": "common",
+        "in_headline": false,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "4A",
+        "answer": "ERGO",
+        "article_id": "1a38e25dec91",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "GUKESH",
+        "article_id": "6b3a96c522c6",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6A",
+        "answer": "MODI",
+        "article_id": "2f9364e1794b",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "CAINE",
+        "article_id": "806110196430",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "8A",
+        "answer": "GOH",
+        "article_id": "22e948f39c34",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.2108719213762056,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

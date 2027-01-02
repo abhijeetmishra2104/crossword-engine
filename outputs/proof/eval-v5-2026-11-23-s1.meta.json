@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-11-23-s1",
+  "news_date": "2026-11-23",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "HAASAN#K#",
+        "##D####A#",
+        "##V####R#",
+        "##I####A#",
+        "##S#HUANG",
+        "BRO##L##O",
+        "##R##V##L",
+        "#MYSAA##D"
+      ],
+      "placements": [
+        {
+          "id": "1A",
+          "answer": "HAASAN",
+          "direction": "across",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "ADVISORY",
+          "direction": "down",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "3D",
+          "answer": "KARAN",
+          "direction": "down",
+          "row": 2,
+          "col": 8
+        },
+        {
+          "id": "4A",
+          "answer": "HUANG",
+          "direction": "across",
+          "row": 6,
+          "col": 5
+        },
+        {
+          "id": "5D",
+          "answer": "ULVA",
+          "direction": "down",
+          "row": 6,
+          "col": 6
+        },
+        {
+          "id": "6D",
+          "answer": "GOLD",
+          "direction": "down",
+          "row": 6,
+          "col": 9
+        },
+        {
+          "id": "7A",
+          "answer": "BRO",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "MYSAA",
+          "direction": "across",
+          "row": 9,
+          "col": 2
+        }
+      ],
+      "crossed": {
+        "HAASAN": 1,
+        "ADVISORY": 3,
+        "KARAN": 1,
+        "HUANG": 3,
+        "ULVA": 2,
+        "GOLD": 1,
+        "BRO": 1,
+        "MYSAA": 2
+      },
+      "score": 1.368687
+    },
+    "levels": {
+      "HAASAN": 2,
+      "ADVISORY": 2,
+      "KARAN": 2,
+      "HUANG": 1,
+      "ULVA": 2,
+      "GOLD": 1,
+      "BRO": 1,
+      "MYSAA": 2
+    },
+    "metas": [
+      {
+        "word_id": "1A",
+        "answer": "HAASAN",
+        "article_id": "86d640a67ce8",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "2D",
+        "answer": "ADVISORY",
+        "article_id": "88b879210e1a",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "3D",
+        "answer": "KARAN",
+        "article_id": "bd25806569e5",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "4A",
+        "answer": "HUANG",
+        "article_id": "af080aa6cced",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "5D",
+        "answer": "ULVA",
+        "article_id": "8f408d5aebef",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "GOLD",
+        "article_id": "95f192d1f975",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "BRO",
+        "article_id": "63acc28b3da0",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "8A",
+        "answer": "MYSAA",
+        "article_id": "5accbd2fba46",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.679225385449801,
+      "entertainment_fan": 5.420745221794638,
+      "current_affairs_fan": 5.678258974692058
+    },
+    "band_prob": {
+      "sports_fan": 0.5400365947468424,
+      "entertainment_fan": 0.6546767008568151,
+      "current_affairs_fan": 0.6491505145881531
+    },
+    "objective": -1.3461609672320782,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

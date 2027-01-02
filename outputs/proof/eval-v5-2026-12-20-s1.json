@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-20-s1",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#GANDHI##",
+    "#T#######",
+    "MAZE#####",
+    "O########",
+    "DUCKETT##",
+    "I##O#####",
+    "##KHAN###",
+    "###L#####",
+    "ABHISHEK#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "GANDHI",
+      "clue": "MP who was allegedly on the electoral roll before 1983",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sonia Gandhi voter roll FIR: What the allegation is, what electoral rules say",
+        "url": "https://indianexpress.com/article/explained/explained-politics/sonia-gandhi-voter-roll-fir-citizenship-rules-11013597/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "GTA",
+      "clue": "Video game facing bans in Iran and Iraq",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From Iran to Iraq: Why countries are banning GTA 6 despite its record-breaking launch",
+        "url": "https://indianexpress.com/article/world/iran-bans-gta-6-grand-theft-auto-vi-violence-nudity-iraq-tajikistan-jordan-11014131/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MAZE",
+      "clue": "Complex structure compared to contacting the actress for work",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor reveals Shakti Kapoor scolded her for being unapproachable: ‘Solid daant padi hai’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shraddha-kapoor-reveals-shakti-kapoor-scolded-her-for-being-unapproachable-11013513/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Prime Minister urging party workers to pitch trade pacts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi urges BJP workers to pitch trade pacts door-to-door, cites Rs 15 lakh crore push",
+        "url": "https://indianexpress.com/article/india/pm-narendra-modi-bjp-national-executive-trade-deals-outreach-us-canada-eu-11014071/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DUCKETT",
+      "clue": "Batter who scored 94 in the first innings",
+      "topic": "sports",
+      "source": {
+        "title": "Updated WTC Points Table after England beat South Africa in 1st Test: How the result keeps India alive",
+        "url": "https://indianexpress.com/article/sports/cricket/wtc-points-table-eng-beat-sa-1st-test-india-qualification-chances-11014041/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "KOHLI",
+      "clue": "Batter who might play his final year in 2027",
+      "topic": "sports",
+      "source": {
+        "title": "‘You never know if 2027 will be his final year’: Piyush Chawla on Virat Kohli",
+        "url": "https://indianexpress.com/article/sports/cricket/you-never-know-if-2027-will-be-his-final-year-piyush-chawla-on-virat-kohli-11013568/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "KHAN",
+      "clue": "Actor whose film sold over 4 lakh tickets in advance",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film sells over 4 lakh tickets, earns Rs 15.79 cr in India",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-4-lakh-tickets-rs-16-cr-december-24-11013404/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ABHISHEK",
+      "clue": "Star present at the closed-door event in the UAE",
+      "topic": "entertainment",
+      "source": {
+        "title": "Abhishek Bachchan jokes King is ‘actually Dostana 2’ after Shah Rukh Khan kisses Jaideep Ahlawat",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/abhishek-bachchan-king-is-dostana-2-shah-rukh-khan-kisses-jaideep-ahlawat-11013598/",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GTA"
+        },
+        {
+          "word": "1A",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "3A",
+          "guess": "DUCKETT"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "2A",
+          "guess": "MAZE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GTA"
+        },
+        {
+          "word": "1A",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "ABHISHEK"
+        },
+        {
+          "word": "2A",
+          "guess": "MAZE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "1D",
+          "guess": "GTA"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "2A",
+          "guess": "MAZE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

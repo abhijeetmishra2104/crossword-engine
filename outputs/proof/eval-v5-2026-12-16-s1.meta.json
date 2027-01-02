@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-16-s1",
+  "news_date": "2026-12-16",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "########G",
+        "####SUKHU",
+        "##AXE###L",
+        "####B###L",
+        "#MODI###U",
+        "###H#####",
+        "RANA#####",
+        "###K#####",
+        "SCRAP####"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "GULLU",
+          "direction": "down",
+          "row": 1,
+          "col": 9
+        },
+        {
+          "id": "2A",
+          "answer": "SUKHU",
+          "direction": "across",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "2D",
+          "answer": "SEBI",
+          "direction": "down",
+          "row": 2,
+          "col": 5
+        },
+        {
+          "id": "3A",
+          "answer": "AXE",
+          "direction": "across",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "4A",
+          "answer": "MODI",
+          "direction": "across",
+          "row": 5,
+          "col": 2
+        },
+        {
+          "id": "5D",
+          "answer": "DHAKA",
+          "direction": "down",
+          "row": 5,
+          "col": 4
+        },
+        {
+          "id": "6A",
+          "answer": "RANA",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "SCRAP",
+          "direction": "across",
+          "row": 9,
+          "col": 1
+        }
+      ],
+      "crossed": {
+        "GULLU": 1,
+        "SUKHU": 2,
+        "SEBI": 3,
+        "AXE": 1,
+        "MODI": 2,
+        "DHAKA": 3,
+        "RANA": 1,
+        "SCRAP": 1
+      },
+      "score": 1.375
+    },
+    "levels": {
+      "GULLU": 3,
+      "SUKHU": 1,
+      "SEBI": 1,
+      "AXE": 3,
+      "MODI": 1,
+      "DHAKA": 2,
+      "RANA": 2,
+      "SCRAP": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "GULLU",
+        "article_id": "e00713186f58",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.2
+      },
+      {
+        "word_id": "2A",
+        "answer": "SUKHU",
+        "article_id": "51a07252cf2d",
+        "topic": "other",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2D",
+        "answer": "SEBI",
+        "article_id": "c6a196c17243",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.75
+      },
+      {
+        "word_id": "3A",
+        "answer": "AXE",
+        "article_id": "a2021ca8a22c",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "common",
+        "in_headline": false,
+        "length": 3,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "4A",
+        "answer": "MODI",
+        "article_id": "9a48e34e00cf",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "5D",
+        "answer": "DHAKA",
+        "article_id": "77bdf21fcac5",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.6
+      },
+      {
+        "word_id": "6A",
+        "answer": "RANA",
+        "article_id": "3af2d4166d6c",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "7A",
+        "answer": "SCRAP",
+        "article_id": "badb10bb6640",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "common",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.2
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 5.364377046284378,
+      "entertainment_fan": 5.32444262771985,
+      "current_affairs_fan": 5.248132373564523
+    },
+    "band_prob": {
+      "sports_fan": 0.6859549989439049,
+      "entertainment_fan": 0.5657359443971283,
+      "current_affairs_fan": 0.6574809326143081
+    },
+    "objective": -1.2371137859247756,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

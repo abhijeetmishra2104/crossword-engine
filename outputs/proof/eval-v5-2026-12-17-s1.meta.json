@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v5-2026-12-17-s1",
+  "news_date": "2026-12-17",
+  "creator_version": 5,
+  "plan": {
+    "layout": {
+      "grid": [
+        "#########",
+        "P#T##G###",
+        "A#AAMIR##",
+        "T#N##L###",
+        "ABDULLAH#",
+        "N#O###N#A",
+        "I#N###N#Z",
+        "####SWARA",
+        "########D"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "PATANI",
+          "direction": "down",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "id": "2D",
+          "answer": "TANDON",
+          "direction": "down",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "3D",
+          "answer": "GILL",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "4A",
+          "answer": "AAMIR",
+          "direction": "across",
+          "row": 3,
+          "col": 3
+        },
+        {
+          "id": "5A",
+          "answer": "ABDULLAH",
+          "direction": "across",
+          "row": 5,
+          "col": 1
+        },
+        {
+          "id": "6D",
+          "answer": "ANNA",
+          "direction": "down",
+          "row": 5,
+          "col": 7
+        },
+        {
+          "id": "7D",
+          "answer": "AZAD",
+          "direction": "down",
+          "row": 6,
+          "col": 9
+        },
+        {
+          "id": "8A",
+          "answer": "SWARA",
+          "direction": "across",
+          "row": 8,
+          "col": 5
+        }
+      ],
+      "crossed": {
+        "PATANI": 1,
+        "TANDON": 2,
+        "GILL": 2,
+        "AAMIR": 2,
+        "ABDULLAH": 4,
+        "ANNA": 2,
+        "AZAD": 1,
+        "SWARA": 2
+      },
+      "score": 1.290033
+    },
+    "levels": {
+      "PATANI": 2,
+      "TANDON": 2,
+      "GILL": 1,
+      "AAMIR": 2,
+      "ABDULLAH": 2,
+      "ANNA": 1,
+      "AZAD": 1,
+      "SWARA": 2
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "PATANI",
+        "article_id": "5383206d6633",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 6,
+        "checked_ratio": 0.16666666666666666
+      },
+      {
+        "word_id": "2D",
+        "answer": "TANDON",
+        "article_id": "79729e4d14e1",
+        "topic": "sports",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "3D",
+        "answer": "GILL",
+        "article_id": "0f7c5ee52383",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "4A",
+        "answer": "AAMIR",
+        "article_id": "140996fbe936",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "5A",
+        "answer": "ABDULLAH",
+        "article_id": "2b8974015f17",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 8,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "6D",
+        "answer": "ANNA",
+        "article_id": "d2a20f4148a5",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7D",
+        "answer": "AZAD",
+        "article_id": "e5c722cdecc7",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 4,
+        "checked_ratio": 0.25
+      },
+      {
+        "word_id": "8A",
+        "answer": "SWARA",
+        "article_id": "c86633228800",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.993568791607855,
+      "entertainment_fan": 5.011312735224934,
+      "current_affairs_fan": 5.056059441264541
+    },
+    "band_prob": {
+      "sports_fan": 0.5727513244713356,
+      "entertainment_fan": 0.6385772558096922,
+      "current_affairs_fan": 0.6235198377526681
+    },
+    "objective": -1.3549783969826026,
+    "mode": "model"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

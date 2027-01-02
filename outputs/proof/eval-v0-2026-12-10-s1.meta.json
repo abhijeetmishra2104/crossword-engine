@@ -1,0 +1,203 @@
+{
+  "puzzle_id": "eval-v0-2026-12-10-s1",
+  "news_date": "2026-12-10",
+  "creator_version": 0,
+  "plan": {
+    "layout": {
+      "grid": [
+        "###M###P#",
+        "##KAUSHAL",
+        "#G#H#O#T#",
+        "SHAH#L#T#",
+        "#O#I#D#I#",
+        "#S###I#N#",
+        "KHARGE#S#",
+        "#####R#O#",
+        "#####SEN#"
+      ],
+      "placements": [
+        {
+          "id": "1D",
+          "answer": "MAHHI",
+          "direction": "down",
+          "row": 1,
+          "col": 4
+        },
+        {
+          "id": "2D",
+          "answer": "PATTINSON",
+          "direction": "down",
+          "row": 1,
+          "col": 8
+        },
+        {
+          "id": "3A",
+          "answer": "KAUSHAL",
+          "direction": "across",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "id": "4D",
+          "answer": "SOLDIERS",
+          "direction": "down",
+          "row": 2,
+          "col": 6
+        },
+        {
+          "id": "5D",
+          "answer": "GHOSH",
+          "direction": "down",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "id": "6A",
+          "answer": "SHAH",
+          "direction": "across",
+          "row": 4,
+          "col": 1
+        },
+        {
+          "id": "7A",
+          "answer": "KHARGE",
+          "direction": "across",
+          "row": 7,
+          "col": 1
+        },
+        {
+          "id": "8A",
+          "answer": "SEN",
+          "direction": "across",
+          "row": 9,
+          "col": 6
+        }
+      ],
+      "crossed": {
+        "MAHHI": 2,
+        "PATTINSON": 2,
+        "KAUSHAL": 3,
+        "SOLDIERS": 3,
+        "GHOSH": 2,
+        "SHAH": 2,
+        "KHARGE": 2,
+        "SEN": 2
+      },
+      "score": 1.473684
+    },
+    "levels": {
+      "MAHHI": 2,
+      "PATTINSON": 3,
+      "KAUSHAL": 1,
+      "SOLDIERS": 2,
+      "GHOSH": 3,
+      "SHAH": 1,
+      "KHARGE": 2,
+      "SEN": 1
+    },
+    "metas": [
+      {
+        "word_id": "1D",
+        "answer": "MAHHI",
+        "article_id": "7b42b522226f",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "2D",
+        "answer": "PATTINSON",
+        "article_id": "d0f2dd64777a",
+        "topic": "entertainment",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 9,
+        "checked_ratio": 0.2222222222222222
+      },
+      {
+        "word_id": "3A",
+        "answer": "KAUSHAL",
+        "article_id": "776c4fea2c9e",
+        "topic": "entertainment",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 7,
+        "checked_ratio": 0.42857142857142855
+      },
+      {
+        "word_id": "4D",
+        "answer": "SOLDIERS",
+        "article_id": "fb157d163513",
+        "topic": "entertainment",
+        "level": 2,
+        "kind": "common",
+        "in_headline": false,
+        "length": 8,
+        "checked_ratio": 0.375
+      },
+      {
+        "word_id": "5D",
+        "answer": "GHOSH",
+        "article_id": "bcb586fce616",
+        "topic": "sports",
+        "level": 3,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 5,
+        "checked_ratio": 0.4
+      },
+      {
+        "word_id": "6A",
+        "answer": "SHAH",
+        "article_id": "f01f4e5e9d04",
+        "topic": "current_affairs",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 4,
+        "checked_ratio": 0.5
+      },
+      {
+        "word_id": "7A",
+        "answer": "KHARGE",
+        "article_id": "a30df6572164",
+        "topic": "current_affairs",
+        "level": 2,
+        "kind": "proper",
+        "in_headline": false,
+        "length": 6,
+        "checked_ratio": 0.3333333333333333
+      },
+      {
+        "word_id": "8A",
+        "answer": "SEN",
+        "article_id": "5e6a192a9b52",
+        "topic": "sports",
+        "level": 1,
+        "kind": "proper",
+        "in_headline": true,
+        "length": 3,
+        "checked_ratio": 0.6666666666666666
+      }
+    ],
+    "expected_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "band_prob": {
+      "sports_fan": 0.328125,
+      "entertainment_fan": 0.328125,
+      "current_affairs_fan": 0.328125
+    },
+    "objective": -3.212637901682524,
+    "mode": "default"
+  },
+  "dropped_answers": {},
+  "clue_problems": {}
+}

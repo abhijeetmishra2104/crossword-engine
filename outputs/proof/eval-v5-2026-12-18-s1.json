@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "eval-v5-2026-12-18-s1",
+  "news_date": "2026-12-18",
+  "grid": [
+    "#########",
+    "###A##D#A",
+    "#JADEJA#S",
+    "#O#O##N#H",
+    "#H#B##C#W",
+    "MNRE##E#I",
+    "#S##IMRAN",
+    "#O#######",
+    "INFLATION"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "ADOBE",
+      "clue": "Tech company launching tools for AI-powered shopping",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adobe launches new tools to help businesses adapt to AI-powered online shopping",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/adobe-launches-new-tools-to-help-businesses-adapt-to-ai-powered-online-shopping-11011832/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "DANCER",
+      "clue": "Professional who does not prioritize fame or popularity",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lakshmi Gopalaswamy on why she never married: ‘You cannot step away from that responsibility’",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/lakshmi-gopalaswamy-on-why-she-never-married-you-cannot-step-away-11011297/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ASHWIN",
+      "clue": "Ex-spinner who praised the purchases made by Sunrisers Hyderabad",
+      "topic": "sports",
+      "source": {
+        "title": "‘I don’t know what they ate before the auction…’: R Ashwin on SRH’s auction",
+        "url": "https://indianexpress.com/article/sports/cricket/i-dont-know-what-they-ate-before-the-auction-r-ashwin-on-srhs-auction-11011113/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "JADEJA",
+      "clue": "Middle overs specialist who provides regular breakthroughs",
+      "topic": "sports",
+      "source": {
+        "title": "India’s spin web unravels as Jadeja, Kuldeep struggle to find their bite",
+        "url": "https://indianexpress.com/article/sports/cricket/india-spin-unravels-ravindra-jadeja-kuldeep-yadav-struggle-11011775/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "JOHNSON",
+      "clue": "One of the original quartet returning for one last mission",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji Open World trailer: Dwayne Johnson, Kevin Hart and Jack Black return for epic conclusion",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/jumanji-open-world-trailer-dwayne-johnson-kevin-hart-jack-black-karen-gillan-11011594/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MNRE",
+      "clue": "Ministry that ruled out a blanket extension for solar cell sourcing",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amid extension buzz, MNRE rules out blanket extension of solar cell sourcing deadline",
+        "url": "https://indianexpress.com/article/business/no-blanket-extension-for-domestic-solar-cell-mandate-mnre-waaree-premier-energies-stocks-fall-11011745/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "IMRAN",
+      "clue": "Performer returning to acting after an 11-year hiatus",
+      "topic": "entertainment",
+      "source": {
+        "title": "Adhure Hum Adhure Tum trailer: Imran Khan, Bhumi Pednekar and Gurfateh get caught in a messy love triangle",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/adhure-hum-adhure-tum-trailer-imran-khan-bhumi-pednekar-gurfateh-pirzada-11011484/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "INFLATION",
+      "clue": "Rising prices that the Congress will address in both Houses",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Will raise tribal unrest, inflation, electoral discrepancies during Winter Session: Congress",
+        "url": "https://indianexpress.com/article/india/congress-to-raise-nationwide-tribal-anger-electoral-process-assault-inflation-in-shortest-winter-session-11011917/",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ADOBE"
+        },
+        {
+          "word": "3D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "4A",
+          "guess": "JADEJA"
+        },
+        {
+          "word": "5A",
+          "guess": "MNRE"
+        },
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ADOBE"
+        },
+        {
+          "word": "5A",
+          "guess": "MNRE"
+        },
+        {
+          "word": "6A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ADOBE"
+        },
+        {
+          "word": "5A",
+          "guess": "MNRE"
+        },
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTIST"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}
